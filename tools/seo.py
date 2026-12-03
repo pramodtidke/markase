@@ -7,7 +7,7 @@ import os,re,json,html,datetime,sys
 R=os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 SITE=os.environ.get('SITE_URL','https://markase.in').rstrip('/')   # <- final domain, no trailing slash
 BRAND='Markase'; EMAIL='markasehq@gmail.com'; PHONE='+91 8830376414'
-SAME=['https://instagram.com/themarkase','https://linkedin.com/in/markasee']
+SAME=['https://instagram.com/themarkase','https://linkedin.com/in/markasee','https://maps.app.goo.gl/4uub9ZC6PAaz3yH26']
 OGIMG=SITE+'/og-image.png'
 TODAY=os.environ.get('SEO_DATE',datetime.date.today().isoformat())
 # Last real content edit of the site. Bump this when you change pages. Using today's date made sitemap.xml change daily
@@ -93,7 +93,7 @@ def ld(o):return '<script type="application/ld+json">'+json.dumps(o,ensure_ascii
 ORG={'@type':['Organization','ProfessionalService'],'@id':SITE+'/#org','name':BRAND,'url':SITE+'/','logo':{'@type':'ImageObject','@id':SITE+'/#logo','url':SITE+'/logo.png','contentUrl':SITE+'/logo.png','width':512,'height':512,'caption':BRAND},'image':[SITE+'/logo.png',OGIMG],'alternateName':'Markase.in','slogan':'Websites with AI assistants that book clients',
  'description':'Web design and AI automation agency. Fast websites with AI assistants and automation that answer, qualify and book clients.',
  'email':EMAIL,'telephone':PHONE,'areaServed':[{'@type':'Country','name':'United States'},{'@type':'Country','name':'India'}],
- 'sameAs':SAME,'foundingDate':'2021','contactPoint':[{'@type':'ContactPoint','contactType':'sales','email':EMAIL,'telephone':PHONE,'availableLanguage':['English','Hindi']}],
+ 'sameAs':SAME,'hasMap':'https://maps.app.goo.gl/4uub9ZC6PAaz3yH26','foundingDate':'2021','contactPoint':[{'@type':'ContactPoint','contactType':'sales','email':EMAIL,'telephone':PHONE,'availableLanguage':['English','Hindi']}],
  'knowsAbout':['Website design','AI chatbots','Business automation','SEO','WordPress','WooCommerce'],
  'hasOfferCatalog':{'@type':'OfferCatalog','name':'Markase services','itemListElement':[{'@type':'Offer','itemOffered':{'@type':'Service','name':n,'url':SITE+'/'+u}} for n,u in [('AI Development','ai-development.html'),('Automation','automation.html'),('Marketing','marketing.html'),('Web Development','web-development.html'),('Consulting','consulting.html')]]}}
 def graph(slug,title,desc,kind,extra):
