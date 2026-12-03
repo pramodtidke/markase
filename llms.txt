@@ -1,0 +1,97 @@
+# Markase
+
+> Markase is a web design and AI automation agency serving businesses in the US and India. We build fast websites, add an AI assistant that answers, qualifies and books calls around the clock, and connect automation (n8n, Zapier, Make, CRM follow-ups). Every project starts with a free 30-minute audit and a fixed quote.
+
+Contact: markasehq@gmail.com, WhatsApp +91 8830376414, Instagram @themarkase, LinkedIn markasee.
+
+## Services
+- [Web Development](https://markase.in/websites/overview.html): Business websites, WordPress, landing pages, WooCommerce stores, 3D and interactive sites, websites with a built-in AI chatbot
+- [AI Development](https://markase.in/ai/overview.html): Chatbots, AI assistants, lead bots and AI integration
+- [Automation](https://markase.in/automation/overview.html): Workflows, CRM and lead follow-up, reporting, booking and reminders
+- [Marketing](https://markase.in/marketing/overview.html): SEO, content, social media, email and WhatsApp, funnels and ads
+- [Consulting](https://markase.in/consulting/overview.html): Free audit, team training, monthly retainers
+
+## Services in detail
+- [AI Chatbots & Assistants for Business](https://markase.in/ai/overview.html): AI chatbots, assistants and lead bots that answer customers, qualify leads and book calls around the clock. Built by Markase for businesses in the US and India.
+- [AI Assistants for Business: Answer, Qualify, Book](https://markase.in/ai/assistants.html): Assistants trained on your documents, pricing and policies, so they give answers that are accurate to your business.
+- [AI Chatbots for Websites, WhatsApp & Instagram](https://markase.in/ai/chatbots.html): Always-on chat for your website, WhatsApp and Instagram that answers questions, shares details and books calls in seconds.
+- [AI Integration for Your Existing Tools & CRM](https://markase.in/ai/integration.html): We connect AI to your CRM, calendar, email and sheets, so it does real work instead of only chatting.
+- [AI Lead Bots: Capture and Qualify Leads 24/7](https://markase.in/ai/lead-bots.html): Conversations designed to capture and qualify enquiries, then hand you warm leads instead of cold names.
+- [AI Development: Chatbots, Assistants and Lead Bots](https://markase.in/ai/): AI chatbots, assistants, lead bots and integrations that answer, qualify and book for your business. Fixed price, free audit, serving the US and India.
+- [Booking & Appointment Reminder Automation](https://markase.in/automation/booking.html): Let customers book themselves, then keep them showing up with timely reminders.
+- [CRM & Lead Follow-Up Automation](https://markase.in/automation/crm.html): One organised pipeline where every lead is captured, tagged and followed up until they book or say no.
+- [Automated Business Reporting & Dashboards](https://markase.in/automation/reporting.html): Clear numbers delivered on a schedule, so you stop building reports by hand.
+- [Business Workflow Automation (n8n, Zapier, Make)](https://markase.in/automation/workflow.html): Connect your apps so repetitive work runs by itself, in the right order, every time.
+- [Business Automation: Workflows, CRM, Reporting](https://markase.in/automation/): Workflow automation, CRM and lead follow-up, reporting and booking reminders that save hours every week. Fixed price, free audit, serving the US and India.
+- [Free 30-Minute Website, AI & Automation Audit](https://markase.in/consulting/audit.html): A free 30-minute review of your website, enquiries and follow-ups, ending in a clear one-page plan.
+- [Monthly Website, AI & Automation Retainers](https://markase.in/consulting/retainers.html): A steady monthly partnership that keeps your website, assistants and automations improving without hiring a team.
+- [AI & Automation Team Training for Businesses](https://markase.in/consulting/training.html): Practical sessions that teach your team to use AI and automation in their daily work, using your own tasks.
+- [AI & Automation Consulting: Audit, Training](https://markase.in/consulting/): A free 30-minute audit, hands-on team training in AI and automation, and monthly retainers. Honest advice, fixed price, serving the US and India.
+- [Content Marketing That Brings Enquiries](https://markase.in/marketing/content.html): Useful content that answers real customer questions and builds trust before anyone gets in touch.
+- [Email & WhatsApp Marketing for Lead Follow-Up](https://markase.in/marketing/email.html): Stay in front of leads and past customers with messages they actually want, sent automatically.
+- [Sales Funnels & Ads That Book Calls](https://markase.in/marketing/funnels.html): Landing pages and Google or Meta campaigns built so every click has somewhere good to land.
+- [SEO Services for Small Businesses: Local & AI Search](https://markase.in/marketing/seo.html): Get found on Google when customers search for what you sell, in your city and beyond.
+- [Social Media Marketing for Small Businesses](https://markase.in/marketing/social.html): A steady, on-brand presence on the platforms where your customers already spend time.
+- [Digital Marketing: SEO, Content, Social, Email and Ads](https://markase.in/marketing/): SEO, content, social media, email and WhatsApp, and funnels with ads that bring in real enquiries. Fixed price, free audit, serving the US and India.
+- [3D & Interactive Website Design](https://markase.in/websites/3d.html): Scroll-driven animation, 3D product views and walkthroughs for brands that want to be talked about.
+- [Website with a Built-In AI Chatbot](https://markase.in/websites/ai-chatbot.html): Your new site, plus an AI assistant trained on your business that handles questions and books appointments around the clock.
+- [Business Website Design for Small Companies](https://markase.in/websites/business.html): A fast, clean multi-page site that explains what you do, shows proof and makes it easy to call, message or book.
+- [Landing Page Design That Gets Enquiries](https://markase.in/websites/landing.html): A focused page for an ad, a launch or an offer, with a single clear action and nothing that distracts from it.
+- [WooCommerce Store Development](https://markase.in/websites/woocommerce.html): A WooCommerce shop with clean product pages, simple checkout and automatic replies to common customer questions.
+- [WordPress Website Design & Development](https://markase.in/websites/wordpress.html): Custom-designed, not a heavy template. You get an editor your team can use, with speed and security set up properly.
+- [Website Design and Development](https://markase.in/websites/): Business websites, WordPress, landing pages, WooCommerce stores, 3D sites and websites with AI chatbots. Fixed price, free audit, serving the US and India.
+
+## Industries
+- [Clinic & Healthcare Websites with AI Assistants](https://markase.in/industries/clinics.html): A professional clinic website where patients can see services and request appointments, with an assistant for common questions and automatic reminders.
+- [E-commerce: websites, AI assistants and automation](https://markase.in/industries/ecommerce.html): A store with clean product pages and a smooth mobile checkout, plus automatic replies to order and delivery questions and reminders for abandoned carts.
+- [Home services: websites, AI assistants and automation](https://markase.in/industries/home-services.html): A simple business website with lead forms, an assistant that collects job details around the clock, and a CRM that keeps every request organised.
+- [Professional Services Websites & AI Assistants](https://markase.in/industries/professional-services.html): A clear website that explains what you offer, landing pages for your services and a lead process that sorts serious enquiries into your CRM.
+- [Real estate: websites, AI assistants and automation](https://markase.in/industries/real-estate.html): A property website that is easy to browse on a phone, plus an assistant that answers buyers, asks the right questions and passes serious leads to your team.
+
+## Case studies
+- [Saloni Ladies Garment: Shop Catalog Website](https://markase.in/work/saloni.html): A family garment shop, trading since 1991, now with a catalog people can browse and a WhatsApp button on every product. A Markase live project.
+- [PortfolioPro: Portfolio Sites for DevOps Engineers](https://markase.in/work/portfoliopro.html): Ready-made portfolio websites for DevOps engineers, ordered and paid online. A Markase live project with Razorpay payments.
+- [Rajlaxmi Jewellers: Jewellery Website](https://markase.in/work/rajlaxmi.html): A story-first jewellery website: six collections, a Diwali 2026 festive edit and an enquiry on every design. A Markase client project.
+- [Oakline Realty Group: Real Estate Website](https://markase.in/work/oakline.html): Custom real estate website with property listing categories and an AI assistant that qualifies buyer enquiries. A Markase client project.
+- [Everwell Family Clinic: Healthcare Website](https://markase.in/work/everwell.html): Healthcare website with appointment requests and an AI assistant for common questions. A Markase client project.
+- [Thread & Theory: Online Fashion Store](https://markase.in/work/threadtheory.html): E-commerce design with a clear product catalogue and a shopping assistant for a fashion brand. A Markase client project.
+- [PrimeFix Home Solutions: Home Services Website](https://markase.in/work/primefix.html): Home services website with lead forms and an AI chatbot that keeps enquiries organised. A Markase client project.
+- [ClearPath Financial Advisory: Advisory Website](https://markase.in/work/clearpath.html): Financial advisory website with landing pages and lead qualification before the first call. A Markase client project.
+- [BrightPath Learning Academy: Education Website](https://markase.in/work/brightpath.html): Education website with course landing pages and an AI student assistant. A Markase client project.
+
+## Guides
+- [Website copy that turns visitors into enquiries: a simple framework](https://markase.in/blog/website-copy-that-converts.html): How to write website text that is clear and gets enquiries: lead with the customer problem, say what you do in one line, show proof and give one next step.
+- [Website analytics for small businesses: what to track and what to ignore](https://markase.in/blog/website-analytics-basics.html): A beginner guide to website analytics: set up Search Console and an analytics tool, track calls, forms and WhatsApp clicks, and review a few numbers each month.
+- [Website maintenance and security: a simple checklist for business owners](https://markase.in/blog/website-maintenance-and-security.html): What keeps a business website safe and fast after launch: updates, backups, SSL, strong logins, uptime checks and a yearly review. A plain checklist.
+- [What should a small business automate first? A practical starting list](https://markase.in/blog/what-to-automate-first.html): Not sure where to start with automation? Begin with repetitive, rule-based tasks: lead capture, replies, booking reminders, follow-ups and simple reports.
+- [How much does a business website cost? What really decides the price](https://markase.in/blog/website-cost.html): A plain guide to what drives the cost of a business website: pages, design, features, content, integrations and support. Know what to ask before you request a quote.
+- [AI chatbot for your business: what it can and cannot do](https://markase.in/blog/ai-chatbot-for-business.html): What a business chatbot is good at, where it still needs a human, and how to set one up so it answers, qualifies leads and books calls.
+- [Small business website checklist: 10 things that turn visitors into enquiries](https://markase.in/blog/website-checklist.html): A practical checklist for small business websites: clear message, mobile design, speed, a visible call to action, contact options, trust signals and basic SEO.
+- [SEO and AI search basics: how small businesses get found on Google and in AI answers](https://markase.in/blog/seo-and-ai-search.html): Simple SEO and AI search (GEO) basics for small businesses: clear pages, direct answers, structured data, a Google Business Profile and real mentions.
+- [How AI chatbots work: a plain-English explainer for business owners](https://markase.in/blog/how-ai-chatbots-work.html): How a business chatbot understands a question, finds the right answer and hands over to a human. No jargon, with what to ask before you buy one.
+- [WordPress vs a custom-coded website: which should a small business pick?](https://markase.in/blog/wordpress-vs-custom-website.html): A fair comparison of WordPress and custom-coded websites: cost drivers, speed, flexibility, maintenance and who each one suits best.
+- [WooCommerce vs Shopify: how to choose for a small online store](https://markase.in/blog/woocommerce-vs-shopify.html): WooCommerce and Shopify compared in plain English: setup, control, running costs, payments in India and the US, and which store owner each one suits.
+- [n8n vs Zapier vs Make: which automation tool fits your business?](https://markase.in/blog/n8n-vs-zapier-vs-make.html): A simple comparison of n8n, Zapier and Make for small business automation: ease of use, flexibility, hosting and when each one makes sense.
+- [Google Business Profile: how to set it up and why it matters for local search](https://markase.in/blog/google-business-profile-guide.html): Why a Google Business Profile helps local visibility, how to set it up properly and which mistakes to avoid. Includes a short checklist.
+- [WhatsApp for business: how to follow up leads without being spammy](https://markase.in/blog/whatsapp-lead-follow-up.html): How small businesses can use WhatsApp to reply fast and follow up leads respectfully, including opt-in, message rules and where automation helps.
+- [How to build a landing page that gets enquiries](https://markase.in/blog/landing-page-basics.html): A practical guide to landing pages: one goal, a clear headline, proof, a simple form and fast loading. What to include and what to leave out.
+- [Website speed basics: why it matters and how to make your site faster](https://markase.in/blog/website-speed-basics.html): Why page speed affects visitors and search, what Core Web Vitals measure and the simple fixes that make most small business sites faster.
+- [Lead follow-up automation: stop losing enquiries after the first reply](https://markase.in/blog/lead-follow-up-automation.html): How small businesses can automate lead capture, instant replies, reminders and CRM updates so no enquiry is forgotten, while keeping the personal touch.
+- [7 signs your business website needs a redesign](https://markase.in/blog/signs-you-need-a-website-redesign.html): How to tell when a website redesign is worth it: poor mobile experience, slow speed, unclear message, outdated design, low enquiries and more.
+
+## Key pages
+- [Get started](https://markase.in/start.html): choose how to start: free checklist, ask a question, written proposal or audit, or a free 30-minute call
+- [Plans](https://markase.in/plans.html): Website, Starter, Growth and Custom; fixed quote after the free audit, no public prices yet
+- [Process](https://markase.in/process.html): Discover, Design, Build, Launch, Support
+- [Work](https://markase.in/work/): live client projects
+- [FAQ](https://markase.in/faq.html): 52 answers on pricing, websites, AI assistants, automation, marketing and support
+- [Contact](https://markase.in/contact.html): book a free strategy call
+- [Blog](https://markase.in/blog/): practical guides on websites, AI chatbots, automation and SEO
+- [Careers](https://markase.in/careers.html): open roles: automation builder (full-time), AI chatbot, SEO and design internships, client outreach (contract)
+
+## Policies
+- [Privacy](https://markase.in/legal/privacy.html)
+- [Terms](https://markase.in/legal/terms.html)
+- [Refunds](https://markase.in/legal/refund.html)
+- [Cookies](https://markase.in/legal/cookies.html)
+- [Disclaimer](https://markase.in/legal/disclaimer.html)

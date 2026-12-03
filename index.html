@@ -1,213 +1,798 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Markase — Websites Built for Enquiries</title>
-<meta name="description" content="Markase designs done-for-you websites built to turn visitors into enquiries, for service-based businesses. Meta Ads management available as an add-on.">
-<link rel="icon" href="assets/logo.png">
-<link rel="stylesheet" href="css/style.css">
-<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@tabler/icons-webfont@2.44.0/tabler-icons.min.css">
-</head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Markase | Web Design, AI Chatbots &amp; Automation Agency</title>
+<meta name="description" content="Markase builds fast websites with an AI assistant and automation that answer, qualify and book clients around the clock. Free 30-minute audit. US and India.">
+
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@500;600;700;800&family=Inter:wght@400;500;600&family=Instrument+Serif:ital@1&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#FFFBF7;--tx:#1F2024;--mu:#667085;--or:#e76b38;--or2:#ff9a5c;--tint:#FFEFE4;--ln:#F0E2D6;--card:#fff;color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#17130F;--tx:#F6EFE8;--mu:#A89F96;--tint:#241912;--ln:#33271D;--card:#1F1812;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#17130F;--tx:#F6EFE8;--mu:#A89F96;--tint:#241912;--ln:#33271D;--card:#1F1812;color-scheme:dark}
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:90px}
+body{margin:0;background:var(--bg);color:var(--tx);font:400 17.5px/1.6 Inter,system-ui,sans-serif;overflow-x:hidden}
+h1,h2,h3{font-family:"Plus Jakarta Sans",Inter,sans-serif;letter-spacing:-.025em;line-height:1.1;margin:0}
+a{color:inherit}:focus-visible{outline:3px solid var(--or);outline-offset:3px;border-radius:6px}
+svg.i{width:26px;height:26px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.w{max-width:1200px;margin:0 auto;padding:0 24px}
+section{padding:112px 0;position:relative}
+.hd{text-align:center;margin-bottom:56px}.hd h2{font-size:clamp(32px,4.4vw,52px);font-weight:800;max-width:18ch;margin:0 auto}
+.hd p{color:var(--mu);max-width:58ch;margin:16px auto 0}
+.btn{display:inline-flex;align-items:center;gap:8px;background:var(--or);color:#1F2024;font:700 16px "Plus Jakarta Sans",sans-serif;padding:15px 28px;border-radius:999px;text-decoration:none;border:0;cursor:pointer;transition:transform .2s,box-shadow .2s;box-shadow:0 8px 24px -8px var(--or)}
+.btn:hover{transform:translateY(-2px);box-shadow:0 14px 30px -8px var(--or)}
+.btn.o{background:transparent;color:var(--tx);box-shadow:inset 0 0 0 2px var(--tx)}
+.ico{width:52px;height:52px;border-radius:16px;background:var(--tint);color:var(--or);display:grid;place-items:center;margin-bottom:18px;transition:.3s}
+.rv{opacity:0;transform:translateY(24px);transition:opacity .7s,transform .7s;transition-delay:calc(var(--d,0)*90ms)}.rv.in{opacity:1;transform:none}
+/* floating header */
+.top{position:fixed;z-index:50;left:0;right:0;top:calc(14px + env(safe-area-inset-top,0px));display:flex;justify-content:space-between;align-items:flex-start;padding:0 18px;pointer-events:none}
+.top>*{pointer-events:auto}
+.mark{width:48px;height:48px;border-radius:50%;background:var(--or);color:#1F2024;display:grid;place-items:center;font:800 22px "Plus Jakarta Sans";text-decoration:none;box-shadow:0 8px 24px -8px var(--or)}
+.mid{position:absolute;left:50%;transform:translateX(-50%);top:0;display:flex;flex-direction:column;align-items:center;width:max-content;max-width:calc(100vw - 150px)}
+.pill{display:flex;gap:4px;background:color-mix(in srgb,var(--bg) 82%,transparent);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border:1px solid var(--ln);border-radius:999px;padding:5px;box-shadow:0 10px 30px -12px rgba(120,60,20,.3);overflow-x:auto;max-width:100%;scrollbar-width:none}
+.pill button{font:600 14.5px "Plus Jakarta Sans";background:none;border:0;color:var(--tx);padding:10px 18px;border-radius:999px;cursor:pointer;white-space:nowrap;transition:.2s}
+.pill button:hover,.pill button[aria-expanded=true]{background:var(--or);color:#1F2024}
+.pan{display:none;margin-top:10px;width:min(680px,92vw);background:var(--card);border:1px solid var(--ln);border-radius:28px;padding:26px;box-shadow:0 24px 60px -20px rgba(120,60,20,.35)}
+.pan.on{display:block;animation:pop .25s}@keyframes pop{from{opacity:0;transform:translateY(-8px) scale(.98)}}
+.pan h3{font-size:19px}.pan p{margin:4px 0 16px;color:var(--mu);font-size:15px}
+.pan div{display:flex;flex-wrap:wrap;gap:8px}.pan a{font:500 14.5px Inter;text-decoration:none;background:var(--tint);padding:8px 14px;border-radius:999px}.pan a:hover{background:var(--or);color:#1F2024}
+.call{padding:12px 22px;font-size:15px}
+/* hero */
+.hero{min-height:100vh;min-height:100svh;padding:150px 0 0;overflow:hidden;display:flex;align-items:flex-start;background:radial-gradient(900px 500px at 50% 0,var(--tint),transparent 70%)}
+#wave{position:absolute;inset:0;width:100%;height:100%}
+.hero .w{position:relative;text-align:center;z-index:2}
+.eb{display:inline-flex;gap:10px;align-items:center;background:var(--card);border:1px solid var(--ln);padding:8px 18px;border-radius:999px;font:600 14.5px "Plus Jakarta Sans";margin-bottom:28px}
+.eb i{width:8px;height:8px;border-radius:50%;background:var(--or);animation:pu 1.8s infinite}@keyframes pu{50%{box-shadow:0 0 0 8px rgba(231,107,56,.2)}}
+h1{font-size:clamp(40px,6.4vw,84px);font-weight:800;max-width:17ch;margin:0 auto}
+h1 span{background:linear-gradient(100deg,var(--or),var(--or2));-webkit-background-clip:text;background-clip:text;color:transparent}
+.sub{font-size:19px;color:var(--mu);max-width:60ch;margin:26px auto 34px}
+.cta{display:flex;gap:14px;justify-content:center;flex-wrap:wrap}
+.chips{display:flex;gap:10px;justify-content:center;flex-wrap:wrap;margin-top:34px}
+.chips span{display:inline-flex;gap:8px;align-items:center;font:600 14.5px "Plus Jakarta Sans";background:var(--card);border:1px solid var(--ln);padding:9px 16px;border-radius:999px}
+.chips svg{width:18px;height:18px;color:var(--or)}
+/* proof */
+.proof{padding:36px 0;border-block:1px solid var(--ln);background:var(--card)}
+.pr{display:flex;gap:40px;align-items:center}.pr>div:first-child{flex:none;padding-left:24px}
+.pr b{font:800 40px "Plus Jakarta Sans";color:var(--or);display:block;line-height:1}.pr small{color:var(--mu)}
+.mq{overflow:hidden;flex:1;mask-image:linear-gradient(90deg,transparent,#000 8%,#000 92%,transparent)}
+.mq div{display:flex;gap:56px;width:max-content;animation:mq 28s linear infinite}
+.mq span{font:800 22px "Plus Jakarta Sans";color:var(--mu);opacity:.8;white-space:nowrap}@keyframes mq{to{transform:translateX(-50%)}}
+/* services */
+.bento{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.sv{background:var(--card);border:1px solid var(--ln);border-radius:26px;padding:32px;transition:.3s;display:flex;flex-direction:column;text-decoration:none}
+.sv:hover{transform:translateY(-6px);border-color:var(--or);box-shadow:0 24px 50px -24px var(--or)}.sv:hover .ico{background:var(--or);color:#1F2024;transform:rotate(-6deg)}
+.sv h3{font-size:23px;margin-bottom:10px}.sv p{margin:0 0 18px;color:var(--mu);font-size:16px}.sv em{margin-top:auto;font:700 14.5px "Plus Jakarta Sans";font-style:normal;color:var(--or)}
+.sv.big{grid-column:span 2;background:linear-gradient(135deg,var(--or),var(--or2));border:0;color:#1F2024}.sv.big p,.sv.big em{color:#1F2024}.sv.big .ico{background:rgba(255,255,255,.4);color:#1F2024}
+/* demo */
+.dm{display:grid;grid-template-columns:1fr 1fr;gap:64px;align-items:center}
+.dm h2{font-size:clamp(32px,4vw,48px);font-weight:800}.dm p{color:var(--mu)}
+.win{background:var(--card);border:1px solid var(--ln);border-radius:24px;box-shadow:0 40px 80px -30px rgba(231,107,56,.45);overflow:hidden}
+.wb{background:var(--tint);padding:14px 18px;display:flex;gap:10px;align-items:center;font:700 15px "Plus Jakarta Sans"}.wb i{width:10px;height:10px;border-radius:50%;background:#34c759;box-shadow:0 0 0 4px rgba(52,199,89,.2)}
+.msgs{height:300px;overflow:auto;padding:18px;display:flex;flex-direction:column;gap:10px}
+.m{max-width:82%;padding:11px 16px;border-radius:18px;font-size:15.5px;background:var(--tint);animation:pop .3s}.m.u{align-self:flex-end;background:var(--or);color:#1F2024}
+.ty{display:flex;gap:4px;padding:14px 16px}.ty i{width:7px;height:7px;border-radius:50%;background:var(--mu);animation:b 1s infinite}.ty i:nth-child(2){animation-delay:.15s}.ty i:nth-child(3){animation-delay:.3s}@keyframes b{50%{transform:translateY(-5px)}}
+.qs{display:flex;flex-wrap:wrap;gap:8px;padding:0 18px 14px}.qs button{font:500 14px Inter;background:none;border:1px solid var(--ln);color:var(--tx);padding:8px 14px;border-radius:999px;cursor:pointer}.qs button:hover{border-color:var(--or);color:var(--or)}
+.wf{display:flex;gap:8px;padding:12px 14px;border-top:1px solid var(--ln)}.wf input{flex:1;font:inherit;background:var(--bg);border:1px solid var(--ln);color:var(--tx);border-radius:999px;padding:10px 16px}.wf button{border:0;background:var(--or);color:#1F2024;border-radius:999px;padding:0 20px;font:700 14px "Plus Jakarta Sans";cursor:pointer}
+/* industries */
+.ind{background:var(--tint)}.ig{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.ic{background:var(--card);border-radius:24px;padding:28px 22px;transition:.3s;border:1px solid transparent}.ic:hover{transform:translateY(-8px);border-color:var(--or)}.ic:hover .ico{background:var(--or);color:#1F2024}
+a.ic{display:block;text-decoration:none;color:inherit}.il{display:inline-block;margin-top:14px;font-weight:700;font-size:14.5px;color:var(--or)}a.ic.ox{border:1px dashed var(--or)}.ic h3{font-size:19px;margin-bottom:8px}.ic p{margin:0;font-size:15px;color:var(--mu)}
+/* process */
+.tl{display:grid;grid-template-columns:repeat(5,1fr);gap:20px;position:relative}
+.tl::before,.tl::after{content:"";position:absolute;top:35px;left:10%;height:4px;border-radius:4px;background:var(--ln);width:80%}
+.tl::after{background:linear-gradient(90deg,var(--or),var(--or2));width:0;transition:width 2.4s ease .3s}.tl.in::after{width:80%}
+.st{text-align:center;position:relative;z-index:1}
+.st .n{width:72px;height:72px;margin:0 auto 18px;border-radius:50%;background:var(--card);border:4px solid var(--ln);display:grid;place-items:center;font:800 24px "Plus Jakarta Sans";transition:.5s;transition-delay:calc(var(--d)*.5s + .3s)}
+.tl.in .n{background:var(--or);border-color:var(--or);color:#1F2024;transform:scale(1.06)}
+.st h3{font-size:20px;margin-bottom:6px}.st p{margin:0;color:var(--mu);font-size:15px}
+/* showcase */
+.sc{background:linear-gradient(180deg,var(--bg),var(--tint))}.sg{display:grid;grid-template-columns:repeat(3,1fr);gap:28px;perspective:1100px}
+.sp{transition:transform .2s;transform-style:preserve-3d}
+.scr{border-radius:20px;background:var(--card);border:1px solid var(--ln);overflow:hidden;box-shadow:0 30px 60px -28px rgba(120,60,20,.45)}
+.bar{height:26px;background:var(--tint);display:flex;gap:6px;align-items:center;padding:0 12px}.bar i{width:8px;height:8px;border-radius:50%;background:var(--ln)}
+.art{height:210px;position:relative;overflow:hidden}.art b{position:absolute;border-radius:50%;animation:fl 6s ease-in-out infinite}
+@keyframes fl{50%{transform:translateY(-16px) rotate(8deg)}}
+.art u{position:absolute;left:18px;bottom:18px;right:18px;text-decoration:none;color:#fff;font:800 22px "Plus Jakarta Sans";line-height:1.1;text-shadow:0 2px 12px rgba(0,0,0,.25)}
+.spl{display:block;color:inherit;text-decoration:none}.spl:focus-visible,.spm:focus-visible{outline:2px solid var(--or);outline-offset:4px;border-radius:20px}.spm{display:inline-block;margin-top:10px;color:var(--or);font-weight:700;font-size:15px;text-decoration:none}.spm:hover{text-decoration:underline}.sp h3{font-size:20px;margin:18px 0 4px}.sp p{margin:0;color:var(--mu);font-size:15px}
+/* cases */
+.cg{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.cs{background:var(--card);border:1px solid var(--ln);border-radius:26px;padding:32px}
+.cs .big{font:800 56px/1 "Plus Jakarta Sans";color:var(--or);margin:6px 0 4px}.cs small{color:var(--mu)}
+.cs h3{font-size:20px;margin-top:20px}.cs dl{margin:18px 0 0;font-size:15px}.cs dt{font:700 13.5px "Plus Jakarta Sans";color:var(--or);margin-top:12px}.cs dd{margin:2px 0 0;color:var(--mu)}
+.note{text-align:center;color:var(--mu);font-size:14px;margin-top:22px}
+/* why */
+.wy{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.wyc{background:var(--tint);border-radius:26px;padding:34px;transition:.3s}.wyc:hover{transform:translateY(-6px)}.wyc .ico{background:var(--or);color:#1F2024}
+.wyc h3{font-size:22px;margin-bottom:8px}.wyc p{margin:0;color:var(--mu)}
+.gu{margin-top:20px;background:var(--tx);color:var(--bg);border-radius:26px;padding:34px 40px;display:flex;justify-content:space-between;align-items:center;gap:24px;flex-wrap:wrap}
+.gu h3{font-size:clamp(22px,3vw,32px)}.gu small{color:var(--or2);font:600 16px Inter}
+/* audit */
+.au{display:grid;grid-template-columns:1fr 1fr;gap:64px;align-items:center}
+.au h2{font-size:clamp(32px,4vw,48px);font-weight:800}.au ul{list-style:none;padding:0;margin:24px 0 32px;display:grid;gap:12px}.au li{display:flex;gap:12px;align-items:center}.au li svg{width:22px;height:22px;color:var(--or);flex:none;stroke-width:2.6}
+.rep{background:#fff;color:#1F2024;border-radius:24px;padding:30px;box-shadow:0 40px 80px -30px rgba(231,107,56,.5);transform:rotate(2deg);transition:.4s}.rep:hover{transform:rotate(0)}
+.rh{display:flex;gap:20px;align-items:center;margin-bottom:18px}.rh h3{font-size:19px}.rh small{color:#667085}
+.ring{width:84px;height:84px;flex:none}.ring circle{fill:none;stroke-width:9;stroke-linecap:round}.ring .bgc{stroke:#FFEFE4}.ring .fg{stroke:#e76b38;stroke-dasharray:226;stroke-dashoffset:226;transition:stroke-dashoffset 1.8s ease .3s;transform:rotate(-90deg);transform-origin:center}.rep.in .fg{stroke-dashoffset:79}
+.rep text{font:800 22px "Plus Jakarta Sans";fill:#1F2024}
+.rr{display:flex;justify-content:space-between;gap:10px;padding:12px 0;border-top:1px solid #F0E2D6;font-size:14.5px;color:#4B5563}.rr b{color:#e76b38;white-space:nowrap}
+/* final */
+.fin{background:linear-gradient(135deg,var(--or),var(--or2));color:#1F2024;overflow:hidden}
+.fin::before{content:"";position:absolute;width:520px;height:520px;border-radius:50%;background:rgba(255,255,255,.2);right:-120px;top:-160px;animation:fl 9s infinite}
+.fg{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:center;position:relative}
+.fin h2{font-size:clamp(32px,4.4vw,54px);font-weight:800}.fin p{font-size:19px;margin:18px 0 28px}
+.cm{display:grid;gap:10px}.cm a{display:flex;gap:12px;align-items:center;text-decoration:none;font-weight:600}
+form{background:var(--card);color:var(--tx);border-radius:26px;padding:32px;display:grid;gap:16px;box-shadow:0 30px 70px -26px rgba(80,30,0,.5)}
+label{font:600 14px "Plus Jakarta Sans";display:grid;gap:6px}input,textarea{font:inherit;font-weight:400;background:var(--bg);border:1px solid var(--ln);color:var(--tx);border-radius:12px;padding:12px 14px}
+/* footer */
+footer{background:var(--tint);padding:80px 0 36px;overflow:hidden}
+.fb{display:grid;grid-template-columns:1.4fr repeat(4,1fr);gap:36px}
+.fb .logo{font:800 30px "Plus Jakarta Sans";letter-spacing:-.03em}.fb .logo i{color:var(--or);font-style:normal}
+.fb p{color:var(--mu);font-size:15.5px;max-width:30ch}.fb b{display:block;font:700 16px "Plus Jakarta Sans";margin-bottom:12px}
+.fb a{display:block;color:var(--mu);text-decoration:none;padding:4px 0;font-size:15.5px}.fb a:hover{color:var(--or)}
+.so{display:flex;gap:10px;margin-top:18px}.so a{display:grid!important;place-items:center;width:42px;height:42px;border-radius:50%;background:var(--card);border:1px solid var(--ln);font:700 13px "Plus Jakarta Sans";color:var(--tx)!important;padding:0!important}.so a:hover{background:var(--or);color:#1F2024!important}
+.wm{font:800 clamp(80px,21vw,300px)/.85 "Plus Jakarta Sans";letter-spacing:-.06em;text-align:center;margin:56px 0 0;background:linear-gradient(180deg,var(--or),transparent 95%);-webkit-background-clip:text;background-clip:text;color:transparent;user-select:none}
+.bt{border-top:1px solid var(--ln);margin-top:24px;padding-top:24px;display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;color:var(--mu);font-size:14.5px}
+@media (max-width:900px){
+section{padding:76px 0}.top{flex-wrap:wrap}.mid{position:static;transform:none;order:3;width:100%;max-width:none;margin-top:10px}.pill{max-width:100%}
+.hero{padding-top:170px}.bento,.cg,.wy,.sg{grid-template-columns:1fr}.sv.big{grid-column:auto}
+.dm,.au,.fg{grid-template-columns:1fr;gap:36px}.ig{grid-template-columns:1fr 1fr}.tl{grid-template-columns:1fr;gap:28px}.tl::before,.tl::after{display:none}.st{display:flex;gap:18px;text-align:left}.st .n{margin:0;flex:none}
+.pr{flex-direction:column;align-items:flex-start;gap:20px}.pr>div:first-child{padding-left:0}.fb{grid-template-columns:1fr 1fr}.fb>div:first-child{grid-column:1/-1}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.rv{opacity:1;transform:none}.tl::after{width:80%}}
+.rt{display:flex;gap:10px;align-items:center}
+.tgl{width:48px;height:48px;border-radius:50%;border:1px solid var(--ln);background:color-mix(in srgb,var(--bg) 82%,transparent);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);color:var(--tx);cursor:pointer;display:grid;place-items:center;transition:.3s}.tgl:hover{color:var(--or);transform:rotate(18deg)}
+.pg{position:fixed;top:0;left:0;height:3px;width:100%;background:linear-gradient(90deg,var(--or),var(--or2));transform:scaleX(0);transform-origin:0;z-index:60}
+.top{transition:transform .35s}
+@keyframes up{from{opacity:0;transform:translateY(28px)}}
+.hero .w>*{animation:up .9s both}.hero .w>*:nth-child(2){animation-delay:.1s}.hero .w>*:nth-child(3){animation-delay:.2s}.hero .w>*:nth-child(4){animation-delay:.3s}.hero .w>*:nth-child(5){animation-delay:.4s}
+.rw{display:inline-block;transition:opacity .35s,transform .35s}.rw.o{opacity:0;transform:translateY(12px)}
+.mq:hover div{animation-play-state:paused}
+.fl{display:grid;grid-template-columns:repeat(4,1fr);gap:24px}
+.fn{background:var(--card);border:2px solid var(--ln);border-radius:24px;padding:26px;position:relative;animation:lit 8s infinite;animation-delay:calc(var(--d)*1.6s)}
+.fn h3{font-size:19px;margin-bottom:6px}.fn p{margin:0 0 12px;color:var(--mu);font-size:15px}.fn small{font:700 13px "Plus Jakarta Sans";color:var(--or);background:var(--tint);padding:4px 10px;border-radius:999px}
+.fn:not(:last-child)::after{content:"→";position:absolute;right:-20px;top:50%;font:700 20px "Plus Jakarta Sans";color:var(--or);transform:translateY(-50%)}
+@keyframes lit{0%,28%{border-color:var(--or);box-shadow:0 20px 40px -20px var(--or);transform:translateY(-6px)}38%,100%{border-color:var(--ln);box-shadow:none;transform:none}}
+@media (max-width:900px){.top.hide{transform:translateY(-170%)}
+.sg{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;gap:16px;padding:0 24px 14px;margin:0 -24px;perspective:none;scrollbar-width:none}.sg .sp{flex:0 0 82%;scroll-snap-align:center}.sg .rv{opacity:1;transform:none}
+.fl{grid-template-columns:1fr;gap:34px}.fn:not(:last-child)::after{content:"↓";right:auto;left:50%;top:auto;bottom:-30px;transform:translateX(-50%)}
+.btn{min-height:48px}.pill button{padding:12px 18px}.call{padding:12px 18px}.sv:active,.ic:active,.wc:active{transform:scale(.98)}}
+.rw{font-family:"Instrument Serif",Georgia,serif;font-style:italic;font-weight:400;font-size:1.08em}
+.hero .w{position:relative;z-index:1}
+.glow{position:absolute;inset:0;z-index:0;pointer-events:none;overflow:hidden}.glow i{position:absolute;border-radius:50%;filter:blur(70px);opacity:.35;background:var(--or);animation:fl 14s ease-in-out infinite alternate}.glow i:nth-child(1){width:420px;height:420px;right:-80px;top:40px}.glow i:nth-child(2){width:300px;height:300px;left:-60px;bottom:-40px;background:var(--or2);animation-delay:-6s}
+@keyframes fl{to{transform:translate(-40px,30px) scale(1.15)}}
+.pg{position:fixed;top:0;left:0;height:3px;width:100%;transform-origin:0 50%;transform:scaleX(0);background:linear-gradient(90deg,var(--or),var(--or2));z-index:60}
+.pm{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:20px}.pm div{background:var(--card);border:1px solid var(--ln);border-radius:24px;padding:28px;position:relative;overflow:hidden;transition:transform .3s,border-color .3s}.pm div:hover{transform:translateY(-6px);border-color:var(--or)}
+.pm b{display:block;font:800 44px "Plus Jakarta Sans";letter-spacing:-.03em;color:var(--or);line-height:1}.pm h3{font-size:20px;margin:14px 0 6px}.pm p{margin:0;color:var(--mu);font-size:15.5px}
+.faq{max-width:820px;margin:0 auto}.faq details{border-bottom:1px solid var(--ln);padding:6px 0}.faq summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;gap:20px;align-items:center;padding:20px 0;font:700 19px "Plus Jakarta Sans"}.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";flex:none;width:36px;height:36px;border-radius:50%;background:var(--tint);color:var(--or);display:grid;place-items:center;font-size:22px;transition:transform .3s,background .3s}.faq details[open] summary::after{transform:rotate(45deg);background:var(--or);color:#1F2024}
+.faq details p{margin:0 0 22px;color:var(--mu);max-width:64ch}
+.hv{position:relative;max-width:460px;margin:56px auto 0;text-align:left}.hw{background:var(--card);border:1px solid var(--ln);border-radius:24px;box-shadow:0 40px 80px -30px rgba(231,107,56,.45);overflow:hidden}
+.hb{display:flex;gap:6px;align-items:center;padding:14px 18px;border-bottom:1px solid var(--ln);font:600 13px "Plus Jakarta Sans";color:var(--mu)}.hb i{width:10px;height:10px;border-radius:50%;background:var(--ln)}.hb span{margin-left:8px}
+.hm{padding:18px;display:grid;gap:10px}.hm p{margin:0;padding:11px 15px;border-radius:18px;font-size:15px;max-width:82%;line-height:1.4;animation:up .6s both}.hm .u{background:var(--tint);justify-self:end;border-bottom-right-radius:4px}.hm .a{background:var(--or);color:#1F2024;border-bottom-left-radius:4px}
+.hm p:nth-child(1){animation-delay:1s}.hm p:nth-child(2){animation-delay:1.8s}.hm p:nth-child(3){animation-delay:2.6s}.hm p:nth-child(4){animation-delay:3.4s}
+.hm .t b{display:inline-block;width:6px;height:6px;margin:0 2px;border-radius:50%;background:#1F2024;animation:pu2 1s infinite}.hm .t b:nth-child(2){animation-delay:.15s}.hm .t b:nth-child(3){animation-delay:.3s}@keyframes pu2{50%{transform:translateY(-4px);opacity:.5}}
+.fbd{position:absolute;background:var(--card);border:1px solid var(--ln);padding:10px 16px;border-radius:14px;font:700 13.5px "Plus Jakarta Sans";box-shadow:0 14px 30px -12px rgba(0,0,0,.25);animation:bob 5s ease-in-out infinite alternate}.f1{left:-80px;top:90px}.f2{right:-70px;bottom:40px;animation-delay:-2s}@keyframes bob{to{transform:translateY(-10px)}}
+@media (max-width:640px){.f1{left:6px;top:-20px}.f2{right:6px;bottom:-20px}}
+.sv,.tr>div{position:relative;overflow:hidden}.sv::after,.tr>div::after{content:"";position:absolute;inset:0;background:radial-gradient(260px circle at var(--mx,50%) var(--my,50%),rgba(231,107,56,.16),transparent 60%);opacity:0;transition:.3s;pointer-events:none}.sv:hover::after,.tr>div:hover::after{opacity:1}
+.tr{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:22px;align-items:stretch}.tr>div{background:var(--card);border:1px solid var(--ln);border-radius:28px;padding:34px;display:flex;flex-direction:column;transition:transform .3s,border-color .3s}.tr>div:hover{transform:translateY(-6px);border-color:var(--or)}
+.tr .ft{border:2px solid var(--or);box-shadow:0 30px 60px -30px var(--or)}.tr small.tg{align-self:flex-start;background:var(--or);color:#1F2024;font:700 12.5px "Plus Jakarta Sans";padding:5px 12px;border-radius:999px;margin-bottom:14px}
+.tr h3{font-size:26px}.tr .pp{color:var(--mu);margin:8px 0 20px}.tr ul{list-style:none;padding:0;margin:0 0 28px;display:grid;gap:11px}.tr li{display:flex;gap:10px;font-size:15.5px}.tr li::before{content:"\2713";color:var(--or);font-weight:800}.tr .btn{margin-top:auto;justify-content:center}
+.mb{display:none;width:48px;height:48px;border-radius:50%;border:1px solid var(--ln);background:var(--card);color:var(--tx);cursor:pointer;padding:0;position:relative}.mb span{position:absolute;left:14px;right:14px;height:2px;border-radius:2px;background:currentColor;transition:.3s}.mb span:nth-child(1){top:19px}.mb span:nth-child(2){top:27px}.mb[aria-expanded=true] span:nth-child(1){top:23px;transform:rotate(45deg)}.mb[aria-expanded=true] span:nth-child(2){top:23px;transform:rotate(-45deg)}
+.rt{display:flex;gap:8px;align-items:center}.dr{display:none}
+@media (max-width:900px){.mb{display:block}.rt .btn.call{display:none}.mid{display:none}.top{flex-wrap:nowrap;align-items:center}.hero{padding-top:120px}
+.dr{display:flex;flex-direction:column;position:fixed;inset:0;z-index:45;background:var(--bg);padding:104px 24px calc(32px + env(safe-area-inset-bottom,0px));overflow:auto;opacity:0;visibility:hidden;transform:translateY(-12px);transition:.3s}.dr.on{opacity:1;visibility:visible;transform:none}
+.dr a:not(.btn){font:800 clamp(28px,8vw,38px) "Plus Jakarta Sans";letter-spacing:-.025em;text-decoration:none;padding:16px 0;border-bottom:1px solid var(--ln);display:flex;justify-content:space-between;align-items:center}.dr a:not(.btn)::after{content:"\2192";color:var(--or);font-size:.7em}
+.dr small{color:var(--mu);margin:28px 0 12px;font:600 13px Inter;letter-spacing:.12em;text-transform:uppercase}.dr .btn{justify-content:center;margin-top:auto}.dr .ds{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:28px}.dr .ds a{font:500 14.5px Inter!important;background:var(--tint);padding:9px 15px;border-radius:999px;border:0!important;letter-spacing:0!important;display:inline-block!important}.dr .ds a::after{content:none!important}
+.dr .sx{font:800 clamp(28px,8vw,38px) "Plus Jakarta Sans";letter-spacing:-.025em;background:none;border:0;border-bottom:1px solid var(--ln);color:var(--tx);padding:16px 0;display:flex;justify-content:space-between;align-items:center;width:100%;text-align:left;cursor:pointer}.dr .sx::after{content:"+";color:var(--or);font-size:.8em;transition:.3s}.dr .sx[aria-expanded=true]::after{transform:rotate(45deg)}
+.dr .sl{display:none}.dr .sx[aria-expanded=true]+.sl{display:grid;gap:22px;padding:20px 0 24px;border-bottom:1px solid var(--ln)}.dr .sl section{padding:0}.dr .sl h3{font-size:19px}.dr .sl p{margin:4px 0 12px;color:var(--mu);font-size:14.5px;line-height:1.45}.dr .sl div{display:flex;flex-wrap:wrap;gap:8px}
+.dr .sl a{font:500 14.5px Inter!important;background:var(--tint);padding:9px 15px;border-radius:999px;border:0!important;letter-spacing:0!important;display:inline-block!important}.dr .sl a::after{content:none!important}
+.dr .sx[aria-expanded=true]+.sl{gap:0;padding:4px 0 12px}.dr .sl section{border-bottom:1px solid var(--ln)}.dr .sl section:last-child{border:0}
+.dr .gx{display:flex;justify-content:space-between;align-items:center;gap:16px;width:100%;background:none;border:0;color:var(--tx);text-align:left;padding:16px 4px;cursor:pointer;font:700 20px "Plus Jakarta Sans"}.dr .gx small{display:block;margin:4px 0 0;font:400 14px/1.4 Inter;color:var(--mu);letter-spacing:0;text-transform:none}.dr .gx::after{content:"+";flex:none;width:32px;height:32px;border-radius:50%;background:var(--tint);color:var(--or);display:grid;place-items:center;font-size:20px;transition:.3s}.dr .gx[aria-expanded=true]::after{transform:rotate(45deg);background:var(--or);color:#1F2024}
+.dr .sl section>div{display:none}.dr .gx[aria-expanded=true]+div{display:flex;flex-wrap:wrap;gap:8px;padding:2px 4px 18px;animation:pop .25s}
+body.mo{overflow:hidden}body.mo .top{transform:none!important}body.mo .ask,body.mo .ap{display:none}}
+@media (prefers-reduced-motion:reduce){.mt,.glow i{animation:none}}
+.hero{background:radial-gradient(900px 500px at 50% 0,var(--tint),transparent 70%),radial-gradient(var(--ln) 1.2px,transparent 1.2px) 0 0/28px 28px}
+h1{font-size:clamp(44px,7.2vw,96px);letter-spacing:-.035em}
+.tl2{display:flex;gap:10px 26px;justify-content:center;flex-wrap:wrap;margin:22px 0 0;color:var(--mu);font:600 14px "Plus Jakarta Sans"}.tl2 span::before{content:"\2713";color:var(--or);margin-right:8px;font-weight:800}
+.hw{animation:hf 7s ease-in-out infinite alternate}@keyframes hf{to{transform:translateY(-8px) rotate(-.6deg)}}
+section:has(>.w.au){--tx:#F6EFE8;--mu:#A89F96;--card:#1F1812;--ln:#33271D;--tint:#241912;background:#17130F;color:#F6EFE8;padding:112px 0!important}
+.ft2{background:#120E0B;color:#F6EFE8;padding:96px 0 32px}.ft2 .fcta{display:flex;justify-content:space-between;align-items:flex-end;gap:32px;flex-wrap:wrap;padding-bottom:64px;border-bottom:1px solid #2c221a}
+.ft2 .fcta h2{font-size:clamp(34px,5vw,64px);font-weight:800;max-width:16ch}.ft2 em{font:italic 400 1.1em "Instrument Serif",Georgia,serif;background:linear-gradient(100deg,var(--or),var(--or2));-webkit-background-clip:text;background-clip:text;color:transparent}
+.ft2 .fcta>div{display:grid;gap:16px;justify-items:start}.ft2 .mail{color:#A89F96;text-decoration:none;font-weight:600}.ft2 .mail:hover{color:var(--or)}
+.fgrid{display:grid;grid-template-columns:1.6fr repeat(4,1fr);gap:40px;padding:56px 0}.fgrid b{display:block;font:700 13px "Plus Jakarta Sans";letter-spacing:.12em;text-transform:uppercase;color:#A89F96;margin-bottom:16px}
+.fgrid a{display:block;color:#F6EFE8;text-decoration:none;padding:5px 0;opacity:.85;transition:.2s}.fgrid a:hover{color:var(--or);transform:translateX(4px)}.fgrid p{color:#A89F96;max-width:30ch}.ft2 .logo{font:800 28px "Plus Jakarta Sans"}.ft2 .logo i{color:var(--or);font-style:normal}
+.ft2 .so{display:flex;gap:10px;margin-top:18px}.ft2 .so a{width:42px;height:42px;border-radius:50%;border:1px solid #3a2d22;display:grid;place-items:center;font:700 13px "Plus Jakarta Sans";padding:0}.ft2 .so a:hover{background:var(--or);color:#1F2024;transform:none}
+.fwm{font:800 clamp(80px,21vw,300px)/.85 "Plus Jakarta Sans";letter-spacing:-.06em;text-align:center;color:transparent;-webkit-text-stroke:1.5px #3a2d22;user-select:none;margin:8px 0 28px}
+.fbt{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;color:#A89F96;font-size:14.5px}.fbt a{color:#A89F96;text-decoration:none}
+@media (max-width:860px){.fgrid{grid-template-columns:1fr 1fr}.fgrid>div:first-child{grid-column:1/-1}}
+.ask{position:fixed;right:18px;bottom:calc(18px + env(safe-area-inset-bottom,0px));z-index:70;display:flex;gap:10px;align-items:center;background:#1F2024;color:#fff;border:1px solid #3a3a40;border-radius:999px;padding:14px 26px;font:700 15.5px "Plus Jakarta Sans";cursor:pointer;box-shadow:0 18px 40px -12px rgba(0,0,0,.5);transition:transform .2s}.ask:hover{transform:translateY(-3px)}
+.ask i{width:9px;height:9px;border-radius:50%;background:var(--or);animation:pu 1.8s infinite}
+.ap{position:fixed;right:18px;bottom:calc(84px + env(safe-area-inset-bottom,0px));transform:translateY(20px);width:min(400px,calc(100vw - 24px));background:var(--card);border:1px solid var(--ln);border-radius:24px;box-shadow:0 40px 90px -20px rgba(0,0,0,.45);z-index:70;opacity:0;pointer-events:none;transition:.3s;overflow:hidden}.ap.on{opacity:1;pointer-events:auto;transform:none}
+.ah{display:flex;align-items:baseline;gap:10px;padding:16px 18px;border-bottom:1px solid var(--ln)}.ah b{font:800 17px "Plus Jakarta Sans"}.ah small{color:var(--mu);flex:1}.ah button{background:none;border:0;color:var(--tx);font-size:26px;cursor:pointer;line-height:1}
+.al{padding:16px;display:grid;gap:10px;max-height:min(300px,40vh);overflow:auto}.al p{margin:0;padding:10px 14px;border-radius:16px;font-size:15px;line-height:1.45;max-width:86%}.al .a{background:var(--tint)}.al .u{background:var(--or);color:#1F2024;justify-self:end}.al a{color:var(--or);font-weight:700}
+.aq{display:flex;gap:8px;flex-wrap:wrap;padding:0 16px 12px}.aq button{background:none;border:1px solid var(--ln);color:var(--tx);border-radius:999px;padding:7px 13px;font:600 13px Inter;cursor:pointer}.aq button:hover{border-color:var(--or)}
+#af{display:flex;gap:8px;padding:12px 16px 16px;border-top:1px solid var(--ln)}#af input{flex:1;min-width:0;background:var(--bg);color:var(--tx);border:1px solid var(--ln);border-radius:999px;padding:11px 16px;font:15px Inter}#af button{background:var(--or);color:#1F2024;border:0;border-radius:999px;padding:0 20px;font:700 14px "Plus Jakarta Sans";cursor:pointer}
+body{padding-bottom:0}
+.hero{background:radial-gradient(760px 520px at 88% 18%,var(--tint),transparent 70%);min-height:auto;padding:150px 0 96px;align-items:center}#wave,.glow{display:none}
+.hero .w{text-align:left}.hx{display:grid;grid-template-columns:1.05fr .95fr;gap:64px;align-items:center}
+.hl h1{font-size:clamp(42px,5.8vw,82px);max-width:12.5ch;margin:0;letter-spacing:-.04em;line-height:1.02}.hl .sub{margin:26px 0 32px;max-width:48ch}.hl .cta,.hl .tl2{justify-content:flex-start}.hl>*{animation:up .8s both}.hl>*:nth-child(2){animation-delay:.1s}.hl>*:nth-child(3){animation-delay:.2s}.hl>*:nth-child(4){animation-delay:.3s}.hl>*:nth-child(5){animation-delay:.4s}
+.hr{position:relative;min-height:540px}.hr::before{content:"";position:absolute;width:78%;aspect-ratio:1;right:2%;top:6%;border-radius:50%;background:linear-gradient(135deg,var(--or),var(--or2));opacity:.9}
+.hr>div{position:absolute;animation:up .9s both,bob 6s ease-in-out 1s infinite alternate}
+.c1{left:0;top:4%;width:74%;background:#1F2024;color:#F6EFE8;border-radius:26px;box-shadow:0 40px 80px -30px rgba(0,0,0,.55);overflow:hidden}
+.ch{display:flex;gap:10px;align-items:center;padding:16px 20px;border-bottom:1px solid #34343a;font:700 15px "Plus Jakarta Sans"}.ch i{width:9px;height:9px;border-radius:50%;background:#3ddc84;animation:pu 1.8s infinite}.ch small{margin-left:auto;color:#9a9aa3;font:500 13px Inter}
+.cb{padding:18px;display:grid;gap:10px}.cb p{margin:0;padding:11px 15px;border-radius:18px;font-size:15px;line-height:1.4;max-width:88%;animation:up .6s both}.cb .u{background:#34343a;justify-self:end;border-bottom-right-radius:4px}.cb .a{background:var(--or);color:#1F2024;border-bottom-left-radius:4px}
+.cb p:nth-child(1){animation-delay:.9s}.cb p:nth-child(2){animation-delay:1.7s}.cb p:nth-child(3){animation-delay:2.5s}.cb p:nth-child(4){animation-delay:3.3s}.cb .t b{display:inline-block;width:6px;height:6px;margin:0 2px;border-radius:50%;background:#1F2024;animation:pu2 1s infinite}.cb .t b:nth-child(2){animation-delay:.15s}.cb .t b:nth-child(3){animation-delay:.3s}
+.c2{right:0;bottom:12%;display:flex;gap:12px;align-items:center;background:var(--card);color:var(--tx);border:1px solid var(--ln);border-radius:20px;padding:14px 18px;box-shadow:0 24px 50px -20px rgba(0,0,0,.35);animation-delay:2s,1s!important}.c2 .av{width:42px;height:42px;border-radius:50%;background:var(--tint);color:var(--or);display:grid;place-items:center;font:800 14px "Plus Jakarta Sans"}.c2 b,.c3 b{display:block;font:700 14.5px "Plus Jakarta Sans"}.c2 small,.c3 small{color:var(--mu);font-size:13px}.c2 em{font:700 11.5px "Plus Jakarta Sans";font-style:normal;background:var(--or);color:#1F2024;padding:4px 10px;border-radius:999px}
+.c3{right:6%;top:0;background:var(--card);color:var(--tx);border:1px solid var(--ln);border-radius:18px;padding:14px 18px;box-shadow:0 24px 50px -20px rgba(0,0,0,.35);animation-delay:2.6s,1.6s!important}
+.hr .cap{position:absolute;left:0;bottom:0;color:var(--mu);font-size:12.5px}
+@media (max-width:900px){.hero{padding:112px 0 64px}.hx{grid-template-columns:1fr;gap:44px}.hl h1{max-width:none}.hr{min-height:470px}.c1{width:88%}.c2{right:0;bottom:6%}.c3{right:0;top:-4%}}
+@media (max-width:420px){.hr{min-height:440px}.c2{padding:12px 14px}}
+.sr{padding:150px 0 130px}.srk{display:inline-block;font:700 13px "Plus Jakarta Sans";letter-spacing:.16em;text-transform:uppercase;color:var(--or);margin-bottom:28px}
+.srt{margin:0;max-width:1020px;font:800 clamp(30px,5.2vw,68px)/1.1 "Plus Jakarta Sans";letter-spacing:-.04em}.srt span{opacity:.15;transition:opacity .45s,transform .45s;display:inline-block;transform:translateY(8px)}.srt span.on{opacity:1;transform:none}
+.srt span.k{font:italic 400 1.16em/1 "Instrument Serif",Georgia,serif;letter-spacing:-.01em;color:var(--or)}
+@media (prefers-reduced-motion:reduce){.srt span{opacity:1;transform:none}}
+.hero,.pn{--tx:#F6EFE8;--mu:#A89F96;--card:#1F1812;--ln:#33271D;--tint:#241912;color:var(--tx)}
+.hero{min-height:100svh;padding:132px 0 96px;background:radial-gradient(620px circle at var(--sx,72%) var(--sy,28%),rgba(231,107,56,.24),transparent 62%),linear-gradient(rgba(255,255,255,.035) 1px,transparent 1px) 0 0/64px 64px,linear-gradient(90deg,rgba(255,255,255,.035) 1px,transparent 1px) 0 0/64px 64px,#120E0B}
+.hero .hl h1{font-size:clamp(46px,6.4vw,92px);max-width:11ch}
+.scue{position:absolute;left:50%;bottom:26px;transform:translateX(-50%);z-index:3;display:flex;gap:10px;align-items:center;color:var(--mu);font:600 12.5px "Plus Jakarta Sans";letter-spacing:.16em;text-transform:uppercase;text-decoration:none}.scue i{width:22px;height:36px;border:1.5px solid var(--mu);border-radius:12px;position:relative}.scue i::after{content:"";position:absolute;left:50%;top:7px;width:4px;height:8px;margin-left:-2px;border-radius:2px;background:var(--or);animation:sd 1.6s infinite}@keyframes sd{60%,100%{transform:translateY(14px);opacity:0}}
+.pn{background:#120E0B;padding:120px 0 140px;position:relative;z-index:1}.pn .pl{margin:0;padding:6vh 0;max-width:19ch;font:800 clamp(32px,5.6vw,76px)/1.06 "Plus Jakarta Sans";letter-spacing:-.04em}.pn .pl b{color:var(--or)}
+.pn .pk{font:italic 400 clamp(40px,7vw,104px)/1 "Instrument Serif",Georgia,serif;letter-spacing:-.01em;color:var(--or);max-width:none}
+.pn .pb{display:flex;gap:24px;align-items:center;flex-wrap:wrap;border-top:1px solid var(--ln);margin-top:32px;padding-top:36px;font-size:clamp(18px,2vw,24px);color:var(--tx);font-weight:600}
+@media (max-width:900px){.hero{padding:104px 0 90px}.scue{display:none}}
+.hl h1{margin:0 0 34px}.sr{padding:150px 0 70px}
+.pnw{display:grid;grid-template-columns:1.35fr .65fr;gap:56px;align-items:start}.nt{position:sticky;top:130px;display:grid;gap:12px;margin-top:6vh}.nt small{font:700 12.5px "Plus Jakarta Sans";letter-spacing:.16em;text-transform:uppercase;color:var(--mu)}
+.nt div{background:var(--card);border:1px solid var(--ln);border-radius:18px;padding:16px 18px;box-shadow:0 20px 40px -22px rgba(0,0,0,.6);animation:bob 5s ease-in-out infinite alternate}.nt div:nth-of-type(2){animation-delay:-1.6s}.nt div:nth-of-type(3){animation-delay:-3.2s}
+.nt b{display:flex;justify-content:space-between;font:700 14px "Plus Jakarta Sans"}.nt em{font:500 12.5px Inter;font-style:normal;color:var(--or)}.nt span{display:block;margin-top:6px;color:var(--mu);font-size:15px}.nt p{margin:6px 0 0;font:italic 400 28px "Instrument Serif",Georgia,serif;color:var(--or)}
+@media (max-width:900px){.pnw{grid-template-columns:1fr}.nt{position:static;margin:20px 0 0}}
+.hero{display:flex;align-items:center;overflow:hidden;--k:1}
+.orb{position:absolute;left:50%;top:50%;width:1000px;height:1000px;margin:-500px 0 0 -500px;transform:scale(var(--k));pointer-events:none;z-index:0}
+.core{position:absolute;left:50%;top:50%;width:620px;height:620px;margin:-310px;border-radius:50%;background:radial-gradient(circle,rgba(231,107,56,.5),rgba(231,107,56,.1) 48%,transparent 70%);animation:cp3 5s ease-in-out infinite}@keyframes cp3{50%{transform:scale(1.12);opacity:.8}}
+.rg{position:absolute;inset:0;animation:spin 70s linear infinite}.rg.rv2{animation-direction:reverse;animation-duration:55s}@keyframes spin{to{transform:rotate(360deg)}}
+.rg::before{content:"";position:absolute;left:50%;top:50%;width:calc(var(--r)*2);height:calc(var(--r)*2);margin:calc(var(--r)*-1) 0 0 calc(var(--r)*-1);border:1px dashed rgba(246,239,232,.16);border-radius:50%}
+.nd{position:absolute;left:50%;top:50%;transform:rotate(var(--a)) translateX(var(--r)) rotate(calc(var(--a)*-1)) translate(-50%,-50%)}
+.nd .cp{display:inline-flex;align-items:center;gap:.55em;font:600 15px "Plus Jakarta Sans";white-space:nowrap;padding:.6em 1.05em .6em .6em;border-radius:999px;background:rgba(31,24,18,.88);border:1px solid rgba(246,239,232,.14);color:#F6EFE8;box-shadow:0 18px 40px -16px rgba(0,0,0,.7);animation:spin 70s linear infinite reverse}.rv2 .nd .cp{animation-duration:55s;animation-direction:normal}
+.nd .cp i{width:1.9em;height:1.9em;border-radius:50%;display:grid;place-items:center;font:800 .78em "Plus Jakarta Sans";font-style:normal;color:#fff;background:var(--c)}
+.hero .hc{text-align:center;position:relative;z-index:2}.hero .hc h1{font-size:clamp(44px,7vw,104px);max-width:none;margin:0 auto 38px;line-height:1.01;text-shadow:0 4px 40px rgba(18,14,11,.9)}.hc .eb{margin-inline:auto}.hc .cta,.hc .tl2{justify-content:center}
+.out{position:absolute;z-index:2;background:rgba(31,24,18,.9);border:1px solid var(--ln);border-radius:18px;padding:14px 18px;box-shadow:0 24px 50px -20px rgba(0,0,0,.7);animation:bob 5s ease-in-out infinite alternate}.out b{display:block;font:700 15px "Plus Jakarta Sans";padding-left:16px;position:relative}.out b::before{content:"";position:absolute;left:0;top:7px;width:8px;height:8px;border-radius:50%;background:#3ddc84}.out small{color:var(--mu);font-size:13px;padding-left:16px}
+.o1{left:6%;bottom:16%}.o2{right:6%;bottom:22%;animation-delay:-2.5s}
+@media (max-width:1100px){.hero{--k:.78}}
+@media (max-width:700px){.hero{--k:.5}.rv2{display:none}.nd:nth-child(2){display:none}.nd .cp{opacity:.55}.nd .cp{font-size:26px}.out{display:none}.hero .hc h1{font-size:clamp(40px,12vw,64px)}}
+@media (prefers-reduced-motion:reduce){.rg,.nd .cp,.core{animation:none}}
+.cl{padding-top:40px}.cb2{display:grid;grid-template-columns:1.2fr .8fr;gap:28px;background:var(--card);border:1px solid var(--ln);border-radius:32px;padding:36px;max-width:1000px;margin:0 auto}
+.ci label{display:grid;grid-template-columns:1fr auto;gap:10px 12px;margin-bottom:28px;font:600 16px "Plus Jakarta Sans"}.ci output{color:var(--or);font-weight:800}.ci input{grid-column:1/-1;width:100%;accent-color:var(--or);height:30px;margin:0}
+.cr{background:#120E0B;color:#F6EFE8;border-radius:24px;padding:30px;display:flex;flex-direction:column;gap:6px;justify-content:center}.cr small{color:#A89F96;font:700 12.5px "Plus Jakarta Sans";letter-spacing:.14em;text-transform:uppercase}.cr b{font:800 clamp(40px,6vw,60px) "Plus Jakarta Sans";color:var(--or);line-height:1.05;letter-spacing:-.03em}.cr span{color:#A89F96}.cr p{margin:10px 0 18px;font-weight:600}.cr .btn{justify-content:center;text-align:center}.cr em{font-style:normal;font-size:13px;color:#A89F96;margin-top:10px}
+.mcta{display:none}
+@media (max-width:760px){.cb2{grid-template-columns:1fr;padding:22px;border-radius:26px}.cl{padding-top:20px}}
+@media (max-width:700px){.mcta{display:flex;position:fixed;left:14px;bottom:calc(18px + env(safe-area-inset-bottom,0px));z-index:70;background:var(--or);color:#1F2024;font:700 15px "Plus Jakarta Sans";padding:15px 22px;border-radius:999px;text-decoration:none;box-shadow:0 14px 30px -10px var(--or);opacity:0;pointer-events:none;transform:translateY(20px);transition:.3s}.mcta.on{opacity:1;pointer-events:auto;transform:none}body.mo .mcta{display:none}}
+#wf{display:flex;gap:8px;min-width:0}#wf input{flex:1;min-width:0;width:auto}#wf button{flex:none}
+#net{position:absolute;inset:0;width:100%;height:100%;z-index:0;-webkit-mask-image:radial-gradient(ellipse 62% 52% at 50% 46%,rgba(0,0,0,.22),#000 88%);mask-image:radial-gradient(ellipse 62% 52% at 50% 46%,rgba(0,0,0,.22),#000 88%)}
+.cx{display:inline-flex;background:var(--tint);border-radius:999px;padding:4px;margin-top:22px}.cx button{border:0;background:none;color:var(--tx);font:700 14px "Plus Jakarta Sans";padding:10px 20px;border-radius:999px;cursor:pointer}.cx button.on{background:var(--or);color:#1F2024}
+.hero{background:radial-gradient(700px circle at var(--sx,50%) var(--sy,38%),rgba(231,107,56,.13),transparent 62%),#0D0A08}
+.hz{position:absolute;left:-25%;width:150%;bottom:-420px;height:560px;border-radius:50%;z-index:0;pointer-events:none;background:radial-gradient(ellipse at 50% 0,rgba(231,107,56,.38),rgba(231,107,56,.08) 38%,transparent 66%);border-top:1px solid rgba(255,154,92,.6);box-shadow:0 -24px 110px rgba(231,107,56,.38);animation:hzb 7s ease-in-out infinite alternate}@keyframes hzb{to{opacity:.65;transform:translateY(14px)}}
+.hero .out{display:none}
+@media (prefers-reduced-motion:reduce){.hz{animation:none}}
+@media (max-width:700px){.contact a[href^="mailto"],.fin a[href^="mailto"],.fin a[href*="wa.me"]{min-height:44px;display:inline-flex;align-items:center}#qs button,.cx button{min-height:44px}}
+.wd{background:var(--tint)}.wg{display:grid;grid-template-columns:1fr 1.05fr;gap:64px;align-items:center}
+.wl h2{font-size:clamp(34px,4.6vw,58px);font-weight:800;letter-spacing:-.035em;max-width:14ch}.wl h2 em{font:italic 400 1.1em "Instrument Serif",Georgia,serif;color:var(--or)}.wl>p{color:var(--mu);margin:20px 0 24px;max-width:50ch}
+.wc{list-style:none;padding:0;margin:0 0 30px;display:grid;gap:12px}.wc li{display:flex;gap:12px;align-items:flex-start}.wc li::before{content:"\2713";flex:none;width:24px;height:24px;border-radius:50%;background:var(--or);color:#1F2024;display:grid;place-items:center;font:800 13px sans-serif}.wa2{display:flex;gap:12px;flex-wrap:wrap}
+.wr{position:relative;padding-bottom:30px}.bw{background:var(--card);border:1px solid var(--ln);border-radius:20px;box-shadow:0 40px 80px -30px rgba(120,60,20,.45);overflow:hidden;position:relative}
+.bb{display:flex;gap:6px;align-items:center;padding:12px 16px;border-bottom:1px solid var(--ln)}.bb i{width:10px;height:10px;border-radius:50%;background:var(--ln)}.bb span{margin-left:10px;flex:1;background:var(--tint);border-radius:999px;padding:4px 14px;font-size:12.5px;color:var(--mu)}
+.vp{height:380px;overflow:hidden}.sc2{animation:scr 16s ease-in-out infinite alternate}@keyframes scr{to{transform:translateY(-52%)}}
+.sc2 u,.sc3 u{display:block;text-decoration:none}.sc2 s,.sc3 s{display:block;height:8px;border-radius:4px;background:var(--ln);margin:10px 0;width:80%}.sc2 s.sh,.sc3 s.sh{width:55%}
+.sc2 em,.sc3 em{font:700 12px "Plus Jakarta Sans";font-style:normal;background:var(--or);color:#1F2024;padding:8px 16px;border-radius:999px;display:inline-block;margin-top:10px}
+.sc2 h4,.sc3 h4{font:800 26px/1.1 "Plus Jakarta Sans";margin:0 0 10px}.x1{display:flex;gap:14px;align-items:center;padding:16px 22px}.x1 span{width:46px;height:8px;border-radius:4px;background:var(--ln)}.x1 em{margin:0 0 0 auto}
+.x2{padding:44px 26px;background:linear-gradient(135deg,var(--tint),var(--card))}.x3{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;padding:24px 22px}.x3 u{height:90px;border-radius:14px;background:var(--tint);border:1px solid var(--ln)}
+.x4{padding:34px 26px;background:var(--or)}.x4 s{background:rgba(31,32,36,.25)}.x5{display:grid;grid-template-columns:1fr 1fr;gap:12px;padding:24px 22px}.x5 u{height:110px;border-radius:14px;background:var(--tint)}.x6{padding:44px 26px;text-align:center;background:#17130F;color:#F6EFE8}.x6 h4{font-size:24px}.x7{height:60px;background:var(--tint)}
+.cbub{position:absolute;left:18px;bottom:18px;background:#1F2024;color:#fff;display:flex;gap:10px;align-items:center;border-radius:18px;padding:10px 16px 10px 10px;font:600 13px "Plus Jakarta Sans";box-shadow:0 14px 30px -10px rgba(0,0,0,.5);animation:bob 4s ease-in-out infinite alternate}.cbub b{width:30px;height:30px;border-radius:50%;background:var(--or);color:#1F2024;display:grid;place-items:center;font-size:12px}
+.ph{position:absolute;right:-14px;bottom:0;width:150px;height:300px;background:var(--card);border:6px solid #1F2024;border-radius:30px;overflow:hidden;box-shadow:0 30px 50px -20px rgba(0,0,0,.5);animation:bob 5s ease-in-out infinite alternate}.sc3{padding:12px}.sc3 h4{font-size:15px;margin:12px 0 4px}.y1{height:70px;border-radius:12px;background:linear-gradient(135deg,var(--or),var(--or2))}.y2{height:60px;margin-top:12px;border-radius:12px;background:var(--tint)}
+.wp{margin-top:72px}.wp>div{display:flex;flex-direction:column}.wp h3{margin-top:0}.ln2{margin-top:auto;padding-top:14px;font:700 15px "Plus Jakarta Sans";color:var(--or);text-decoration:none}
+@media (max-width:900px){.wg{grid-template-columns:1fr;gap:44px}.vp{height:310px}.ph{width:112px;height:226px;right:-4px}.wp{margin-top:48px}}
+@media (prefers-reduced-motion:reduce){.sc2,.cbub,.ph{animation:none}}
+/* ===== Markase redesign layer ===== */
+.hero{background:#0A0706!important}
+.mx-bg{position:absolute;inset:0;z-index:0;pointer-events:none;overflow:hidden}
+.mx-bg b{position:absolute;border-radius:50%;filter:blur(90px);opacity:.5;will-change:transform;animation:mxd 16s ease-in-out infinite alternate}
+.mx-bg .a1{width:560px;height:560px;left:-8%;top:-12%;background:#e76b38}
+.mx-bg .a2{width:520px;height:520px;right:-10%;top:6%;background:#7c5cff;opacity:.28;animation-delay:-5s}
+.mx-bg .a3{width:480px;height:480px;left:34%;bottom:-24%;background:#ff4d6d;opacity:.3;animation-delay:-9s}
+@keyframes mxd{to{transform:translate(70px,50px) scale(1.15)}}
+.mx-floor{position:absolute;left:-50%;right:-50%;bottom:-8%;height:62%;transform:perspective(520px) rotateX(62deg);transform-origin:50% 100%;background:linear-gradient(rgba(255,154,92,.5) 1px,transparent 1px) 0 0/72px 72px,linear-gradient(90deg,rgba(255,154,92,.5) 1px,transparent 1px) 0 0/72px 72px;animation:mxf 3.2s linear infinite;-webkit-mask-image:linear-gradient(to top,#000 15%,transparent 85%);mask-image:linear-gradient(to top,#000 15%,transparent 85%);opacity:.55}
+@keyframes mxf{to{background-position:0 72px,72px 0}}
+.mx-sweep{position:absolute;top:-30%;left:-40%;width:45%;height:160%;transform:rotate(18deg);background:linear-gradient(90deg,transparent,rgba(255,255,255,.07),transparent);animation:mxs 9s ease-in-out infinite}
+@keyframes mxs{0%{left:-50%}60%,100%{left:120%}}
+.mx-tick{position:absolute;left:0;right:0;bottom:0;z-index:3;overflow:hidden;border-top:1px solid rgba(255,255,255,.1);background:rgba(10,7,6,.6);backdrop-filter:blur(8px);padding:14px 0}
+.mx-tick div{display:flex;gap:44px;width:max-content;animation:mxt 38s linear infinite}
+.mx-tick span{font:600 13px "Plus Jakarta Sans";letter-spacing:.14em;text-transform:uppercase;color:#cfc4b9;white-space:nowrap}
+.mx-tick span::before{content:"✦";color:#ff9a5c;margin-right:44px}
+@keyframes mxt{to{transform:translateX(-50%)}}
+.scue{bottom:64px!important}
+.hero .hc h1{background:linear-gradient(180deg,#fff 30%,#c9bbad);-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent;text-shadow:none}
+.hero .hc h1 .rw{background:linear-gradient(90deg,#ff9a5c,#ff4d6d 60%,#ff9a5c);background-size:200% 100%;-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent;animation:mxg 5s linear infinite}
+@keyframes mxg{to{background-position:200% 0}}
+.mx-eng{position:relative}
+.mx-k{display:inline-block;font:700 13px "Plus Jakarta Sans";letter-spacing:.16em;text-transform:uppercase;color:var(--or);margin-bottom:16px}
+.mx-eng h2{font-size:clamp(32px,4.6vw,56px);max-width:16ch;margin-bottom:48px}
+.mx-g{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.mx-c{position:relative;overflow:hidden;display:flex;flex-direction:column;gap:12px;min-height:250px;padding:30px;border-radius:28px;background:var(--card);border:1px solid var(--ln);text-decoration:none;transition:transform .35s,border-color .35s,box-shadow .35s;transform-style:preserve-3d}
+.mx-c::before{content:"";position:absolute;inset:0;background:radial-gradient(320px circle at var(--px,50%) var(--py,0),rgba(231,107,56,.2),transparent 60%);opacity:0;transition:opacity .3s}
+.mx-c:hover{border-color:var(--or);box-shadow:0 24px 60px -24px rgba(231,107,56,.5)}.mx-c:hover::before{opacity:1}
+.mx-c>*{position:relative}
+.mx-n{font:800 14px "Plus Jakarta Sans";color:var(--or);letter-spacing:.1em}
+.mx-c h3{font-size:25px}.mx-c p{margin:0;color:var(--mu);font-size:16px}
+.mx-c em{margin-top:auto;font:700 14.5px "Plus Jakarta Sans";font-style:normal;color:var(--or)}
+.mx-c.mm{grid-column:span 2;background:linear-gradient(135deg,#e76b38,#ff9a5c 70%,#ffb27d);border:0;color:#1F2024}.mx-c.mm p,.mx-c.mm em,.mx-c.mm .mx-n{color:#1F2024}.mx-c.mm h3{font-size:clamp(30px,3.4vw,42px)}
+.mx-c.mw2{grid-column:span 2}
+.mx-t{display:flex;flex-wrap:wrap;gap:8px}.mx-t span{padding:6px 14px;border-radius:999px;background:rgba(255,255,255,.4);font:600 13.5px "Plus Jakarta Sans"}
+.mx-badge{align-self:flex-start;padding:5px 12px;border-radius:999px;background:#1F2024;color:#fff;font:700 12px "Plus Jakarta Sans";letter-spacing:.08em;text-transform:uppercase}
+@supports (animation-timeline:view()){.mx-c,.sv,.cg>*,.ig>*,.wd .wg>*{animation:mxr both linear;animation-timeline:view();animation-range:entry 0% entry 55%}@keyframes mxr{from{scale:.96}to{scale:1}}}
+section:not(.hero) h2{background:linear-gradient(180deg,var(--tx) 55%,var(--mu));-webkit-background-clip:text;background-clip:text}
+@media (max-width:900px){.mx-g{grid-template-columns:1fr}.mx-c.mm,.mx-c.mw2{grid-column:auto}.mx-bg b{filter:blur(60px)}.mx-floor{height:48%}}
+@media (prefers-reduced-motion:reduce){.mx-bg b,.mx-floor,.mx-sweep,.mx-tick div,.hero .hc h1 .rw{animation:none}}
+
+/* ===== New hero ===== */
+.hero{background:#0A0706!important;display:flex;align-items:center;min-height:100svh;padding:120px 0 90px!important;position:relative;overflow:hidden}
+.hz,#wave,.hero .out,.mx-bg{display:none!important}
+.mh-bg{position:absolute;inset:0;z-index:0;pointer-events:none;overflow:hidden}
+.mh-aur{position:absolute;left:50%;top:50%;width:140vmax;height:140vmax;margin:-70vmax 0 0 -70vmax;background:conic-gradient(from 0deg,rgba(231,107,56,.0),rgba(231,107,56,.38),rgba(124,92,255,.0) 35%,rgba(255,77,109,.3) 55%,rgba(231,107,56,0) 80%,rgba(231,107,56,.38));filter:blur(90px);opacity:.55;animation:mhr 40s linear infinite}
+@keyframes mhr{to{transform:rotate(360deg)}}
+.mh-bg i{position:absolute;border-radius:50%;filter:blur(80px);animation:mhd 14s ease-in-out infinite alternate}
+.mh-bg .o1{width:380px;height:380px;left:-6%;top:8%;background:#e76b38;opacity:.4}
+.mh-bg .o2{width:340px;height:340px;right:-4%;top:-4%;background:#7c5cff;opacity:.3;animation-delay:-4s}
+.mh-bg .o3{width:320px;height:320px;right:12%;bottom:-8%;background:#ff4d6d;opacity:.28;animation-delay:-8s}
+@keyframes mhd{to{transform:translate(50px,40px) scale(1.18)}}
+.mh-dots{position:absolute;inset:0;background:radial-gradient(rgba(255,255,255,.22) 1px,transparent 1.4px) 0 0/30px 30px;-webkit-mask-image:radial-gradient(70% 60% at 50% 45%,#000,transparent 75%);mask-image:radial-gradient(70% 60% at 50% 45%,#000,transparent 75%);opacity:.5}
+.mh-w{position:relative;z-index:2;display:grid;grid-template-columns:1.05fr .95fr;gap:56px;align-items:center;text-align:left}
+.mh-copy h1{font-size:clamp(40px,5.6vw,82px);line-height:1.02;max-width:12ch;margin:0 0 22px;color:#fff}
+.mh-copy h1 .rw{display:block;background:linear-gradient(90deg,#ff9a5c,#ff4d6d 55%,#ff9a5c);background-size:200% 100%;-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent;animation:mhg 5s linear infinite}
+@keyframes mhg{to{background-position:200% 0}}
+.mh-sub{font-size:clamp(17px,1.5vw,20px);color:#cdbfb2;max-width:46ch;margin:0 0 30px}
+.mh-copy .cta,.mh-copy .tl2{justify-content:flex-start}
+.mh-chips{display:flex;flex-wrap:wrap;gap:10px;margin-top:26px}
+.mh-chips span{padding:8px 15px;border-radius:999px;background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.14);color:#f1e6dc;font:600 13.5px "Plus Jakarta Sans";backdrop-filter:blur(8px)}
+.mh-scene{position:relative;height:540px;perspective:1100px}
+.mh-br{position:absolute;inset:30px 0 30px 6%;border-radius:22px;background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.16);box-shadow:0 40px 90px -30px rgba(231,107,56,.55);backdrop-filter:blur(14px);transform:rotateY(-12deg) rotateX(5deg);overflow:hidden;animation:mhb 8s ease-in-out infinite alternate}
+@keyframes mhb{to{transform:rotateY(-6deg) rotateX(2deg) translateY(-8px)}}
+.mh-bar{display:flex;gap:7px;align-items:center;padding:13px 16px;border-bottom:1px solid rgba(255,255,255,.1)}
+.mh-bar i{width:10px;height:10px;border-radius:50%;background:rgba(255,255,255,.28)}.mh-bar u{margin-left:12px;text-decoration:none;font:500 12px Inter;color:#a89f96;background:rgba(255,255,255,.07);padding:4px 14px;border-radius:99px}
+.mh-pg{position:relative;padding:22px;height:calc(100% - 46px)}
+.mh-nv{display:flex;gap:10px;align-items:center;margin-bottom:34px}.mh-nv b{width:26px;height:26px;border-radius:8px;background:linear-gradient(135deg,#e76b38,#ff9a5c);margin-right:auto}.mh-nv span{width:44px;height:7px;border-radius:9px;background:rgba(255,255,255,.2)}
+.mh-t1,.mh-t2{height:20px;border-radius:9px;background:rgba(255,255,255,.88);margin-bottom:12px;animation:mhw 5s ease-in-out infinite alternate}.mh-t1{width:72%}.mh-t2{width:48%;background:linear-gradient(90deg,#ff9a5c,#ff4d6d)}
+@keyframes mhw{from{transform:scaleX(.4)}to{transform:scaleX(1)}}.mh-t1,.mh-t2{transform-origin:left}
+.mh-bt{width:128px;height:34px;border-radius:99px;background:linear-gradient(135deg,#e76b38,#ff9a5c);margin:22px 0 28px;box-shadow:0 10px 30px -8px rgba(231,107,56,.8)}
+.mh-cards{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}.mh-cards s{height:92px;border-radius:14px;background:rgba(255,255,255,.09);border:1px solid rgba(255,255,255,.1)}
+.mh-scan{position:absolute;left:0;right:0;height:70px;top:0;background:linear-gradient(180deg,transparent,rgba(255,154,92,.22),transparent);border-bottom:1px solid rgba(255,154,92,.7);animation:mhs 4.5s linear infinite}
+@keyframes mhs{from{top:-70px}to{top:100%}}
+.mh-f{position:absolute;display:flex;gap:11px;align-items:center;padding:12px 16px;border-radius:16px;background:rgba(24,18,14,.82);border:1px solid rgba(255,255,255,.16);backdrop-filter:blur(12px);box-shadow:0 20px 40px -16px rgba(0,0,0,.7);color:#fff;font:500 14px/1.3 Inter;animation:mhf 6s ease-in-out infinite alternate}
+.mh-f small{display:block;font-size:11.5px;color:#a89f96;letter-spacing:.04em}.mh-f b{font:700 14px "Plus Jakarta Sans"}
+.mh-f em{font-style:normal;width:32px;height:32px;border-radius:50%;display:grid;place-items:center;background:linear-gradient(135deg,#e76b38,#ff9a5c);color:#1F2024;font-weight:800}
+.mh-f.mg1,.mh-f.mg2{flex-direction:column;align-items:flex-start;gap:3px;max-width:230px}
+.mh-f.mg1{left:-2%;top:30%}.mh-f.mg2{left:6%;top:47%;background:linear-gradient(135deg,#e76b38,#ff9a5c);color:#1F2024;animation-delay:-2s}.mh-f.mg2 small{color:#4a2410}
+.mh-f.mg3{right:-2%;top:8%;animation-delay:-3s}.mh-f.mg4{right:2%;bottom:6%;animation-delay:-1s}
+@keyframes mhf{to{transform:translateY(-14px)}}
+.scue{bottom:22px!important}
+@media (max-width:900px){.hero{padding:104px 0 84px!important;min-height:auto}.mh-w{grid-template-columns:1fr;gap:34px;text-align:center}.mh-copy h1{margin-inline:auto;font-size:clamp(38px,11vw,60px)}.mh-sub{margin-inline:auto}.mh-copy .cta,.mh-copy .tl2,.mh-chips{justify-content:center}.mh-copy .btn{width:100%;justify-content:center}.mh-scene{height:380px;max-width:440px;margin:0 auto;width:100%}.mh-br{inset:20px 4% 24px 4%;transform:none;animation:none}.mh-cards s{height:56px}.mh-f{padding:9px 12px;font-size:12.5px}.mh-f.mg1{left:0;top:26%}.mh-f.mg2{left:4%;top:44%}.mh-f.mg3{right:0;top:2%}.mh-f.mg4{right:0;bottom:2%}.mh-f.mg4 small{display:none}.scue{display:none}.mh-chips span{font-size:12.5px;padding:7px 12px}}
+@media (max-width:900px){.mh-copy h1,.mh-copy h1 .rw{text-align:center}}
+@media (prefers-reduced-motion:reduce){.mh-aur,.mh-bg i,.mh-br,.mh-f,.mh-scan,.mh-t1,.mh-t2,.mh-copy h1 .rw{animation:none}}
+
+.mx-eng .w{text-align:center}.mx-eng h2{margin-inline:auto}.mx-c{text-align:left}.mx-g{align-items:stretch}
+.wy{align-items:stretch}.wyc{display:flex;flex-direction:column;align-items:flex-start}
+.fl{align-items:stretch}.fl>.fn{height:100%}
+.gu{margin-top:28px}
+.msgs{height:auto;min-height:190px;max-height:300px}
+@media (max-width:900px){.mx-c{min-height:0}}
+
+.proof+section{padding-top:80px!important}
+@media (max-width:900px){
+.mh-copy{display:flex;flex-direction:column;align-items:center}.mh-copy .eb{margin-bottom:22px}.mh-chips,.mh-f.mg4{display:none}
+.ig>*:last-child:nth-child(odd){grid-column:1/-1}
+.mx-eng h2{margin-bottom:32px}}
+
+/* minimalist hero */
+.mh-aur,.mh-dots,.mh-bg .o2,.mh-bg .o3,.mh-chips,.mh-f.mg3,.mh-f.mg4,.mh-scan,.mh-sweep{display:none!important}
+.mh-bg .o1{width:640px;height:640px;left:50%;top:50%;margin:-320px 0 0 -320px;opacity:.22;filter:blur(120px);animation:none}
+.mh-copy h1 .rw{animation:none;background:none;-webkit-text-fill-color:#ff9a5c;color:#ff9a5c}
+.mh-br{box-shadow:0 30px 70px -40px rgba(231,107,56,.4);animation:none;transform:rotateY(-8deg) rotateX(3deg)}
+.mh-f{animation:none}
+@media (max-width:900px){.mh-br{transform:none}.mh-bg .o1{width:420px;height:420px;margin:-210px 0 0 -210px}}
+.mh-copy h1{max-width:14ch}
+@media (max-width:900px){.mh-copy .eb{font-size:12.5px;padding:8px 14px;gap:8px;text-align:center}}
+@media (max-width:900px){.mh-copy h1{max-width:none}}
+</style>
+<style>.pill a{font:600 14.5px "Plus Jakarta Sans";color:var(--tx);text-decoration:none;padding:12px 18px;border-radius:999px;cursor:pointer;white-space:nowrap;transition:.2s;display:inline-block}.pill a:hover,.pill a[aria-expanded=true]{background:var(--or);color:#1F2024}.pan h3 a{font:inherit;background:none;padding:0;border-radius:0;color:inherit;text-decoration:none}.pan h3 a:hover{background:none;color:var(--or)}</style>
+<style>/* mobile fixes 28 Nov */
+.tr{grid-template-columns:repeat(auto-fit,minmax(230px,1fr))}
+@media(max-width:900px){.wy{grid-template-columns:1fr 1fr}.wr{overflow:hidden;padding-right:0;padding-bottom:20px}.ph{right:10px;width:104px;height:210px}.bw{max-width:calc(100% - 20px)}.cs{padding:22px}.cs h3{margin-top:4px}.cs dl{margin-top:10px}}
+@media(max-width:560px){.wy{grid-template-columns:1fr}}
+</style>
+<style>.al .a a{color:var(--or);font-weight:700;text-decoration:none}.al .a a:hover{text-decoration:underline}.aq{max-height:96px;overflow:auto}.ty{display:inline-flex;gap:4px;padding:3px 0}.ty i{width:6px;height:6px;border-radius:50%;background:var(--mu);animation:tyb 1s infinite}.ty i:nth-child(2){animation-delay:.15s}.ty i:nth-child(3){animation-delay:.3s}@keyframes tyb{0%,60%,100%{transform:translateY(0);opacity:.4}30%{transform:translateY(-4px);opacity:1}}</style><style>.pill a.dd::after{content:"";display:inline-block;width:5px;height:5px;margin:0 0 3px 8px;border:solid currentColor;border-width:0 1.6px 1.6px 0;transform:rotate(45deg)}.pan .mgx{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(3,1fr);gap:22px 26px}.pan .mgx.one{grid-template-columns:1fr;gap:14px}.pan .mgx ul{list-style:none;margin:0;padding:0;display:block}.pan .mgx a.mgh{display:block;font:700 16px "Plus Jakarta Sans",Inter,sans-serif;background:none;padding:0;border-radius:0;color:var(--tx)}.pan .mgx a.mgh:hover{background:none;color:var(--or)}.pan .mgx small{display:block;color:var(--mu);font-size:13px;line-height:1.45;margin:2px 0 8px}.pan .mgx ul a{display:block;background:none;padding:3px 0;border-radius:0;font-size:14px;color:var(--mu)}.pan .mgx ul a:hover{background:none;color:var(--or)}.pan .mgx .mgc{background:var(--tint);border-radius:18px;padding:16px 18px}.pan .mgx .mgc b{font-size:15px}.pan .mgx .mgc a.mgh{color:var(--or);margin-top:4px}.pan .mgx.one small{margin-bottom:0}</style><style>/* mobile width fix: marquee must never widen the page */html,body{overflow-x:clip;max-width:100%}.proof .w{min-width:0;max-width:100%}.mq{min-width:0;max-width:100%;contain:paint}
+.rvw{background:#0A0706;color:#F6EFE8}.rvw .hd p{color:#B9AEA4}.vw{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;height:600px;overflow:hidden;-webkit-mask-image:linear-gradient(180deg,transparent,#000 14%,#000 86%,transparent);mask-image:linear-gradient(180deg,transparent,#000 14%,#000 86%,transparent)}.vw .vc{overflow:hidden}.vw .vc>div{display:flex;flex-direction:column;gap:20px;animation:vup 60s linear infinite}.vw .vc:nth-child(2)>div{animation-direction:reverse;animation-duration:72s}.vw .vc:nth-child(3)>div{animation-duration:66s}.vw .vc:hover>div{animation-play-state:paused}@keyframes vup{to{transform:translateY(-50%)}}
+.vr{background:#17110F;border:1px solid #2B2420;border-radius:24px;padding:24px;display:flex;flex-direction:column;gap:12px;transition:border-color .3s,transform .3s}.vr:hover{border-color:var(--or);transform:scale(1.02)}.vr small{font:700 11px "Plus Jakarta Sans",sans-serif;letter-spacing:.08em;text-transform:uppercase;color:var(--or2)}.vr h4{font:700 18px/1.35 "Plus Jakarta Sans",sans-serif;margin:0}.vr p{margin:0;color:#B9AEA4;font-size:14.5px}.vr ul{list-style:none;display:flex;gap:10px;padding:0;margin:2px 0}.vr li{flex:1;background:#241A16;border-radius:14px;padding:10px 12px;font-size:12px;color:#B9AEA4}.vr li b{display:block;font:800 22px "Plus Jakarta Sans",sans-serif;color:var(--or2)}.vr .au{display:flex;gap:12px;align-items:center}.vr .au i{width:40px;height:40px;border-radius:50%;background:linear-gradient(135deg,var(--or),#7a2d12);display:grid;place-items:center;font:800 15px "Plus Jakarta Sans",sans-serif;font-style:normal;flex:none}.vr .au b{display:block;font:700 14px "Plus Jakarta Sans",sans-serif}.vr .au span{font-size:12.5px;color:#B9AEA4}
+@media(max-width:900px){.vw{grid-template-columns:1fr 1fr}.vw .vc:nth-child(3){display:none}}@media(max-width:600px){.vw{grid-template-columns:1fr;height:520px}.vw .vc:nth-child(2){display:none}}@media(prefers-reduced-motion:reduce){.vw{height:auto;-webkit-mask-image:none;mask-image:none}.vw .vc>div{animation:none}}
+</style><style id="gs-css">.gsw{display:inline-flex;flex-direction:column;align-items:center;gap:10px;max-width:100%}.gsw .gsx{font:600 14.5px/1.3 "Plus Jakarta Sans",Inter,sans-serif;color:inherit;text-decoration:underline;text-decoration-color:var(--or,#e76b38);text-decoration-thickness:2px;text-underline-offset:4px;text-align:center}.fin .gsw .gsx,.nx .gsw .gsx{color:#1F2024;text-decoration-color:#1F2024}.gsw .gsx:hover{opacity:.8}</style><!--SEO--><style>html,body{overflow-x:clip;max-width:100%}:root{--ort:#b5441a}:root[data-theme=dark]{--ort:#ff9a5c}@media(prefers-color-scheme:dark){:root:not([data-theme=light]){--ort:#ff9a5c}}body:has(.nv) :is(.k,p>a:not(.btn),li>a:not(.btn),aside h3,.dg h3,.fh,.tsw,.ic2,.in small,.in em,.bgc small,.bgc em,button[data-p] small,.bgrel a,main nav a,main span>a):not(footer *):not(.hero *):not(.dk *):not(.btn):not(.on){color:var(--ort)}body:has(.nv) :is(.nv .dd>button.on,.nv a.on){color:var(--ort)}@media(max-width:900px){footer a,footer nav a,.lgl a,.ftc a{display:inline-flex;align-items:center;min-height:40px}.toc a,.tc a,li>a[href^="#"]{display:block;padding-block:9px}details>summary{min-height:44px;box-sizing:border-box;padding-block:10px}.gsx{display:inline-block;padding:12px 4px}.sa,.exp,.bgrel a{display:inline-flex;align-items:center;min-height:40px}a.m,a.lg{min-height:40px;display:inline-flex;align-items:center}header a.b,.rt a.btn{min-height:40px;display:inline-flex;align-items:center}}</style><link rel="icon" href="https://markase.in/favicon.ico" sizes="48x48"><link rel="icon" type="image/svg+xml" href="https://markase.in/favicon.svg"><link rel="icon" type="image/png" sizes="192x192" href="https://markase.in/favicon-192.png"><link rel="apple-touch-icon" href="https://markase.in/apple-touch-icon.png"><link rel="manifest" href="https://markase.in/site.webmanifest"><link rel="canonical" href="https://markase.in/"><meta name="robots" content="index,follow,max-image-preview:large,max-snippet:-1,max-video-preview:-1"><meta name="theme-color" content="#0A0706"><meta name="author" content="Markase"><meta property="og:site_name" content="Markase"><meta property="og:locale" content="en_US"><meta property="og:locale:alternate" content="en_IN"><link rel="alternate" hreflang="en" href="https://markase.in/"><link rel="alternate" hreflang="x-default" href="https://markase.in/"><link rel="alternate" type="application/rss+xml" title="Markase blog" href="https://markase.in/feed.xml"><meta property="og:type" content="website"><meta property="og:title" content="Markase | Web Design, AI Chatbots &amp; Automation Agency"><meta property="og:description" content="Markase builds fast websites with an AI assistant and automation that answer, qualify and book clients around the clock. Free 30-minute audit. US and India."><meta property="og:url" content="https://markase.in/"><meta property="og:image" content="https://markase.in/assets/og-image.png"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:alt" content="Markase: websites with AI assistants that book clients"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="Markase | Web Design, AI Chatbots &amp; Automation Agency"><meta name="twitter:description" content="Markase builds fast websites with an AI assistant and automation that answer, qualify and book clients around the clock. Free 30-minute audit. US and India."><meta name="twitter:image" content="https://markase.in/assets/og-image.png"><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":["Organization","ProfessionalService"],"@id":"https://markase.in/#org","name":"Markase","url":"https://markase.in/","logo":{"@type":"ImageObject","@id":"https://markase.in/#logo","url":"https://markase.in/logo.png","contentUrl":"https://markase.in/logo.png","width":512,"height":512,"caption":"Markase"},"image":["https://markase.in/logo.png","https://markase.in/assets/og-image.png"],"alternateName":"Markase.in","slogan":"Websites with AI assistants that book clients","description":"Web design and AI automation agency. Fast websites with AI assistants and automation that answer, qualify and book clients.","email":"markasehq@gmail.com","telephone":"+91 8830376414","areaServed":[{"@type":"Country","name":"United States"},{"@type":"Country","name":"India"}],"sameAs":["https://instagram.com/themarkase","https://linkedin.com/in/markasee"],"foundingDate":"2021","contactPoint":[{"@type":"ContactPoint","contactType":"sales","email":"markasehq@gmail.com","telephone":"+91 8830376414","availableLanguage":["English","Hindi"]}],"knowsAbout":["Website design","AI chatbots","Business automation","SEO","WordPress","WooCommerce"],"hasOfferCatalog":{"@type":"OfferCatalog","name":"Markase services","itemListElement":[{"@type":"Offer","itemOffered":{"@type":"Service","name":"AI Development","url":"https://markase.in/ai/overview.html"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Automation","url":"https://markase.in/automation/overview.html"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Marketing","url":"https://markase.in/marketing/overview.html"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Web Development","url":"https://markase.in/websites/overview.html"}},{"@type":"Offer","itemOffered":{"@type":"Service","name":"Consulting","url":"https://markase.in/consulting/overview.html"}}]}},{"@type":"WebSite","@id":"https://markase.in/#site","url":"https://markase.in/","name":"Markase","alternateName":["Markase.in","Markase web design and AI automation"],"description":"Web design, AI chatbots and automation agency for businesses in the US and India.","publisher":{"@id":"https://markase.in/#org"},"inLanguage":"en"},{"@type":"ItemList","@id":"https://markase.in/#nav","name":"Markase main pages","itemListElement":[{"@type":"SiteNavigationElement","position":1,"name":"Websites","url":"https://markase.in/websites/"},{"@type":"SiteNavigationElement","position":2,"name":"AI Development","url":"https://markase.in/ai/"},{"@type":"SiteNavigationElement","position":3,"name":"Automation","url":"https://markase.in/automation/"},{"@type":"SiteNavigationElement","position":4,"name":"Marketing","url":"https://markase.in/marketing/"},{"@type":"SiteNavigationElement","position":5,"name":"Consulting","url":"https://markase.in/consulting/"},{"@type":"SiteNavigationElement","position":6,"name":"Our Work","url":"https://markase.in/work/"},{"@type":"SiteNavigationElement","position":7,"name":"Plans","url":"https://markase.in/plans.html"},{"@type":"SiteNavigationElement","position":8,"name":"Process","url":"https://markase.in/process.html"},{"@type":"SiteNavigationElement","position":9,"name":"FAQ","url":"https://markase.in/faq.html"},{"@type":"SiteNavigationElement","position":10,"name":"Blog","url":"https://markase.in/blog/"},{"@type":"SiteNavigationElement","position":11,"name":"Contact","url":"https://markase.in/contact.html"}]}]}</script><!--/SEO--></head>
 <body>
+<!--ASK--><script>/* Ask Markase: rule-based assistant. Source of truth: tools/assistant.js, injected into index.html by tools/build_assistant.py */
+addEventListener('DOMContentLoaded',function(){
+var b=document.getElementById('ask'),p=document.getElementById('ap'),L=document.getElementById('al'),F=document.getElementById('af'),I=document.getElementById('ai'),Q=document.getElementById('aq');if(!b||!p)return;
+function tg(o){p.classList.toggle('on',o);b.setAttribute('aria-expanded',o)}b.onclick=function(){tg(!p.classList.contains('on'))};document.getElementById('ax').onclick=function(){tg(false)};if(location.hash==='#ask')tg(true);
+var CT=[['Book a free strategy call','book.html'],['WhatsApp us','https://wa.me/918830376414'],['Email us','mailto:markasehq@gmail.com'],['Start in writing','start.html']];
+/* t=id, c=chip label, p=phrases (strong), k=keywords ('!' = strong), a=answer, l=links, f=follow-up ids */
+var E=[
+{t:'hi',c:'Say hi',p:['hello','hi there','good morning','good evening','hey'],k:'!hi !hello !hey !namaste !hii !hiii !hola !yo !morning !evening !afternoon',a:function(){return pick(['Hey! Good '+tod()+'. What are you trying to sort out, a new website, more enquiries, or something else?','Hi there, good '+tod()+'! Tell me a bit about what you need and I will point you the right way.','Hello! Happy to help. Are you looking for a website, an AI assistant, or just exploring?'])},f:['build','price','audit','time']},
+{t:'thanks',c:'Thanks',p:['thank you','thanks'],k:'!thanks !thank !thx !ok !okay !great !cool !nice !awesome !perfect',a:function(){return pick(['Anytime! If you want a clear plan for your business, the free audit is a good next step.','You are welcome! Anything else I can help with?','Glad that helped. I am here if more questions pop up.'])},l:[CT[0]],f:['price','work','contact']},
+{t:'bye',c:'Bye',p:['bye','see you'],k:'!bye !goodbye !later !cya',a:function(){return pick(['Thanks for stopping by! Whenever you are ready, the free strategy call is one click away.','Take care! Come back any time.'])},l:[CT[0]]},
+{t:'who',c:'Who are you?',p:['who are you','are you a bot','are you human','are you ai','are you real'],k:'who bot human robot ai real person assistant',a:'Fair question. I am the Markase assistant, an automated one, so I will not pretend to be a person. I know the site and the services well, and if you want a real human, the team replies on WhatsApp, email or the free call.',l:[CT[0],CT[1]],f:['about','contact']},
+{t:'about',c:'About Markase',p:['what is markase','about markase','what do you do','who is markase','tell me about'],k:'!markase agency company about team who',a:'Markase is an agency that builds fast, premium websites and gives them an AI assistant that answers, qualifies and books calls. We also do automation, marketing and SEO, WordPress and stores, 3D sites and consulting, for businesses in the US and India.',l:[['See our work','work/index.html']],f:['build','price','audit']},
+{t:'build',c:'What do you build?',p:['what do you build','what services','what do you offer','your services'],k:'!service offer build make create develop provide list',a:'Six things: website design (our main service), AI assistants and chatbots, automation, marketing and SEO, WordPress and online stores, and consulting. Most clients start with a website or one chatbot.',l:[['Web development','websites/overview.html'],['AI development','ai/overview.html']],f:['site','ai','auto','mkt']},
+{t:'price',c:'How much does it cost?',p:['how much','cost of','price of','what does it cost','how expensive','your rates'],k:'!price !cost !quote !budget !fee !charge !rate !money !paid !affordable afford expensive cheap pay pricing estimate',a:'Every project has a fixed price agreed in writing before we start. We quote after the free audit, so you only pay for what you need. Quotes are in USD by default, with an INR option.',l:[['Compare plans','plans.html'],CT[0]],f:['why-no-price','plans','payment','start-small']},
+{t:'why-no-price',c:'Why no prices listed?',p:['why no price','price list','price range','starting price','how much starting','minimum budget'],k:'listed published range starting minimum fixed list',a:'Every business needs something different, so we quote after the free audit. That way you never pay for things you do not need, and there are no surprise bills.',l:[CT[0]],f:['plans','audit']},
+{t:'payment',c:'Payment terms',p:['payment terms','how to pay','pay in installments','advance payment','upfront'],k:'!payment !pay !paying !installment !advance !upfront invoice milestone deposit emi',a:'Payment terms are part of your written quote, agreed before work starts. Ask on the free call if you want a specific arrangement.',l:[CT[0]],f:['contract','price']},
+{t:'currency',c:'Currency',p:['which currency','in dollars','in rupees'],k:'!currency !usd !inr dollar rupee rupees dollars',a:'We quote in USD by default and can quote in INR for clients in India.',f:['price']},
+{t:'plans',c:'Plans',p:['which plan','what plans','plan for me'],k:'!plan !plans !starter !growth !custom package packages tier',a:'We have four plans: Website (a business site, WordPress site or landing page), Starter (one chatbot or one automation), Growth (chatbot, CRM and follow-ups together) and Custom (website, AI and marketing in one team). All are quoted after the free audit.',l:[['Compare plans','plans.html']],f:['price','start-small','audit']},
+{t:'start-small',c:'Can I start small?',p:['start small','upgrade later','small budget','just one thing'],k:'!small !upgrade !later smallest begin first limited tight',a:'Yes. Many businesses begin with Website or Starter and add more later. The audit recommends the smallest plan that solves your problem.',l:[['See plans','plans.html']],f:['plans','audit']},
+{t:'contract',c:'Contract',p:['is there a contract','in writing','scope of work'],k:'!contract !agreement !written scope terms legal sign',a:'We agree the scope in writing before work starts, so you know exactly what is included and what it costs.',l:[['Terms','legal/terms.html']],f:['price','payment']},
+{t:'audit',c:'Free audit',p:['free audit','strategy call','free call','free review','website review','free consultation'],k:'!audit !free !strategy !review consultation consult check analysis report',a:'The free audit is a 30-minute look at your website, enquiries and follow-ups. You get a one-page report: where you lose enquiries, what is worth automating, and a prioritised fix list with time and cost. You keep the report even if you never hire us.',l:[CT[0]],f:['prepare','not-happy','price']},
+{t:'nocall',c:'Start without a call?',p:['without a call','no call','dont want a call','do not want a call','prefer writing','in writing','written proposal','written audit','email only','not ready to talk','free checklist','checklist'],k:'!call !writing !written !proposal !checklist !without !email',a:'Yes, you do not need a call. You can download a free website checklist, ask a question on WhatsApp or email, or ask for a written proposal or a free written audit. Pick what suits you on the Get started page.',l:[['Choose how to start','start.html'],CT[1]],f:['audit','price']},
+{t:'prepare',c:'What to prepare?',p:['what should i prepare','what do i need','before the call','what to bring'],k:'!prepare bring ready need require documents',a:'Nothing is required. A link to your current website, your main services and the questions customers ask most often help us give a sharper audit.',l:[CT[0]],f:['audit','process']},
+{t:'not-happy',c:'If I am not happy?',p:['not happy','money back','refund','owe nothing','cancel'],k:'!refund !unhappy !cancel guarantee satisfied dissatisfied back',a:'After the free audit you owe nothing and keep the report. Once a project starts, the scope is agreed in writing so expectations are clear. We do not promise specific results or numbers.',l:[['Refund policy','legal/refund.html']],f:['guarantee','contract']},
+{t:'time',c:'How long does it take?',p:['how long','how many weeks','how many days','turnaround','delivery time','when will it be ready'],k:'!long !time !weeks !days !timeline !duration deadline fast quick soon ready delivery turnaround launch live',a:'A simple chatbot or automation can often go live within a couple of weeks. Larger websites take longer. We confirm the timeline in your plan before you commit.',l:[['See the process','process.html']],f:['process','site','price']},
+{t:'site',c:'Websites',p:['website design','build a website','new website','business website','landing page','wordpress site'],k:'!website !site !web !wordpress !landing !page webpage design redesign homepage',a:'We build business websites, WordPress sites, landing pages, WooCommerce stores, 3D and interactive sites, and websites with an AI chatbot built in. Mobile-first design, basic SEO setup and launch support are included in the Website plan.',l:[['Web development','websites/overview.html']],f:['mobile','redesign','edit','domain']},
+{t:'mobile',c:'Mobile friendly?',p:['mobile friendly','work on phone','responsive'],k:'!mobile !phone !responsive android iphone tablet',a:'Yes. We design mobile-first because most visitors arrive on a phone, then check desktop too. We test on both before launch.',f:['site','seo']},
+{t:'redesign',c:'Redesign my site',p:['redesign my','website is old','site is old','old website','existing website','outdated website','improve my website','revamp'],k:'!redesign !revamp !refresh !old outdated existing improve upgrade modernize',a:'Yes. The free audit shows what works and what does not on your current site, then we recommend a redesign or targeted fixes. You do not need to rebuild everything.',l:[CT[0]],f:['audit','time']},
+{t:'edit',c:'Can I edit it myself?',p:['edit myself','edit the site','edit my site','edit the website','update the site','change the website','update myself','change text','manage the website','cms'],k:'!edit !update !manage !cms !content !myself change maintain backend admin',a:'With WordPress you can update text, photos and pages yourself, and we show you how. Monthly support is available if you would rather we do the updates.',f:['support','site']},
+{t:'domain',c:'Domain and hosting',p:['domain name','buy domain','web hosting'],k:'!domain !hosting !host !ssl server dns godaddy hostinger',a:'We help you set up your domain and hosting and confirm the details in your quote.',f:['site','price']},
+{t:'store',c:'Online store',p:['online store','wordpress store','make me a store','sell online','woocommerce','e commerce','ecommerce','online shop'],k:'!store !shop !woocommerce !ecommerce !sell cart products razorpay stripe checkout payments',a:'Yes. We build WooCommerce and WordPress stores that you can run yourself, with a chatbot for support and cart recovery if you want it.',l:[['See stores','websites/overview.html#woocommerce']],f:['price','ai']},
+{t:'3d',c:'3D websites',p:['3d website','virtual tour','interactive website','animation'],k:'!3d !interactive !virtual !tour !animated immersive',a:'Yes. We build 3D and interactive sites for brands that want a memorable experience, such as virtual property tours, with optimised performance on phones.',l:[['See 3D sites','websites/overview.html#3d']],f:['site','price']},
+{t:'seo',c:'SEO',p:['rank on google','google ranking','search engine','first page','show up on google'],k:'!seo !google !ranking !rank !search organic keywords traffic visibility',a:'Every website includes basic SEO setup so Google can read your pages. Ranking higher over time is our SEO service. SEO takes time and we cannot promise a position on Google, but we build a solid foundation and improve steadily.',l:[['See SEO','marketing/overview.html#seo']],f:['mkt','ads']},
+{t:'ai',c:'AI assistant',p:['ai assistant','ai chatbot','chat bot','virtual assistant','ai agent'],k:'!chatbot !chat !bot !assistant !ai !gpt !agent automated replies',a:'An AI assistant is a chatbot on your website, WhatsApp or Instagram that answers customer questions, collects contact details and helps book calls, any hour of the day. We write it in your tone and train it on your services and questions.',l:[['AI development','ai/overview.html'],['Try the demo','#demo']],f:['ai-channels','ai-unknown','ai-team']},
+{t:'ai-channels',c:'Which channels?',p:['which channels','on whatsapp','on instagram','on my website'],k:'!whatsapp !instagram !channel !channels facebook messenger telegram social dm',a:'Website, WhatsApp and Instagram. The Growth plan connects all three to your CRM.',l:[['See plans','plans.html']],f:['ai','crm']},
+{t:'ai-unknown',c:'If it does not know?',p:['does not know','wrong answer','hallucinate','what if bot fails','cannot answer'],k:'!wrong !unknown !fail !mistake !hallucinate !confuse error accurate accuracy',a:'We set it up to stay within your business information. For anything else it can hand the customer over to you instead of guessing. You test it with us before launch.',f:['ai','ai-team']},
+{t:'ai-team',c:'Will it replace my team?',p:['replace my team','replace staff','take jobs'],k:'!replace !staff !employees !jobs !team human',a:'No. It handles repeat questions and after-hours enquiries so your team can focus on real conversations and closing.',f:['ai','audit']},
+{t:'language',c:'Languages',p:['hindi','which languages','other languages'],k:'!language !languages !hindi !english !marathi !spanish multilingual regional',a:'Tell us which languages your customers use and we confirm what is possible in your plan. The free call is a good place to discuss it.',l:[CT[0]],f:['ai','contact']},
+{t:'auto',c:'Automation',p:['what can be automated','workflow automation','automate my'],k:'!automation !automate !workflow !workflows manual repetitive process zap',a:'We automate lead capture into a CRM or sheet, instant replies, follow-ups after quotes, booking and reminders, and weekly reports, using n8n, Zapier and Make.',l:[['See automation','automation/overview.html']],f:['crm','tools','time']},
+{t:'crm',c:'CRM',p:['crm sync','lead management','follow up','follow ups'],k:'!crm !leads !lead !followup !pipeline sheet sheets hubspot salesforce zoho',a:'Every enquiry can be saved to your CRM or Google Sheet automatically, with automatic follow-ups so no lead goes cold. We work with the tools you already use where possible.',f:['auto','tools']},
+{t:'tools',c:'Tools you use',p:['which tools','what tools','tech stack','what platform'],k:'!tools !tool !n8n !zapier !make !wordpress !stack !platform !integrations calendar gmail slack notion',a:'We build with n8n, Zapier and Make for automation, and WordPress and WooCommerce for websites. We connect to WhatsApp, Instagram, your CRM and your calendar.',f:['auto','crm']},
+{t:'mkt',c:'Marketing',p:['digital marketing','social media','email marketing','content marketing'],k:'!marketing !social !content !email !newsletter !campaign promotion brand posts',a:'We offer SEO, content marketing, social media, email and WhatsApp marketing, and funnels and ads. WhatsApp and email messages go only to people who have opted in.',l:[['See marketing','marketing/overview.html']],f:['seo','ads']},
+{t:'ads',c:'Ads',p:['google ads','facebook ads','run ads','ad budget','ad spend'],k:'!ads !ad !advertising !ppc !meta !funnel funnels adwords',a:'We can set up and manage funnels and ads. Ad spend is not included in our fee, and accounts are set up in your name.',l:[['See funnels and ads','marketing/overview.html#funnels']],f:['mkt','seo']},
+{t:'process',c:'How it works',p:['how does it work','how do you work','your process','steps involved','what happens next'],k:'!process !steps !phases !workflow how work stages procedure',a:'Five phases: Discover, Design, Build, Launch and Support. You see the work as it is built, with plain-language updates at every step.',l:[['See the process','process.html']],f:['time','support','prepare']},
+{t:'support',c:'After launch',p:['after launch','after the project','ongoing support','maintenance','monthly support'],k:'!support !maintenance !after !ongoing !retainer !retainers fixes updates',a:'We stay with you. Monthly support covers fixes, updates and improvements, so your system keeps getting better. Bigger changes are quoted first so you know the cost.',f:['edit','price']},
+{t:'comm',c:'How we communicate',p:['how do we communicate','how will you update'],k:'!communicate !communication !updates !meeting !calls zoom meet whatsapp',a:'By email, WhatsApp or call, whichever you prefer, with plain-language updates at every step.',f:['process','contact']},
+{t:'work',c:'See your work',p:['your work','your portfolio','past projects','case studies','show me examples','any examples'],k:'!work !portfolio !projects !examples !samples !cases clients demo',a:'The Work page shows live projects (Saloni Ladies Garment, PortfolioPro, Rajlaxmi Jewellers).',l:[['See our work','work/index.html']],f:['testi','guarantee']},
+{t:'testi',c:'Testimonials',p:['client reviews','customer reviews'],k:'!testimonial !testimonials !reviews !review !feedback !ratings references',a:'We only publish real client quotes, with permission, and we have not added any yet. We would rather show nothing than something made up.',l:[['See our work','work/index.html']],f:['work','guarantee']},
+{t:'guarantee',c:'Do you guarantee results?',p:['guarantee results','guaranteed leads','promise results','how many leads'],k:'!guarantee !guaranteed !promise !roi !results !sales !leads !lead outcome',a:'We do not promise specific numbers, because results depend on your business and market. We add real results to case studies once they are measured. The audit tells you where the biggest opportunities are.',f:['audit','work']},
+{t:'industry',c:'My industry',p:['real estate','for clinics','for doctors','for salon','for restaurant','my business type','my industry'],k:'!industry !clinic !doctor !dentist !salon !restaurant !realestate !jewellery !jewelry !garment !agency !school !gym !hotel business niche',a:'We work with service businesses, clinics, real estate, shops, jewellery and online stores. If you are in another field, the free audit shows what fits. Tell us your industry on the call.',l:[['See our work','work/index.html'],CT[0]],f:['work','audit']},
+{t:'where',c:'Where are you based?',p:['where are you','do you serve','serve clients','which countries','time zone','your location','do you work with'],k:'!where !country !countries !location !timezone !india !usa !us !america !pune !nagpur !dubai !uae !uk !canada !australia !europe !abroad !international global overseas',a:'We serve businesses in the US and India and schedule calls at a time that suits you.',l:[CT[0]],f:['contact','currency']},
+{t:'contact',c:'Contact',p:['contact you','how can i reach','phone number','your email','your number','talk to someone','talk to a person','speak to human'],k:'!contact !phone !email !whatsapp !call !reach !number !human !person !instagram !linkedin message talk speak',a:'Email markasehq@gmail.com, WhatsApp +91 8830376414, or find us on Instagram (themarkase) and LinkedIn (markasee). The fastest start is the free strategy call.',l:CT,f:['audit','time']},
+{t:'discount',c:'Discounts',p:['any discount','offer discounts','special offer','cheaper'],k:'!discount !discounts !coupon !deal !cheaper !negotiate !bargain !offers',a:'We keep pricing fixed and transparent: you get a clear quote after the free audit. If you have a specific budget, tell us on the call and we will recommend the smallest plan that solves your problem.',l:[CT[0]],f:['price','start-small']},
+{t:'app',c:'Mobile apps',p:['mobile app','build an app','ios app','android app'],k:'!app !apps !ios !application',a:'Our focus is websites, AI assistants, automation and marketing. For a mobile app, tell us what you need on the free call and we will tell you honestly whether we can help.',l:[CT[0]],f:['site','ai','audit']},
+{t:'unsure',c:'Not sure where to start',p:['need help','i need help','not sure','dont know','do not know','no idea','where to start','where do i start','confused','need help choosing','which one is best for me'],k:'!unsure !confused !lost !clueless help advice suggest recommend',a:'No worries at all, plenty of people start right there. The easiest way is the free audit: we look at what you already have and tell you the smallest thing worth doing first. No pressure.',l:[CT[0]],f:['audit','plans','build']},
+{t:'privacy',c:'Data and privacy',p:['my data','data safe','data privacy','is it secure'],k:'!privacy !data !secure !security !gdpr !confidential safe',a:'We explain what information a chatbot or automation collects before launch, and you stay in control of your accounts. Ask on the free call if you have specific compliance needs.',l:[['Privacy Policy','legal/privacy.html'],CT[0]],f:['ai','contract']},
+{t:'careers',c:'Careers',p:['are you hiring','job openings','work with you','any vacancies'],k:'!career !careers !hiring !vacancy !vacancies !internship !intern !jobs !job',a:'Yes, we have open roles: an Automation Builder (full-time), AI Chatbot Builder, SEO and Marketing Specialist and Designer (internships), and Client Outreach and Success (contract). Open a role on the Careers page, read it, then apply with the 4-step form.',l:[['See open positions','careers.html#positions'],CT[0]],f:['about','contact']}
+];
+var SY={kitna:'price',lagega:'price',lagta:'price',paise:'price',paisa:'price',kharcha:'price',kimat:'price',cheap:'price',cost:'price',costs:'price',pricing:'price',prices:'price',charges:'charge',expense:'expensive',website:'website',websites:'website',sites:'site',chatbots:'chatbot',bots:'bot',weeks:'weeks',month:'monthly',insta:'instagram',ig:'instagram',wp:'wordpress',woo:'woocommerce',leads:'lead',emails:'email',automations:'automation',ecom:'ecommerce',call:'call',book:'contact',booking:'contact',appointment:'contact',hire:'contact',start:'contact',started:'contact',begin:'contact',whatsap:'whatsapp',watsapp:'whatsapp',wtsapp:'whatsapp',charge:'price',rupees:'rupee',dollars:'dollar',jewelry:'jewellery'};
+var V={},ST=/^(the|a|an|is|are|do|does|you|your|i|me|my|we|can|to|of|for|in|on|it|and|or|with|what|how|will|would|should|please|tell|about|have|get|be|at|this|that|there|any)$/;
+E.forEach(function(e){e.W={};e.k.split(' ').forEach(function(w){var s=w.charAt(0)==='!';w=s?w.slice(1):w;e.W[w]=s?4:2;V[w]=1});e.P=e.p||[]});
+var IDX={};E.forEach(function(e){IDX[e.t]=e});
+function nz(q){return ' '+q.toLowerCase().replace(/[^a-z0-9 ]+/g,' ').replace(/\s+/g,' ').trim()+' '}
+function ed(a,b){if(Math.abs(a.length-b.length)>1)return 9;var i=0,j=0,d=0;while(i<a.length&&j<b.length){if(a[i]===b[j]){i++;j++;continue}if(++d>1)return 9;if(a.length>b.length)i++;else if(b.length>a.length)j++;else{i++;j++}}return d+(a.length-i)+(b.length-j)>1?9:d+(a.length-i)+(b.length-j)}
+function tk(q){var o=[];nz(q).trim().split(' ').forEach(function(w){if(!w||ST.test(w))return;w=SY[w]||w;if(!V[w]&&w.length>4&&w.slice(-1)==='s'&&V[w.slice(0,-1)])w=w.slice(0,-1);if(!V[w]&&w.length>=5){for(var v in V)if(v.length>=5&&ed(w,v)<=1){w=v;break}}w=SY[w]||w;o.push(w)});return o}
+function score(q){var n=nz(q),t=tk(q),R=[];E.forEach(function(e){var s=0;e.P.forEach(function(p){if(n.indexOf(' '+p+' ')>-1||n.indexOf(p)>-1&&p.length>6)s+=7});t.forEach(function(w){if(e.W[w])s+=e.W[w]});if(s)R.push([s,e])});R.sort(function(a,b){return b[0]-a[0]});return R}
+function esc(s){return s.replace(/&/g,'&amp;').replace(/</g,'&lt;')}
+function add(c,h){var e=document.createElement('p');e.className=c;e.innerHTML=h;L.appendChild(e);L.scrollTop=L.scrollHeight;return e}
+function chips(ids){Q.innerHTML='';ids.slice(0,4).forEach(function(i){var e=IDX[i];if(e){var x=document.createElement('button');x.type='button';x.setAttribute('data-t',i);x.textContent=e.c;Q.appendChild(x)}})}
+function links(l){return l&&l.length?'<br>'+l.map(function(x){return '<a href="'+x[1]+'"'+(x[1].indexOf('http')===0?' target="_blank" rel="noopener"':'')+'>'+x[0]+'</a>'}).join(' &nbsp; '):''}
+var last=null,nm='',cnt=0;
+function pick(a){return a[Math.floor(Math.random()*a.length)]}
+function tod(){var h=new Date().getHours();return h<12?'morning':h<17?'afternoon':'evening'}
+function hu(t){return t.replace(/\bI do not\b/g,"I don't").replace(/\bWe do not\b/g,"We don't").replace(/\bdo not\b/g,"don't").replace(/\bdoes not\b/g,"doesn't").replace(/\bcannot\b/g,"can't").replace(/\bis not\b/g,"isn't").replace(/\bwill not\b/g,"won't").replace(/\bI am\b/g,"I'm").replace(/\bwe will\b/g,"we'll").replace(/\bYou are welcome\b/g,"You're welcome")}
+var QF={price:'What kind of business is this for? I can point you to the right plan.',build:'What are you hoping to get done: more enquiries, a new site, or saving time?',site:'Is this a brand-new site, or a refresh of one you already have?',ai:'Where do most of your customers message you today: website, WhatsApp or Instagram?',time:'Do you have a launch date in mind?',auto:'Which task eats most of your time right now?',mkt:'Is it more about getting found on Google, or social media?',work:'What industry are you in? I can point you to the closest example.',audit:'Want me to take you to the booking form?',plans:'Tell me a little about your business and I will suggest where to start.',store:'What would you be selling?',seo:'Is your site live already?',industry:'What does your business do?'};
+var OP=['Sure! ','Good question. ','Happy to explain. ','Of course. ','Great question! ',''];
+var HG=/\b(kitna|kya|hai|hain|chahiye|mujhe|aap|karna|kaise|nahi|haan|bhai|paisa|kab|karo|banana|banao)\b/i,hg=0;
+function bub(list,i){if(i>=list.length)return;add('a',list[i]);if(i+1<list.length){var t=add('a','<span class="ty"><i></i><i></i><i></i></span>');setTimeout(function(){t.remove();bub(list,i+1)},650)}}
+function reply(e,pre,done){var body=typeof e.a==='function'?e.a():e.a;body=hu(body);cnt++;var op=pre||(/^(Yes|No|Hi|Hey|Hello|Fair|Anytime|Glad|Thanks|Take|No worries)/.test(body)||/^(hi|thanks|bye|who|unsure)$/.test(e.t)||Math.random()<.45?'':pick(OP));if(!pre&&hg&&!/^(hi|thanks|bye)$/.test(e.t)&&Math.random()<.6)op='Bilkul! ';var q=QF[e.t]&&Math.random()<.8?QF[e.t]:'';if(nm&&cnt%3===0&&!/^(hi|thanks|bye)$/.test(e.t))op=pick(['Sure thing, ','Of course, ','Happy to, '])+nm+'. ';var parts=body.split(/(?<=[.!?]) /),first=parts.slice(0,2).join(' '),rest=parts.slice(2).join(' '),list=[];if(body.length>150&&rest){list=[op+first,rest+(q?' '+q:'')+links(e.l)]}else list=[op+body+(q?' '+q:'')+links(e.l)];last=e.t;bub(list,0);chips(e.f||['price','audit','time'])}
+var BAD=/^(a|an|the|looking|interested|from|not|just|here|in|so|very|also|trying|wondering|new|sure|ok|okay|fine|good|great|ready|happy|worried|confused|building|planning|thinking|hoping|going|using|working|running|doing)$/i;
+function ask(q,id){add('u',esc(q));hg=HG.test(q)?1:0;var typing=add('a','<span class="ty"><i></i><i></i><i></i></span>');var nmm=!id&&q.match(/(?:my name is|i am|i'm|im|this is|myself|call me)\s+([a-z]{2,15})\b/i);var gotName=nmm&&!BAD.test(nmm[1])&&q.split(/\s+/).length<=6;if(gotName)nm=nmm[1].charAt(0).toUpperCase()+nmm[1].slice(1).toLowerCase();
+ setTimeout(function(){typing.remove();
+ if(gotName){add('a','Nice to meet you, '+nm+'! What can I help you with today?');chips(['build','price','audit','time']);return}
+ if(id&&IDX[id]){reply(IDX[id]);return}
+ var R=score(q);if(R[0]&&/^(hi|thanks|bye)$/.test(R[0][1].t)){var alt=R.filter(function(x){return x[0]>=4&&!/^(hi|thanks|bye)$/.test(x[1].t)});if(alt.length){R=alt.concat(R.filter(function(x){return alt.indexOf(x)<0}))}}var top=R[0];
+ if(top&&top[0]>=(tk(q).length<=2?2:4)){var e=top[1];
+  if(R[1]&&R[1][0]>=top[0]*.85&&R[1][0]>=6&&R[1][1].t!==e.t){reply(e,pick(['This is probably what you mean. ','Closest thing I have: ']));chips([R[1][1].t,e.f&&e.f[0]||'audit'].concat(e.f||[]).filter(function(x,i,a){return a.indexOf(x)===i}));return}
+  reply(e);return}
+ if(last&&q.trim().split(/\s+/).length<=3&&IDX[last]&&/^(and|also|what about|more|why|how|really|ok|okay|yes|sure|tell me more)/i.test(q.trim())){reply(IDX[last],'Sure, a bit more on that: ');return}
+ var near=R.slice(0,3).map(function(x){return x[1].t});
+ add('a',pick(["Hmm, I'm not sure about that one, and I don't want to guess. A real person can answer it properly.","That's a bit outside what I know, honestly. The team can give you a proper answer.","Good one, but I don't have a solid answer for it. Let me point you to someone who does."])+links(CT));chips(near.length?near.concat(['price','audit']):['price','build','time','audit']);
+ },Math.min(1500,500+q.length*14))}
+F.onsubmit=function(ev){ev.preventDefault();var v=I.value.trim();if(v){ask(v.slice(0,300));I.value=''}};
+Q.onclick=function(ev){var t=ev.target;if(t.tagName==='BUTTON'){var id=t.getAttribute('data-t');ask(t.textContent,id)}};
+(function(){var f=L.querySelector('p.a');if(f)f.textContent='Hey, good '+tod()+'! I\'m the Markase assistant. What are you trying to sort out: a website, more enquiries, or something else?'})();chips(['price','build','time','audit','contact']);
+});
+</script><!--/ASK-->
+<div class="pg" id="pg"></div>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
+<symbol id="chat" viewBox="0 0 24 24"><path d="M21 12a8 8 0 0 1-11.5 7.2L4 20l1.1-4.2A8 8 0 1 1 21 12z"/></symbol>
+<symbol id="flow" viewBox="0 0 24 24"><path d="M4 4h6v6H4zM14 14h6v6h-6zM7 10v4a2 2 0 0 0 2 2h5"/></symbol>
+<symbol id="lead" viewBox="0 0 24 24"><path d="M3 4h18l-7 9v6l-4 2v-8z"/></symbol>
+<symbol id="web" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a14 14 0 0 1 0 18M12 3a14 14 0 0 0 0 18"/></symbol>
+<symbol id="cube" viewBox="0 0 24 24"><path d="M12 3l8 4.5v9L12 21l-8-4.5v-9zM12 12l8-4.5M12 12v9M12 12L4 7.5"/></symbol>
+<symbol id="mega" viewBox="0 0 24 24"><path d="M3 17l6-6 4 4 8-8M15 7h6v6"/></symbol>
+<symbol id="spark" viewBox="0 0 24 24"><path d="M12 3l2 6 6 2-6 2-2 6-2-6-6-2 6-2z"/></symbol>
+<symbol id="home" viewBox="0 0 24 24"><path d="M3 11l9-8 9 8v10H3zM9 21v-6h6v6"/></symbol>
+<symbol id="cart" viewBox="0 0 24 24"><path d="M3 4h3l2.5 11h10L21 7H7"/><circle cx="9" cy="20" r="1.2"/><circle cx="18" cy="20" r="1.2"/></symbol>
+<symbol id="heart" viewBox="0 0 24 24"><path d="M12 21s-8-5-8-11a4.5 4.5 0 0 1 8-2.5A4.5 4.5 0 0 1 20 10c0 6-8 11-8 11z"/></symbol>
+<symbol id="tool" viewBox="0 0 24 24"><path d="M14.7 6.3a4 4 0 0 0-5.4 5.4L3 18l3 3 6.3-6.3a4 4 0 0 0 5.4-5.4l-2.5 2.5-2.5-.5-.5-2.5z"/></symbol>
+<symbol id="brief" viewBox="0 0 24 24"><rect x="3" y="7" width="18" height="13" rx="2"/><path d="M9 7V4h6v3"/></symbol>
+<symbol id="check" viewBox="0 0 24 24"><path d="M5 12l4 4 10-10"/></symbol>
+<symbol id="shield" viewBox="0 0 24 24"><path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6z"/></symbol>
+<symbol id="clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></symbol>
+<symbol id="mail" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></symbol>
+<symbol id="phone" viewBox="0 0 24 24"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2z"/></symbol>
+<symbol id="moon" viewBox="0 0 24 24"><path d="M21 13a8 8 0 1 1-10-10 6.5 6.5 0 0 0 10 10z"/></symbol>
+<symbol id="sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M2 12h2M20 12h2M5 5l1.4 1.4M17.6 17.6L19 19M5 19l1.4-1.4M17.6 6.4L19 5"/></symbol>
+</defs></svg>
 
-<header class="site-header">
-  <div class="header-row">
-    <a href="index.html" class="brand"><img src="assets/logo.png" alt="Markase logo">markase</a>
-    <nav class="main-nav">
-      <a href="services.html">Services</a>
-      <a href="case-studies.html">Case Studies</a>
-      <a href="index.html#testimonials">Testimonials</a>
-      <a href="index.html#process">How it works</a>
-      <a class="nav-cta btn btn-primary btn-sm" href="https://calendly.com/ptidke562/30min" target="_blank" rel="noopener">Book a free call</a>
-    </nav>
-    <div class="nav-actions">
-      <a class="btn btn-primary btn-sm" href="https://calendly.com/ptidke562/30min" target="_blank" rel="noopener">Book a free call</a>
-      <button class="menu-toggle" aria-label="Toggle menu"><span></span><span></span><span></span></button>
-    </div>
-  </div>
+<header class="top">
+<a class="mark" href="#top" aria-label="Markase home">M</a>
+<div class="mid"><nav class="pill" id="pill" aria-label="Services"></nav><div class="pan" id="pan"></div></div>
+<div class="rt"><button class="mb" id="mb" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="dr"><span></span><span></span></button><button class="tgl" id="tgl" type="button" aria-label="Switch to night mode"><svg class="i"><use href="#moon"/></svg></button><a class="btn call" href="book.html">Book a call</a></div>
 </header>
+<nav class="dr" id="dr" aria-label="Menu"><button class="sx" id="sx" type="button" aria-expanded="true" aria-controls="sl">Services</button><div class="sl" id="sl"><section><button class="gx" type="button" aria-expanded="false"><span>AI Development<small>Chatbots and assistants that talk to your customers.</small></span></button><div><a href="ai/chatbots.html">Chatbots</a><a href="ai/assistants.html">Assistants</a><a href="ai/lead-bots.html">Lead Bots</a><a href="ai/integration.html">AI Integration</a></div></section><section><button class="gx" type="button" aria-expanded="false"><span>Automation<small>Connect your tools and remove manual work.</small></span></button><div><a href="automation/workflow.html">Workflow</a><a href="automation/crm.html">CRM and Leads</a><a href="automation/reporting.html">Reporting</a><a href="automation/booking.html">Booking</a></div></section><section><button class="gx" type="button" aria-expanded="false"><span>Marketing<small>Get found and stay in front of customers.</small></span></button><div><a href="marketing/content.html">Content</a><a href="marketing/seo.html">SEO</a><a href="marketing/social.html">Social</a><a href="marketing/email.html">Email</a><a href="marketing/funnels.html">Funnels</a></div></section><section><button class="gx" type="button" aria-expanded="false"><span>Web Development<small>Websites that look great and convert.</small></span></button><div><a href="websites/business.html">Business Websites</a><a href="websites/wordpress.html">WordPress</a><a href="websites/landing.html">Landing Pages</a><a href="websites/woocommerce.html">WooCommerce</a><a href="websites/3d.html">3D and Interactive Websites</a><a href="websites/ai-chatbot.html">Website + AI Chatbot</a></div></section><section><button class="gx" type="button" aria-expanded="false"><span>Consulting<small>Know what to automate before you spend.</small></span></button><div><a href="consulting/audit.html">Free Audit</a><a href="consulting/training.html">Team Training</a><a href="consulting/retainers.html">Monthly Retainers</a></div></section></div><a href="work/index.html">Work</a><a href="start.html">Get started</a><a href="process.html">Process</a><a href="plans.html">Plans</a><a href="faq.html">FAQ</a><a href="blog/index.html">Blog</a><a href="careers.html">Careers</a><a href="#contact">Contact</a><a class="btn" href="book.html">Book a free strategy call</a></nav>
 
-<section class="hero">
-  <div class="hero-grid" aria-hidden="true"></div>
-  <div class="wrap hero-inner">
-    <span class="eyebrow-pill">Websites built for enquiries</span>
-    <h1>You run the business.<br>We handle the <span class="accent">website</span>.</h1>
-    <p class="lead">A done-for-you website, built specifically to turn visitors into enquiries — handled entirely by one person, start to finish. No back and forth, no jargon, no guesswork.</p>
-    <div class="hero-ctas">
-      <a class="btn btn-primary" href="https://calendly.com/ptidke562/30min" target="_blank" rel="noopener"><i class="ti ti-calendar"></i>Book a free call</a>
-      <a class="btn btn-outline-light" href="https://wa.me/918830376414?text=Hi%2C%20I%20would%20like%20to%20know%20more%20about%20getting%20a%20website%20built%20with%20Markase." target="_blank" rel="noopener"><i class="ti ti-brand-whatsapp"></i>WhatsApp us</a>
-    </div>
-  </div>
-</section>
+<main id="top">
+<section class="hero"><canvas id="wave" aria-hidden="true"></canvas>
+<div class="mh-bg" aria-hidden="true"><div class="mh-aur"></div><i class="o1"></i><i class="o2"></i><i class="o3"></i><div class="mh-dots"></div></div>
+<div class="w mh-w">
+<div class="mh-copy">
+<div class="eb"><i></i>AI-Powered Web Agency</div>
+<h1>Turn every visitor into <span class="rw" id="rw">a booked client.</span></h1>
+<p class="mh-sub">We build fast, beautiful websites, then give them an AI assistant that answers, qualifies and books calls while you sleep.</p>
+<div class="cta"><a class="btn" href="book.html">Book a free strategy call</a></div>
+<p class="tl2"><span>Free 30-min audit</span><span>Fixed price</span><span>Serving the US and India</span></p>
+<div class="mh-chips"><span>Websites that sell</span><span>AI that replies in seconds</span><span>Automation that follows up</span></div>
+</div>
+<div class="mh-scene" aria-hidden="true">
+<div class="mh-br"><div class="mh-bar"><i></i><i></i><i></i><u>yourbusiness.com</u></div>
+<div class="mh-pg"><div class="mh-nv"><b></b><span></span><span></span><span></span></div><div class="mh-t1"></div><div class="mh-t2"></div><div class="mh-bt"></div><div class="mh-cards"><s></s><s></s><s></s></div><div class="mh-scan"></div></div></div>
+<div class="mh-f mg1"><small>Visitor asks</small><b>Do you have Saturday slots?</b></div>
+<div class="mh-f mg2"><small>AI assistant</small><b>Yes! Booking you for 11:00 AM.</b></div>
+<div class="mh-f mg3"><em>&#10003;</em><div><b>Call booked</b><small>Sat &middot; 11:00 AM</small></div></div>
+<div class="mh-f mg4"><em>&#9889;</em><div><b>Lead sent to CRM</b><small>Follow-up scheduled</small></div></div>
+</div>
+</div>
+<a class="scue" href="#pn"><i></i>Scroll</a></section>
 
-<section class="section" id="services">
-  <div class="wrap">
-    <div class="section-head reveal">
-      <h2>What we do</h2>
-      <p>One core service, one add-on that makes it work harder for you.</p>
-    </div>
-    <div class="service-rows">
-      <div class="service-row reveal">
-        <div class="service-icon"><i class="ti ti-devices"></i></div>
-        <div>
-          <span class="service-tag">Primary service</span>
-          <h3>Website Design</h3>
-          <p>A custom, mobile-first website built to turn visitors into enquiries — not just look good. Fully done-for-you, no tools to learn.</p>
-        </div>
-        <a class="btn btn-outline-dark btn-sm" href="services.html">Get a quote</a>
-      </div>
-      <div class="service-row reveal">
-        <div class="service-icon"><i class="ti ti-brand-meta"></i></div>
-        <div>
-          <span class="service-tag">Add-on</span>
-          <h3>Meta Ads Management</h3>
-          <p>Once your site is live, we can send qualified traffic to it with managed Facebook and Instagram ad campaigns.</p>
-        </div>
-        <a class="btn btn-outline-dark btn-sm" href="services.html">Get a quote</a>
-      </div>
-    </div>
-    <div class="section-foot reveal"><a class="btn btn-outline-dark btn-sm" href="services.html">View all services <i class="ti ti-arrow-right"></i></a></div>
-  </div>
-</section>
+<section class="pn" id="pn"><div class="w"><small class="srk">Sound familiar?</small><div class="pnw"><div><p class="rv pl"><b>11:47 PM.</b> A customer messages your business.</p><p class="rv pl" style="--d:1">You are asleep. Nobody replies.</p><p class="rv pl" style="--d:2">By morning, they have booked your competitor.</p><p class="rv pl pk" style="--d:3">That is a lost client. Every single night.</p></div><aside class="nt rv" aria-label="Unanswered messages"><small>Unanswered tonight</small><div><b>WhatsApp<em>11:47 PM</em></b><span>Hi, are you open tomorrow?</span></div><div><b>Instagram<em>12:20 AM</em></b><span>How much for a website?</span></div><div><b>Website form<em>1:05 AM</em></b><span>I need a quote this week.</span></div><p>Three leads. Zero replies.</p></aside></div><div class="rv pb"><span>Markase makes sure it never happens again.</span><a class="btn" href="#contact">Fix this for my business</a></div></div></section>
 
-<section class="section why-band">
-  <div class="wrap">
-    <div class="section-head reveal">
-      <h2 style="color:#fff">Why Markase</h2>
-      <p style="color:var(--cream-dim)">Done-for-you, without losing the personal touch.</p>
-    </div>
-    <div class="why-grid">
-      <div class="why-item reveal">
-        <h3>You don't touch a thing</h3>
-        <p>From first call to launch, we handle every step. You focus on your business, not on learning a website builder.</p>
-      </div>
-      <div class="why-item reveal">
-        <h3>One person, fully accountable</h3>
-        <p>No account managers, no hand-offs between departments. You deal directly with the person building your site.</p>
-      </div>
-      <div class="why-item reveal">
-        <h3>Built for enquiries, not awards</h3>
-        <p>Every design decision is made to turn visitors into leads — mobile-first, fast, and clear about what to do next.</p>
-      </div>
-      <div class="why-item reveal">
-        <h3>Works across time zones</h3>
-        <p>Whether you're down the road or on the other side of the world, communication stays fast and clear.</p>
-      </div>
-    </div>
-  </div>
-</section>
+<section class="sr" id="sr"><div class="w"><small class="srk">What we do</small><p class="srt" id="srt" aria-label="Markase designs fast websites that turn visitors into enquiries, backed by AI assistants that answer your customers and automation that follows up every lead."><span>Markase</span> <span>designs</span> <span class="k">fast</span> <span class="k">websites</span> <span>that</span> <span>turn</span> <span>visitors</span> <span>into</span> <span>enquiries,</span> <span>backed</span> <span>by</span> <span class="k">AI</span> <span class="k">assistants</span> <span>that</span> <span>answer</span> <span>your</span> <span>customers</span> <span>and</span> <span class="k">automation</span> <span>that</span> <span>follows</span> <span>up</span> <span>every</span> <span>lead.</span></p></div></section>
 
-<section class="section" id="portfolio">
-  <div class="wrap">
-    <div class="section-head reveal">
-      <h2>Recent work</h2>
-      <p>A look at the kind of sites we build.</p>
-    </div>
-    <div class="cs-grid">
-      <div class="cs-card reveal">
-        <div class="cs-frame"><div class="cs-dots"><span></span><span></span><span></span></div><div class="cs-block" style="width:55%"></div><div class="cs-line" style="width:70%"></div><div class="cs-line" style="width:40%;opacity:.5"></div></div>
-        <div class="cs-body"><h3>Solstice Dental Care</h3><p>A calm, trust-first site with online appointment requests.</p><p class="cs-stat" data-target="38">0%<span>more appointment requests</span></p></div>
-      </div>
-      <div class="cs-card reveal">
-        <div class="cs-frame"><div class="cs-dots"><span></span><span></span><span></span></div><div class="cs-block" style="width:40%"></div><div class="cs-line" style="width:60%"></div><div class="cs-line" style="width:50%;opacity:.5"></div></div>
-        <div class="cs-body"><h3>Nimbus Fitness Studio</h3><p>Class schedules and a trial-pass signup on the homepage.</p><p class="cs-stat" data-target="61">0%<span>more trial signups</span></p></div>
-      </div>
-      <div class="cs-card reveal">
-        <div class="cs-frame"><div class="cs-dots"><span></span><span></span><span></span></div><div class="cs-block" style="width:65%"></div><div class="cs-line" style="width:75%"></div><div class="cs-line" style="width:35%;opacity:.5"></div></div>
-        <div class="cs-body"><h3>The Copper Kettle Cafe</h3><p>Menu-led design with a one-tap table reservation flow.</p><p class="cs-stat" data-target="46">0%<span>more table bookings</span></p></div>
-      </div>
-      <div class="cs-card reveal">
-        <div class="cs-frame"><div class="cs-dots"><span></span><span></span><span></span></div><div class="cs-block" style="width:50%"></div><div class="cs-line" style="width:65%"></div><div class="cs-line" style="width:45%;opacity:.5"></div></div>
-        <div class="cs-body"><h3>Aurora Boutique</h3><p>Lookbook-style layout with a simple enquire-to-visit path.</p><p class="cs-stat" data-target="53">0%<span>more store enquiries</span></p></div>
-      </div>
-    </div>
-    <div class="section-foot reveal"><a class="btn btn-outline-dark btn-sm" href="case-studies.html">View all case studies <i class="ti ti-arrow-right"></i></a></div>
-  </div>
-</section>
+<section class="mx-eng" id="services"><div class="w"><span class="mx-k">Everything under one roof</span><h2>One agency. Every channel that brings in clients.</h2>
+<div class="mx-g">
+<a class="mx-c mm" href="websites/overview.html"><span class="mx-badge">Main service</span><h3>Website design</h3><p>Fast, premium sites built to turn visitors into calls. The foundation that every other service plugs into.</p><div class="mx-t"><span>Business sites</span><span>WordPress and stores</span><span>3D and interactive</span></div><em>See website design →</em></a>
+<a class="mx-c" href="ai/overview.html"><span class="mx-n">01</span><h3>AI assistants</h3><p>Chatbots that answer, qualify and book, around the clock.</p><em>See AI development →</em></a>
+<a class="mx-c" href="automation/overview.html"><span class="mx-n">02</span><h3>Automation</h3><p>n8n, Zapier and Make workflows so no enquiry slips through.</p><em>See automation →</em></a>
+<a class="mx-c" href="marketing/overview.html"><span class="mx-n">03</span><h3>Marketing and SEO</h3><p>Get found on Google and Meta, then convert the clicks.</p><em>See marketing →</em></a>
+<a class="mx-c" href="websites/wordpress.html"><span class="mx-n">04</span><h3>WordPress and stores</h3><p>Sites and shops you can edit yourself, with AI built in.</p><em>See web development →</em></a>
+<a class="mx-c" href="websites/3d.html"><span class="mx-n">05</span><h3>3D and interactive</h3><p>Scroll-driven experiences people remember.</p><em>See 3D websites →</em></a>
+<a class="mx-c mw2" href="consulting/overview.html"><span class="mx-n">06</span><h3>Consulting</h3><p>Not sure where to start? Book the free 30-minute audit and get a clear, prioritised plan, whether you hire us or not.</p><em>See consulting →</em></a>
+</div></div></section>
+<section class="wd" id="websites"><div class="w"><div class="wg">
+<div class="wl rv"><small class="srk">Website design</small><h2>A website that looks premium and <em>books clients.</em></h2><p>Most websites look fine and still lose customers. We design yours to do one job: turn visitors into booked calls, with an AI assistant ready to answer questions the moment they arrive.</p>
+<ul class="wc"><li>Custom design made for your brand</li><li>Built for phones first, sharp on every screen</li><li>Fast loading, so visitors stay</li><li>SEO-ready structure from day one</li><li>AI assistant and lead capture built in</li><li>Monthly support after launch</li></ul>
+<div class="wa2"><a class="btn" href="#contact">Get a free website review</a><a class="btn o" href="#work">See examples</a></div></div>
+<div class="wr rv" style="--d:1" aria-hidden="true"><div class="bw"><div class="bb"><i></i><i></i><i></i><span>yourbusiness.com</span></div><div class="vp"><div class="sc2"><div class="x1"><span></span><span></span><span></span><em>Book a call</em></div><div class="x2"><h4>Your headline that wins the click</h4><s></s><s class="sh"></s><em>Get started</em></div><div class="x3"><u></u><u></u><u></u></div><div class="x4"><s></s><s class="sh"></s></div><div class="x5"><u></u><u></u></div><div class="x6"><h4>Ready to talk?</h4><em>Book a call</em></div><div class="x7"></div></div></div><div class="cbub"><b>AI</b>Hi! Looking for a quote?</div></div>
+<div class="ph"><div class="sc3"><div class="y1"></div><h4>Book in 30 seconds</h4><s></s><s class="sh"></s><em>Book a call</em><div class="y2"></div></div></div></div></div>
+<div class="pm wp"><div class="rv"><h3>Business websites</h3><p>Clean, fast sites for service businesses, clinics, agencies and professionals.</p><a class="ln2" href="start.html?from=index#proposal">Get a quote</a></div><div class="rv" style="--d:1"><h3>WordPress and online stores</h3><p>Easy to edit sites and WooCommerce stores you can run yourself.</p><a class="ln2" href="start.html?from=index#proposal">Get a quote</a></div><div class="rv" style="--d:2"><h3>3D and interactive sites</h3><p>Memorable, animated experiences for brands that want to stand out.</p><a class="ln2" href="start.html?from=index#proposal">Get a quote</a></div></div></div><div class="w"><p style="text-align:center;margin:8px 0 56px"><a class="ln2" href="websites/index.html" style="font-size:17px">Explore all website options &rarr;</a></p></div></section>
 
-<section class="section" id="testimonials" style="background:var(--paper-card)">
-  <div class="wrap">
-    <div class="section-head reveal">
-      <h2>What clients say</h2>
-      <p>Illustrative examples — real testimonials will replace these.</p>
-    </div>
-    <div class="tm-grid">
-      <div class="tm-card reveal"><span class="tm-mark">&ldquo;</span><p class="tm-quote">We didn't touch a single thing after our first call. The site was ready, and enquiries started coming in within days.</p><p class="tm-name">Priya Sharma</p><p class="tm-biz">Owner, Sharma Dental Clinic</p></div>
-      <div class="tm-card reveal"><span class="tm-mark">&ldquo;</span><p class="tm-quote">Genuinely done-for-you. One person handled everything, and the site looks better than agencies twice the price quoted us.</p><p class="tm-name">Arjun Mehta</p><p class="tm-biz">Founder, Mehta Fitness Studio</p></div>
-      <div class="tm-card reveal"><span class="tm-mark">&ldquo;</span><p class="tm-quote">Working across time zones was never an issue. Communication was fast, and the final site converts far better than our old one.</p><p class="tm-name">Sarah Mitchell</p><p class="tm-biz">Owner, Bloom Floral Co.</p></div>
-      <div class="tm-card reveal"><span class="tm-mark">&ldquo;</span><p class="tm-quote">Simple process, no back and forth chasing anyone. Just a clear plan, a finished site, and more bookings than before.</p><p class="tm-name">Carlos Rivera</p><p class="tm-biz">Owner, Rivera's Bistro</p></div>
-    </div>
-  </div>
-</section>
+<section class="cl" id="calc"><div class="w"><div class="hd rv"><h2>What are slow replies costing you?</h2><p>Move the sliders to match your business. No signup needed.</p><div class="cx" id="cx"><button type="button" class="on" data-c="usd">$ USD</button><button type="button" data-c="inr">₹ INR</button></div></div>
+<div class="cb2 rv"><div class="ci">
+<label>Enquiries per month<output id="o1">60</output><input type="range" id="r1" min="10" max="500" step="5" value="60"></label>
+<label>Missed or answered too late<output id="o2">30%</output><input type="range" id="r2" min="5" max="80" value="30"></label>
+<label>Average value of one customer<output id="o3">$500</output><input type="range" id="r3" min="50" max="10000" step="50" value="500"></label>
+<label>Enquiries that become customers<output id="o4">20%</output><input type="range" id="r4" min="5" max="60" value="20"></label></div>
+<div class="cr"><small>Revenue slipping away</small><b id="kres">$1,800</b><span>every month</span><p id="kyr">That is $21,600 a year.</p><a class="btn" href="#contact">Recover this: free audit</a><em>An estimate based on your own numbers.</em></div></div></div></section>
 
-<section class="section" id="process">
-  <div class="wrap">
-    <div class="section-head reveal">
-      <h2>How it works</h2>
-      <p>Five steps, and you're only really needed for two of them.</p>
-    </div>
-    <div class="timeline">
-      <div class="tl-item reveal"><span class="tl-dot"></span><h3>Discovery call</h3><p>A free 30-minute call to understand your business and what your website needs to do.</p></div>
-      <div class="tl-item reveal"><span class="tl-dot"></span><h3>Proposal</h3><p>A clear scope and quote — no surprises, no jargon.</p></div>
-      <div class="tl-item reveal"><span class="tl-dot"></span><h3>Design & build</h3><p>We design and build the site. You review and approve at key checkpoints.</p></div>
-      <div class="tl-item reveal"><span class="tl-dot"></span><h3>Launch</h3><p>Your site goes live, tested across devices before handover.</p></div>
-      <div class="tl-item reveal"><span class="tl-dot"></span><h3>Ongoing support</h3><p>Optional maintenance, or move into Meta Ads management to bring in traffic.</p></div>
-    </div>
-  </div>
-</section>
 
-<section class="section final-cta">
-  <div class="wrap">
-    <h2>Ready for a website that actually gets you enquiries?</h2>
-    <p>Free 30-minute consultation. No pressure, no obligation.</p>
-    <div class="final-ctas">
-      <a class="btn btn-primary" href="https://calendly.com/ptidke562/30min" target="_blank" rel="noopener"><i class="ti ti-calendar"></i>Book a free call</a>
-      <a class="btn btn-outline-light" href="https://wa.me/918830376414?text=Hi%2C%20I%20am%20interested%20in%20a%20free%20consultation%20for%20a%20website%20with%20Markase." target="_blank" rel="noopener"><i class="ti ti-brand-whatsapp"></i>WhatsApp us</a>
-      <a class="btn btn-outline-light" href="mailto:support@markase.in"><i class="ti ti-mail"></i>Email us</a>
-    </div>
-  </div>
-</section>
 
-<footer>
-  <div class="wrap">
-    <div class="footer-grid">
-      <div>
-        <div class="footer-brand"><img src="assets/logo.png" alt="Markase logo">markase</div>
-        <p style="font-size:14px;max-width:260px">Websites built for enquiries — done for you, start to finish.</p>
-        <div class="footer-social">
-          <a href="https://instagram.com/themarkase" target="_blank" rel="noopener" aria-label="Instagram"><i class="ti ti-brand-instagram"></i></a>
-          <a href="https://www.linkedin.com/company/markase-com/" target="_blank" rel="noopener" aria-label="LinkedIn"><i class="ti ti-brand-linkedin"></i></a>
-        </div>
-      </div>
-      <div class="footer-col">
-        <h4>Explore</h4>
-        <ul>
-          <li><a href="services.html">Services</a></li>
-          <li><a href="case-studies.html">Case Studies</a></li>
-          <li><a href="index.html#testimonials">Testimonials</a></li>
-          <li><a href="index.html#process">How it works</a></li>
-        </ul>
-      </div>
-      <div class="footer-col">
-        <h4>Contact</h4>
-        <ul>
-          <li><a href="https://calendly.com/ptidke562/30min" target="_blank" rel="noopener">Book a call</a></li>
-          <li><a href="https://wa.me/918830376414?text=Hi%2C%20I%20would%20like%20to%20get%20in%20touch%20with%20Markase." target="_blank" rel="noopener">WhatsApp</a></li>
-          <li><a href="mailto:support@markase.in">support@markase.in</a></li>
-        </ul>
-      </div>
-    </div>
-    <div class="footer-bottom">
-      <span>&copy; <span id="year"></span> Markase. All rights reserved.</span>
-      <span><a href="privacy.html">Privacy Policy</a> &nbsp;·&nbsp; <a href="terms.html">Terms</a> &nbsp;·&nbsp; <a href="refund.html">Refund Policy</a></span>
-    </div>
-  </div>
-</footer>
+<div class="proof"><div class="w pr">
+<div class="mq" aria-label="Platforms we work with"><div id="mq"></div></div>
+</div></div>
 
-<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
-<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
-<script src="js/main.js"></script>
-<script>document.getElementById('year').textContent = new Date().getFullYear();</script>
+
+
+<section id="demo" style="padding-top:0"><div class="w dm">
+<div class="rv"><h2>Try it yourself.</h2><p>This is the kind of assistant your customers would talk to. Tap a question or type your own. (Preview only. The live bot connects once your backend is ready.)</p></div>
+<div class="win rv" style="--d:1"><div class="wb"><i></i>Markase Assistant <small style="font-weight:500;color:var(--mu)">online</small></div>
+<div class="msgs" id="msgs" aria-live="polite"></div>
+<div class="qs" id="qs"><button type="button">What does a chatbot cost?</button><button type="button">Can it work on WhatsApp?</button><button type="button">How long does it take?</button></div>
+<form class="wf" id="wf" style="padding:12px 14px;border-radius:0;box-shadow:none;display:flex"><input id="ci" placeholder="Type a message" aria-label="Message"><button type="submit">Send</button></form></div>
+</div></section>
+
+<section style="padding-top:0"><div class="w"><div class="hd rv"><h2>Watch one enquiry become a booked call.</h2><p>This is what automation does while you work on something else.</p></div>
+<div class="fl">
+<div class="fn" style="--d:0"><div class="ico"><svg class="i"><use href="#mail"/></svg></div><h3>New enquiry</h3><p>A customer messages you at 11 PM.</p><small>0 sec</small></div>
+<div class="fn" style="--d:1"><div class="ico"><svg class="i"><use href="#chat"/></svg></div><h3>Instant reply</h3><p>The chatbot answers their questions.</p><small>3 sec</small></div>
+<div class="fn" style="--d:2"><div class="ico"><svg class="i"><use href="#lead"/></svg></div><h3>Saved to CRM</h3><p>Name, need and budget are recorded.</p><small>5 sec</small></div>
+<div class="fn" style="--d:3"><div class="ico"><svg class="i"><use href="#check"/></svg></div><h3>Call booked</h3><p>It lands on your calendar.</p><small>8 sec</small></div>
+</div></div></section>
+
+<section class="ind"><div class="w">
+<div class="hd rv"><h2>Built for businesses like yours.</h2><p>These are the industries we work with most. If your business runs on enquiries, bookings or follow-ups, we can help.</p></div>
+<div class="ig">
+<a class="ic rv" href="industries/real-estate.html"><div class="ico"><svg class="i"><use href="#home"/></svg></div><h3>Real estate</h3><p>Never miss a buyer enquiry, even at 2 AM.</p><span class="il">See how we help &rarr;</span></a>
+<a class="ic rv" style="--d:1" href="industries/ecommerce.html"><div class="ico"><svg class="i"><use href="#cart"/></svg></div><h3>E-commerce</h3><p>Answer every customer and recover lost sales automatically.</p><span class="il">See how we help &rarr;</span></a>
+<a class="ic rv" style="--d:2" href="industries/clinics.html"><div class="ico"><svg class="i"><use href="#heart"/></svg></div><h3>Clinics and healthcare</h3><p>Fewer no-shows, a calmer front desk.</p><span class="il">See how we help &rarr;</span></a>
+<a class="ic rv" style="--d:3" href="industries/home-services.html"><div class="ico"><svg class="i"><use href="#tool"/></svg></div><h3>Home services</h3><p>Reply to every enquiry before your competitor does.</p><span class="il">See how we help &rarr;</span></a>
+<a class="ic rv" style="--d:4" href="industries/professional-services.html"><div class="ico"><svg class="i"><use href="#brief"/></svg></div><h3>Professional services</h3><p>Spend your hours on clients, not paperwork.</p><span class="il">See how we help &rarr;</span></a>
+<a class="ic ox rv" style="--d:5" href="start.html?from=index#audit"><div class="ico"><svg class="i"><use href="#spark"/></svg></div><h3>Don't see your industry?</h3><p>Book a free 30-minute audit. We'll tell you honestly if we're a fit.</p></a>
+</div></div></section>
+
+<section id="process"><div class="w">
+<div class="hd rv"><h2>From first call to launch in five steps.</h2></div>
+<div class="tl" id="tl">
+<div class="st" style="--d:0"><div class="n">1</div><div><h3>Discover</h3><p>We talk for 30 minutes and find what eats your time.</p></div></div>
+<div class="st" style="--d:1"><div class="n">2</div><div><h3>Design</h3><p>We show you a simple plan and a fixed price.</p></div></div>
+<div class="st" style="--d:2"><div class="n">3</div><div><h3>Build</h3><p>We build it and you review it as we go.</p></div></div>
+<div class="st" style="--d:3"><div class="n">4</div><div><h3>Launch</h3><p>We go live and test everything.</p></div></div>
+<div class="st" style="--d:4"><div class="n">5</div><div><h3>Support</h3><p>We fix and improve it every month.</p></div></div>
+</div></div></section>
+
+<section class="sc" id="work"><div class="w">
+<div class="hd rv"><h2>Websites that people remember.</h2><p>Swipe through our live projects.</p></div>
+<div class="sg">
+<div class="sp rv"><a class="spl" href="work/oakline.html" aria-label="Oakline Realty Group case study"><div class="scr"><div class="bar"><i></i><i></i><i></i></div><div class="art" style="background:linear-gradient(135deg,#0B2A22,#1F6F5C)"><b style="width:140px;height:140px;right:-20px;top:20px;background:rgba(255,255,255,.22)"></b><b style="width:70px;height:70px;left:40px;top:40px;background:rgba(255,255,255,.45);animation-delay:-2s"></b><u>Oakline Realty Group<br><small style="font:500 13px Inter">Real estate</small></u></div></div></a><h3><a href="work/oakline.html" style="color:inherit;text-decoration:none">Oakline Realty Group</a></h3><p>+42% property enquiries · +30% qualified leads</p><a class="spm" href="work/oakline.html">View case study →</a></div>
+<div class="sp rv" style="--d:1"><a class="spl" href="work/primefix.html" aria-label="PrimeFix Home Solutions case study"><div class="scr"><div class="bar"><i></i><i></i><i></i></div><div class="art" style="background:linear-gradient(135deg,#1F1608,#D9822B)"><b style="width:140px;height:140px;right:-20px;top:20px;background:rgba(255,255,255,.22)"></b><b style="width:70px;height:70px;left:40px;top:40px;background:rgba(255,255,255,.45);animation-delay:-2s"></b><u>PrimeFix Home Solutions<br><small style="font:500 13px Inter">Home services</small></u></div></div></a><h3><a href="work/primefix.html" style="color:inherit;text-decoration:none">PrimeFix Home Solutions</a></h3><p>+38% service enquiries · −50% manual enquiry processing time</p><a class="spm" href="work/primefix.html">View case study →</a></div>
+<div class="sp rv" style="--d:2"><a class="spl" href="work/everwell.html" aria-label="Everwell Family Clinic case study"><div class="scr"><div class="bar"><i></i><i></i><i></i></div><div class="art" style="background:linear-gradient(135deg,#0A2236,#2A7DE1)"><b style="width:140px;height:140px;right:-20px;top:20px;background:rgba(255,255,255,.22)"></b><b style="width:70px;height:70px;left:40px;top:40px;background:rgba(255,255,255,.45);animation-delay:-2s"></b><u>Everwell Family Clinic<br><small style="font:500 13px Inter">Family clinic</small></u></div></div></a><h3><a href="work/everwell.html" style="color:inherit;text-decoration:none">Everwell Family Clinic</a></h3><p>+35% online appointment requests · −40% manual enquiry handling</p><a class="spm" href="work/everwell.html">View case study →</a></div>
+</div><p style="text-align:center;margin-top:26px"><a class="spm" href="work/index.html" style="font-size:16px">See all work →</a></p></div></section>
+<section class="rvw" id="reviews"><div class="w"><div class="hd rv"><h2>Clients say it best.</h2><p>Real feedback from the businesses we build for. Hover to pause.</p></div><div class="vw rv" id="vw" aria-label="Client reviews"><div class="vc"><div></div></div><div class="vc"><div></div></div><div class="vc"><div></div></div></div></div></section>
+
+<section id="pricing"><div class="w">
+<div class="hd rv"><h2>Why businesses choose Markase.</h2></div>
+<div class="wy">
+<div class="wyc rv"><div class="ico"><svg class="i"><use href="#check"/></svg></div><h3>Free 30-minute audit</h3><p>A real look at your site and enquiries, with a one-page report.</p></div>
+<div class="wyc rv" style="--d:1"><div class="ico"><svg class="i"><use href="#shield"/></svg></div><h3>Fixed price</h3><p>Agreed in writing before we start. No surprise bills.</p></div>
+<div class="wyc rv" style="--d:1"><div class="ico"><svg class="i"><use href="#chat"/></svg></div><h3>Simple language</h3><p>Plain updates at every step, with no jargon.</p></div>
+<div class="wyc rv" style="--d:3"><div class="ico"><svg class="i"><use href="#clock"/></svg></div><h3>Always replying</h3><p>Your chatbot answers at 2 AM, and we stay with you after launch.</p></div>
+</div>
+<div class="gu rv"><div><h3>Not happy after the free audit? You owe nothing.</h3><small>Fixed price, quoted after your free audit.</small></div><a class="btn" href="start.html?from=index#audit">Get my free audit</a></div>
+</div></section>
+
+<section style="padding-top:0"><div class="w au">
+<div class="rv"><h2>See what a free audit looks like.</h2><p style="color:var(--mu)">In 30 minutes we review your website, enquiries and follow-ups, then send you a clear one-page report.</p>
+<ul><li><svg class="i"><use href="#check"/></svg>Where you lose enquiries today</li><li><svg class="i"><use href="#check"/></svg>What is worth automating, and what is not</li><li><svg class="i"><use href="#check"/></svg>A prioritised fix list with time and cost</li></ul>
+<a class="btn" href="start.html?from=index#audit">Get my free audit</a></div>
+<div class="rep rv" id="rep"><div class="rh"><svg class="ring" viewBox="0 0 84 84"><circle class="bgc" cx="42" cy="42" r="36"/><circle class="fg" cx="42" cy="42" r="36"/><text x="42" y="50" text-anchor="middle">65</text></svg><div><h3>Sample audit: Your Business</h3><small>Automation readiness score</small></div></div>
+<div class="rr"><span>Enquiries missed after 6 PM</span><b>High impact</b></div><div class="rr"><span>Leads copied by hand into a sheet</span><b>Save 6 hrs/week</b></div><div class="rr"><span>No follow-up after quotes</span><b>High impact</b></div><div class="rr"><span>Fix first: instant reply + CRM sync</span><b>Week 1</b></div></div>
+</div></section>
+
+<section id="plans" style="padding-top:96px"><div class="w"><div class="hd rv"><h2>Pick a starting point.</h2><p>Every plan gets a fixed quote after your free audit, so you only pay for what you need.</p></div>
+<div class="tr">
+<div class="rv"><h3>Website</h3><p class="pp">A fast, premium site that turns visitors into calls.</p><ul><li>Business site, WordPress or landing page</li><li>Mobile-first design</li><li>Basic SEO setup</li><li>Launch support</li></ul><a class="btn o" href="start.html?from=index#proposal">Get a quote</a></div>
+<div class="rv" style="--d:1"><h3>Starter</h3><p class="pp">One chatbot or one automation.</p><ul><li>One AI chatbot or workflow</li><li>Built and tested with you</li><li>Launch support</li></ul><a class="btn o" href="start.html?from=index#proposal">Get a quote</a></div>
+<div class="rv ft" style="--d:2"><small class="tg">Best place to start</small><h3>Growth</h3><p class="pp">Chatbot, CRM and follow-ups working together.</p><ul><li>Chatbot on website, WhatsApp and Instagram</li><li>Every lead saved to your CRM</li><li>Automatic follow-ups</li><li>Monthly support</li></ul><a class="btn" href="start.html?from=index#audit">Get my free audit</a></div>
+<div class="rv" style="--d:3"><h3>Custom</h3><p class="pp">Website, AI and marketing in one team.</p><ul><li>WordPress or 3D website</li><li>Chatbot built in</li><li>SEO and content</li><li>Monthly retainer</li></ul><a class="btn o" href="#contact">Talk to us</a></div>
+</div></div></section>
+
+<section id="call" style="padding-top:0"><div class="w"><div class="hd rv"><h2>What happens when you book.</h2><p>No pitch. A clear look at your business and a plan you can use.</p></div>
+<div class="pm"><div class="rv"><b>1</b><h3>Tell us about your business</h3><p>Three quick fields. It takes under a minute.</p></div><div class="rv" style="--d:1"><b>2</b><h3>We review your setup</h3><p>Your website, enquiries and follow-ups, so we find where you lose customers.</p></div><div class="rv" style="--d:2"><b>3</b><h3>You get a one-page report</h3><p>What to fix first, what it costs and how long it takes. Yours to keep.</p></div></div>
+<p style="text-align:center;margin:36px 0 0"><a class="btn" href="book.html">Book my free strategy call</a></p></div></section>
+
+<section id="faq" style="padding-top:0"><div class="w"><div class="hd rv"><h2>Questions we hear a lot.</h2></div><div class="faq rv">
+<details><summary>How much does a project cost?</summary><p>Every project has a fixed price that we agree with you before we start. The free audit gives you a clear estimate for each fix, so you can decide with real numbers.</p></details>
+<details><summary>Do I need technical knowledge?</summary><p>No. We explain everything in simple language, build it for you and show you how to use it. You review the work as it is built.</p></details>
+<details><summary>How long does a build take?</summary><p>A simple chatbot or automation can often go live within a couple of weeks. Larger websites take longer. We confirm the timeline in your plan.</p></details>
+<details><summary>Which tools do you work with?</summary><p>We build with n8n, Zapier and Make for automation, WordPress and WooCommerce for websites, and connect to WhatsApp, Instagram, your CRM and your calendar.</p></details>
+<details><summary>What happens after launch?</summary><p>We stay with you. Monthly support covers fixes, updates and improvements, so your system keeps getting better.</p></details>
+<details><summary>What if I am not happy after the free audit?</summary><p>Then you owe nothing. You keep the report and the fix list, even if you never hire us.</p></details>
+</div></div></section>
+
+<section class="fin" id="contact"><div class="w fg">
+<div class="rv"><h2>Need a website that books clients? Let us look at your business.</h2><p>You get a short list of what to fix first, even if you never hire us.</p>
+<div class="cm"><a href="contact.html">Full contact page &rarr;</a><a href="mailto:markasehq@gmail.com"><svg class="i"><use href="#mail"/></svg>markasehq@gmail.com</a><a href="https://wa.me/918830376414"><svg class="i"><use href="#phone"/></svg>+91 8830376414</a></div></div>
+<form class="rv" style="--d:1" action="start.html" method="get"><input type="hidden" name="from" value="index"><h3 style="font:800 26px/1.15 'Plus Jakarta Sans',sans-serif;letter-spacing:-.02em;margin:0">Let us get the full picture, at your pace.</h3><p style="font-size:16px;margin:0;color:var(--mu)">Our Get started page asks a few simple questions, so we can reply with a clear plan for your business instead of a generic answer.</p><ul style="margin:0;padding-left:20px;color:var(--mu);display:grid;gap:6px"><li>Download the free website checklist</li><li>Ask a question first</li><li>Get a written proposal or a free audit</li><li>Or book a free 30-minute call</li></ul><button class="btn" type="submit" style="justify-content:center">Get started</button></form>
+</div></section>
+</main>
+
+<footer class="ft2"><div class="w">
+<div class="fcta"><h2>Let us build something that <em>works while you sleep.</em></h2><div><span class="gsw"><a class="btn" href="book.html">Book a free strategy call</a><a class="gsx" href="start.html?from=index">Not ready for a call? Start in writing</a></span><a class="mail" href="mailto:markasehq@gmail.com">markasehq@gmail.com</a></div></div>
+<div class="fgrid">
+<div><div class="logo">Markase<i>.</i></div><p>We build business growth. AI, automation and websites for growing businesses.</p><div class="so"><a href="https://instagram.com/themarkase" aria-label="Instagram">IG</a><a href="https://linkedin.com/in/markasee" aria-label="LinkedIn">in</a><a href="https://wa.me/918830376414" aria-label="WhatsApp">WA</a></div></div>
+<div><b>AI Development</b><a href="ai/chatbots.html">Chatbots</a><a href="ai/assistants.html">Assistants</a><a href="ai/lead-bots.html">Lead Bots</a><a href="ai/integration.html">AI Integration</a></div>
+<div><b>Automation</b><a href="automation/workflow.html">Workflow</a><a href="automation/crm.html">CRM and Leads</a><a href="automation/reporting.html">Reporting</a><a href="automation/booking.html">Booking</a></div>
+<div><b>Web and Marketing</b><a href="websites/business.html">Business Websites</a><a href="websites/wordpress.html">WordPress</a><a href="websites/3d.html">3D Websites</a><a href="marketing/seo.html">SEO</a><a href="marketing/content.html">Content</a><a href="consulting/audit.html">Free Audit</a></div>
+<div><b>Company</b><a href="work/index.html">Work</a><a href="portfolio.html">Portfolio</a><a href="start.html">Get started</a><a href="process.html">Process</a><a href="plans.html">Plans</a><a href="faq.html">FAQ</a><a href="careers.html">Careers</a></div>
+</div>
+<div class="fwm" aria-hidden="true">Markase</div>
+<div class="fbt"><span>© 2026 Markase. All rights reserved.</span><span><a href="legal/privacy.html">Privacy</a> · <a href="legal/terms.html">Terms</a> · <a href="legal/refund.html">Refunds</a> · <a href="legal/cookies.html">Cookies</a> · <a href="legal/disclaimer.html">Disclaimer</a></span><a href="#top">Back to top ↑</a></div>
+</div></footer>
+
+<a class="mcta" id="mcta" href="book.html">Book a free call</a>
+<button class="ask" id="ask" aria-expanded="false"><i></i>Ask Markase</button>
+<div class="ap" id="ap" role="dialog" aria-label="Ask Markase"><div class="ah"><b>Ask Markase</b><small>Instant answers</small><button id="ax" aria-label="Close">×</button></div><div class="al" id="al"><p class="a">Hi! Ask me anything about our services, pricing, timelines or process. Tap a topic or type your question.</p></div><div class="aq" id="aq"><button>How much does it cost?</button><button>What do you build?</button><button>How long does it take?</button></div><form id="af"><input id="ai" placeholder="Type your question" aria-label="Your question" autocomplete="off"><button>Send</button></form></div>
+<script>(function(){var m=document.getElementById('mb'),d=document.getElementById('dr');function t(o){d.classList.toggle('on',o);document.body.classList.toggle('mo',o);m.setAttribute('aria-expanded',o);m.setAttribute('aria-label',o?'Close menu':'Open menu')}m.onclick=function(){t(!d.classList.contains('on'))};var x=document.getElementById('sx');document.getElementById('sl').addEventListener('click',function(e){var g=e.target.closest('.gx');if(!g)return;var o=g.getAttribute('aria-expanded')!=='true';document.querySelectorAll('.gx').forEach(function(k){k.setAttribute('aria-expanded','false')});g.setAttribute('aria-expanded',o)});x.onclick=function(){x.setAttribute('aria-expanded',x.getAttribute('aria-expanded')!=='true')};d.addEventListener('click',function(e){if(e.target.closest('a'))t(false)});addEventListener('keydown',function(e){if(e.key==='Escape')t(false)});matchMedia('(min-width:901px)').addEventListener('change',function(){t(false)})})()</script>
+<script>(function(){var t=document.getElementById('srt'),w=t.querySelectorAll('span');if(matchMedia('(prefers-reduced-motion:reduce)').matches){w.forEach(function(x){x.classList.add('on')});return}
+function u(){var r=t.getBoundingClientRect(),p=(innerHeight*.82-r.top)/(r.height+innerHeight*.25);p=Math.max(0,Math.min(1,p));var n=Math.round(p*w.length);w.forEach(function(x,i){x.classList.toggle('on',i<n)})}
+addEventListener('scroll',u,{passive:true});addEventListener('resize',u);u()})()</script>
+<script>(function(){var h=document.querySelector('.hero');h.addEventListener('mousemove',function(e){var r=h.getBoundingClientRect();h.style.setProperty('--sx',e.clientX-r.left+'px');h.style.setProperty('--sy',e.clientY-r.top+'px')},{passive:true})})()</script>
+<script>(function(){function g(i){return document.getElementById(i)}var r=[1,2,3,4].map(function(n){return g('r'+n)}),cur='usd';
+function m(n){return cur==='usd'?'$'+n.toLocaleString('en-US'):'\u20b9'+n.toLocaleString('en-IN')}
+function u(){var e=+r[0].value,mi=+r[1].value,v=+r[2].value,c=+r[3].value;g('o1').textContent=e;g('o2').textContent=mi+'%';g('o3').textContent=m(v);g('o4').textContent=c+'%';var l=Math.round(e*mi/100*c/100*v);g('kres').textContent=m(l);g('kyr').textContent='That is '+m(l*12)+' a year.'}
+r.forEach(function(x){x.addEventListener('input',u)});
+g('cx').addEventListener('click',function(e){var b=e.target.closest('button');if(!b)return;cur=b.dataset.c;[].forEach.call(g('cx').children,function(k){k.classList.toggle('on',k===b)});var q=r[2];if(cur==='usd'){q.min=50;q.max=10000;q.step=50;q.value=500}else{q.min=500;q.max=100000;q.step=500;q.value=5000}u()});u();
+var b=g('mcta'),ct=g('contact');function s(){var show=scrollY>innerHeight*.8&&ct.getBoundingClientRect().top>innerHeight*.6;b.classList.toggle('on',show)}addEventListener('scroll',s,{passive:true});s()})()</script>
+<script>(function(){var p=document.getElementById('pg');function u(){var h=document.documentElement.scrollHeight-innerHeight;p.style.transform='scaleX('+(h>0?Math.min(1,scrollY/h):0)+')'}addEventListener('scroll',u,{passive:true});u();document.addEventListener('mousemove',function(e){var c=e.target.closest&&e.target.closest('.sv,.tr>div');if(!c)return;var r=c.getBoundingClientRect();c.style.setProperty('--mx',(e.clientX-r.left)+'px');c.style.setProperty('--my',(e.clientY-r.top)+'px')},{passive:true})})()</script>
+
+<script>
+(function(){
+var D=[["AI Development","Chatbots and assistants that talk to your customers.",["Chatbots","Assistants","Lead Bots","AI Integration"]],
+["Automation","Connect your tools and remove manual work.",["Workflow","CRM and Leads","Reporting","Booking"]],
+["Marketing","Get found and stay in front of customers.",["Content","SEO","Social","Email","Funnels"]],
+["Web Development","Websites that look great and convert.",["Business Websites","WordPress","Landing Pages","WooCommerce","3D and Interactive Websites","Website + AI Chatbot","View all"]],
+["Consulting","Know what to automate before you spend.",["Free Audit","Team Training","Monthly Retainers"]]];
+var pill=document.getElementById('pill'),pan=document.getElementById('pan'),cur=-1,top=document.querySelector('.top');
+var T=['ai/overview.html','automation/overview.html','marketing/overview.html','websites/overview.html','consulting/overview.html'];
+var MP={0:{'Chatbots':'chatbots','Assistants':'assistants','Lead Bots':'lead-bots','AI Integration':'integration'},1:{'Workflow':'workflow','CRM and Leads':'crm','Reporting':'reporting','Booking':'booking'},2:{'Content':'content','SEO':'seo','Social':'social','Email':'email','Funnels':'funnels'},3:{'Business Websites':'business','WordPress':'wordpress','Landing Pages':'landing','WooCommerce':'woocommerce','3D and Interactive Websites':'3d','Website + AI Chatbot':'ai-chatbot'},4:{'Free Audit':'audit','Team Training':'training','Monthly Retainers':'retainers'}};
+var FD=['ai','automation','marketing','websites','consulting'];
+function hf(i,s){var k=MP[i]&&MP[i][s];return k?FD[i]+'/'+k+'.html':(i===3&&s==='View all'?'websites/overview.html':FD[i]+'/overview.html')}
+var PI=[['Services','#services',0],['Work','work/index.html',-1],['Plans','plans.html',-1],['More','process.html',1]];
+PI.forEach(function(x){var b=document.createElement('a');b.href=x[1];b.textContent=x[0];b.setAttribute('aria-expanded','false');if(x[2]>-1)b.className='dd';
+b.onclick=function(e){if(x[2]>-1&&!matchMedia('(hover:hover)').matches){e.preventDefault();show(cur===x[2]?-1:x[2])}else if(x[0]==='More'){e.preventDefault();show(cur===1?-1:1)}};b.onmouseenter=function(){if(matchMedia('(hover:hover)').matches)show(x[2])};pill.appendChild(b)});
+function show(i){cur=i;[].forEach.call(pill.children,function(b,k){b.setAttribute('aria-expanded',(k===0&&i===0)||(k===3&&i===1))});
+if(i<0){pan.className='pan';return}
+if(i===0){pan.style.width='min(900px,94vw)';pan.innerHTML='<ul class="mgx">'+D.map(function(d,n){return'<li><a class="mgh" href="'+T[n]+'">'+d[0]+'</a><small>'+d[1]+'</small><ul>'+d[2].slice(0,n===2?5:4).concat(n===3?['View all']:[]).map(function(s){return'<li><a href="'+hf(n,s)+'">'+s+'</a></li>'}).join('')+'</ul></li>'}).join('')+'<li class="mgc"><b>Not sure what you need?</b><small>Get a free 30-minute audit and a clear fix list.</small><a class="mgh" href="book.html">Book a free audit &rarr;</a></li></ul>'}
+else{pan.style.width='min(420px,92vw)';pan.innerHTML='<ul class="mgx one"><li><a class="mgh" href="process.html">Process</a><small>How a project works, from first call to launch.</small></li><li><a class="mgh" href="faq.html">FAQ</a><small>Answers about pricing, websites, AI and support.</small></li><li><a class="mgh" href="blog/index.html">Blog</a><small>Practical guides on websites, AI and SEO.</small></li><li><a class="mgh" href="contact.html">Contact</a><small>Email, WhatsApp, or send us a short form.</small></li><li><a class="mgh" href="careers.html">Careers</a><small>Open roles in web, AI and automation.</small></li></ul>'}
+pan.className='pan on'}
+top.addEventListener('mouseleave',function(){show(-1)});document.addEventListener('keydown',function(e){if(e.key==='Escape')show(-1)});
+document.addEventListener('click',function(e){if(!top.contains(e.target))show(-1)});
+/* logos */
+var L=['Google','Meta','n8n','WordPress','Zapier','Make','Webflow','WhatsApp'],h='';for(var k=0;k<2;k++)L.forEach(function(n){h+='<span>'+n+'</span>'});document.getElementById('mq').innerHTML=h;
+/* reveal + counters */
+var io=new IntersectionObserver(function(es){es.forEach(function(e){if(!e.isIntersecting)return;var t=e.target;t.classList.add('in');io.unobserve(t);
+t.querySelectorAll&&t.querySelectorAll('[data-to]').forEach(cnt);if(t.dataset&&t.dataset.to)cnt(t)})},{threshold:.25});
+document.querySelectorAll('.rv,#tl,#rep,.pr').forEach(function(e){io.observe(e)});
+function cnt(el){var to=+el.dataset.to,s=el.dataset.s||'',t0=performance.now();(function f(n){var p=Math.min((n-t0)/1400,1);el.textContent=Math.round(to*(1-Math.pow(1-p,3)))+s;if(p<1)requestAnimationFrame(f)})(t0)}
+/* tilt */
+document.querySelectorAll('.sp').forEach(function(c){c.addEventListener('mousemove',function(e){var r=c.getBoundingClientRect(),x=(e.clientX-r.left)/r.width-.5,y=(e.clientY-r.top)/r.height-.5;c.style.transform='rotateY('+x*16+'deg) rotateX('+-y*12+'deg) translateZ(10px)'});c.addEventListener('mouseleave',function(){c.style.transform=''})});
+/* chat */
+var M=document.getElementById('msgs'),A={'What does a chatbot cost?':'It depends on what it needs to do. After a free audit you get a fixed price, so there are no surprise bills.','Can it work on WhatsApp?':'Yes. We connect it to WhatsApp, your website and Instagram, and sync every lead to your CRM.','How long does it take?':'Most chatbots go live in 1 to 3 weeks. We show you progress as we build.'};
+function add(t,u){var d=document.createElement('div');d.className='m'+(u?' u':'');d.textContent=t;M.appendChild(d);M.scrollTop=M.scrollHeight}
+function ask(q){add(q,1);var ty=document.createElement('div');ty.className='m ty';ty.innerHTML='<i></i><i></i><i></i>';M.appendChild(ty);M.scrollTop=M.scrollHeight;
+setTimeout(function(){ty.remove();add(A[q]||'Thanks! Book a free call and we will answer this properly for your business.')},1000)}
+add('Hi! I’m the Markase assistant. How can I help your business today?');
+document.querySelectorAll('#qs button').forEach(function(b){b.onclick=function(){ask(b.textContent)}});
+document.getElementById('wf').onsubmit=function(e){e.preventDefault();var i=document.getElementById('ci');if(i.value.trim()){ask(i.value.trim());i.value=''}};
+/* wave */
+var cv=document.getElementById('wave'),cx=cv.getContext('2d'),W,H,t=0,mx=0,my=0,rm=matchMedia('(prefers-reduced-motion:reduce)').matches;
+function size(){var p=Math.min(devicePixelRatio||1,2);W=cv.clientWidth;H=cv.clientHeight;cv.width=W*p;cv.height=H*p;cx.setTransform(p,0,0,p,0,0)}
+function frame(){cx.clearRect(0,0,W,H);var sm=W<700,R=sm?22:34,C=sm?40:70,hz=H*.52,bt=H*1.02,amp=H*.11;
+for(var j=0;j<R;j++){var d=j/(R-1),dd=Math.pow(d,1.6),y0=hz+(bt-hz)*dd,sc=.25+d*1.1;cx.beginPath();
+for(var i=0;i<=C;i++){var u=i/C*2-1,x=W/2+u*W*.75*sc,hh=Math.sin(u*3.2+t+d*5+mx)*.55+Math.sin(u*6-t*1.4+d*9)*.3+Math.cos(d*4+t*.8+my)*.4,y=y0-hh*amp*sc;i?cx.lineTo(x,y):cx.moveTo(x,y)}
+cx.strokeStyle='rgba(231,107,56,'+(.12+d*.6)+')';cx.lineWidth=.6+d*1.5;cx.stroke();
+if(j%3===0){for(i=0;i<=C;i+=5){u=i/C*2-1;x=W/2+u*W*.75*sc;hh=Math.sin(u*3.2+t+d*5+mx)*.55+Math.sin(u*6-t*1.4+d*9)*.3+Math.cos(d*4+t*.8+my)*.4;cx.fillStyle='rgba(255,154,92,'+(.3+d*.7)+')';cx.beginPath();cx.arc(x,y0-hh*amp*sc,1+d*2.6,0,7);cx.fill()}}}}
+var vis=true,sv=0,ly=0;function loop(){if(vis){t+=.012+sv;sv*=.92;frame()}requestAnimationFrame(loop)}
+document.addEventListener('mousemove',function(e){mx=(e.clientX/innerWidth-.5)*1.2;my=(e.clientY/innerHeight-.5)*1.2});
+size();addEventListener('resize',size);if(rm)frame();else loop();
+new IntersectionObserver(function(e){vis=e[0].isIntersecting}).observe(cv);
+var root=document.documentElement,tg=document.getElementById('tgl');
+function setT(m,save){root.setAttribute('data-theme',m);tg.innerHTML='<svg class="i"><use href="#'+(m==='dark'?'sun':'moon')+'"/></svg>';tg.setAttribute('aria-label',m==='dark'?'Switch to day mode':'Switch to night mode');if(save){try{localStorage.setItem('mk-theme',m)}catch(e){}}}
+var st=null;try{st=localStorage.getItem('mk-theme')}catch(e){}
+setT(st||(matchMedia('(prefers-color-scheme:dark)').matches?'dark':'light'));
+tg.onclick=function(){setT(root.getAttribute('data-theme')==='dark'?'light':'dark',1)};
+var pg=document.getElementById('pg'),lastY=0,hw=document.querySelector('.hero .w'),rw=document.getElementById('rw'),W2=['a booked client.','a paying customer.','a repeat buyer.','a loyal fan.'],wi=0;
+addEventListener('scroll',function(){var y=scrollY,mh=root.scrollHeight-innerHeight;pg.style.transform='scaleX('+(mh>0?y/mh:0)+')';sv=Math.min(Math.abs(y-ly)*.0015,.08);ly=y;
+if(innerWidth<900)top.classList.toggle('hide',y>lastY&&y>200&&cur<0);lastY=y;
+if(y<innerHeight&&!rm){hw.style.transform='translateY('+y*.15+'px)';hw.style.opacity=Math.max(0,1-y/(innerHeight*1.1))}},{passive:true});
+if(!rm)setInterval(function(){rw.classList.add('o');setTimeout(function(){wi=(wi+1)%W2.length;rw.textContent=W2[wi];rw.classList.remove('o')},350)},2600);
+})();
+</script>
+<script>(function(){var rm=matchMedia('(prefers-reduced-motion:reduce)').matches;var cs=document.querySelectorAll('.mx-c,.sv');cs.forEach(function(c){c.addEventListener('pointermove',function(e){var r=c.getBoundingClientRect(),x=e.clientX-r.left,y=e.clientY-r.top;c.style.setProperty('--px',x+'px');c.style.setProperty('--py',y+'px');if(!rm&&e.pointerType==='mouse'&&!c.classList.contains('mm')){c.style.transform='perspective(800px) rotateX('+((y/r.height-.5)*-5)+'deg) rotateY('+((x/r.width-.5)*5)+'deg) translateY(-4px)'}});c.addEventListener('pointerleave',function(){c.style.transform=''})});var bg=document.querySelector('.mx-bg');if(bg&&!rm)addEventListener('scroll',function(){var y=scrollY;if(y<innerHeight*1.2)bg.style.transform='translateY('+y*.25+'px)'},{passive:true})})()</script>
+<script>(function(){var TS=[
+['Real estate · Oakline Realty Group','Our online property enquiries have grown significantly.','Markase transformed our online presence. Property listings are easier to explore, and the AI assistant gives potential buyers a convenient way to get information.','Daniel Mitchell','Founder · Austin, USA','+42%','Property enquiries','+30%','Qualified leads'],
+['Healthcare · Everwell Family Clinic','More convenient appointment access for our patients.','Markase helped us create a professional website where patients can easily explore our services and request appointments. The automated assistance has made handling common enquiries much simpler.','Dr. Ananya Deshmukh','Medical Director · Pune, India','+35%','Online appointment requests','−40%','Manual enquiry handling'],
+['E-commerce · Thread & Theory','A shopping experience that finally reflects our brand.','Markase helped us redesign our online store with better product presentation and a smoother mobile experience.','Olivia Carter','Founder · New York, USA','+28%','Conversion rate','+45%','Mobile engagement'],
+['Home services · PrimeFix Home Solutions','More organized enquiries, less back-and-forth.','Markase made it easier for customers to discover our services and submit enquiries. The AI assistant handles common questions, while the enquiry setup keeps requests organized.','Michael Reynolds','Owner · Chicago, USA','+38%','Service enquiries','−50%','Manual processing time'],
+['Professional services · ClearPath Financial Advisory','A stronger digital presence and a better enquiry process.','The new website gives potential clients a better understanding of what we offer, while the CRM integration makes managing enquiries more structured.','Rahul Mehta','Founder · Bengaluru, India','+32%','Qualified enquiries','−35%','Lead follow-up time'],
+['Education · BrightPath Learning Academy','Helping more students discover our programmes.','Students and parents can explore courses more easily, and the AI assistant provides another convenient way to get answers to common questions.','Neha Kapoor','Founder · Hyderabad, India','+47%','Course enquiries','−30%','Manual enquiry handling']];
+var cols=document.querySelectorAll('#vw .vc>div');function E(t,c,x){var e=document.createElement(t);if(c)e.className=c;if(x)e.textContent=x;return e}
+function card(t){var c=E('article','vr');c.appendChild(E('small','',t[0]));c.appendChild(E('h4','',t[1]));c.appendChild(E('p','',t[2]));var u=E('ul');[[5,6],[7,8]].forEach(function(m){var l=E('li');l.appendChild(E('b','',t[m[0]]));l.appendChild(document.createTextNode(t[m[1]]));u.appendChild(l)});c.appendChild(u);var w=E('div','au'),s=E('span');s.appendChild(E('b','',t[3]));s.appendChild(E('small','',t[4]));var d=E('div');d.appendChild(s.firstChild);d.appendChild(E('span','',t[4]));w.appendChild(E('i','',t[3].replace('Dr. ','').charAt(0)));w.appendChild(d);c.appendChild(w);return c}
+cols.forEach(function(col,i){for(var k=0;k<2;k++)[i,i+3].forEach(function(n){col.appendChild(card(TS[n]))})})})();</script>
 </body>
 </html>

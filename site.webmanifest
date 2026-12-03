@@ -1,0 +1,21 @@
+{
+ "name": "Markase",
+ "short_name": "Markase",
+ "description": "Web design, AI chatbots and automation agency",
+ "start_url": "/",
+ "display": "browser",
+ "background_color": "#0A0706",
+ "theme_color": "#0A0706",
+ "icons": [
+  {
+   "src": "/favicon-192.png",
+   "sizes": "192x192",
+   "type": "image/png"
+  },
+  {
+   "src": "/logo.png",
+   "sizes": "512x512",
+   "type": "image/png"
+  }
+ ]
+}

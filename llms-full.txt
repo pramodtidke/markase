@@ -1,0 +1,3642 @@
+# Markase: full text of public pages
+
+> Plain-text copy of Markase pages for AI assistants. Source of truth is the live site at https://markase.in/
+
+
+
+---
+## Markase | Web Design, AI Chatbots & Automation Agency
+URL: https://markase.in/
+
+AI-Powered Web Agency
+Turn every visitor into a booked client.
+We build fast, beautiful websites, then give them an AI assistant that answers, qualifies and books calls while you sleep.
+Book a free strategy call
+Free 30-min audit Fixed price Serving the US and India
+Websites that sell AI that replies in seconds Automation that follows up
+yourbusiness.com
+Visitor asks Do you have Saturday slots?
+AI assistant Yes! Booking you for 11:00 AM.
+✓ Call booked Sat · 11:00 AM
+⚡ Lead sent to CRM Follow-up scheduled
+Scroll
+Sound familiar? 11:47 PM. A customer messages your business.
+You are asleep. Nobody replies.
+By morning, they have booked your competitor.
+That is a lost client. Every single night.
+Unanswered tonight WhatsApp 11:47 PM Hi, are you open tomorrow?
+Instagram 12:20 AM How much for a website?
+Website form 1:05 AM I need a quote this week.
+Three leads. Zero replies.
+Markase makes sure it never happens again. Fix this for my business
+What we do Markase designs fast websites that turn visitors into enquiries, backed by AI assistants that answer your customers and automation that follows up every lead.
+Everything under one roof One agency. Every channel that brings in clients.
+Main service Website design
+Fast, premium sites built to turn visitors into calls. The foundation that every other service plugs into.
+Business sites WordPress and stores 3D and interactive
+See website design →
+01 AI assistants
+Chatbots that answer, qualify and book, around the clock.
+See AI development →
+02 Automation
+n8n, Zapier and Make workflows so no enquiry slips through.
+See automation →
+03 Marketing and SEO
+Get found on Google and Meta, then convert the clicks.
+See marketing →
+04 WordPress and stores
+Sites and shops you can edit yourself, with AI built in.
+See web development →
+05 3D and interactive
+Scroll-driven experiences people remember.
+See 3D websites →
+06 Consulting
+Not sure where to start? Book the free 30-minute audit and get a clear, prioritised plan, whether you hire us or not.
+See consulting →
+Website design A website that looks premium and books clients.
+Most websites look fine and still lose customers. We design yours to do one job: turn visitors into booked calls, with an AI assistant ready to answer questions the moment they arrive.
+Custom design made for your brand
+Built for phones first, sharp on every screen
+Fast loading, so visitors stay
+SEO-ready structure from day one
+AI assistant and lead capture built in
+Monthly support after launch
+Get a free website review See examples
+yourbusiness.com
+Book a call
+Your headline that wins the click
+Get started
+Ready to talk?
+Book a call
+AI Hi! Looking for a quote?
+Book in 30 seconds
+Book a call
+Business websites
+Clean, fast sites for service businesses, clinics, agencies and professionals.
+Get a quote
+WordPress and online stores
+Easy to edit sites and WooCommerce stores you can run yourself.
+Get a quote
+3D and interactive sites
+Memorable, animated experiences for brands that want to stand out.
+Get a quote
+Explore all website options →
+What are slow replies costing you?
+Move the sliders to match your business. No signup needed.
+$ USD ₹ INR
+Enquiries per month 60
+Missed or answered too late 30%
+Average value of one customer $500
+Enquiries that become customers 20%
+Revenue slipping away $1,800 every month That is $21,600 a year.
+Recover this: free audit An estimate based on your own numbers.
+Try it yourself.
+This is the kind of assistant your customers would talk to. Tap a question or type your own. (Pr
+
+
+---
+## AI Chatbots & Assistants for Business | Markase
+URL: https://markase.in/ai/overview.html
+
+AI Development
+AI that talks to your customers so you never miss a lead.
+Chatbots, assistants, lead bots and AI integrations, built around your business and connected to the tools you already use.
+Book a free strategy call
+Free 30-min audit Fixed price Serving the US and India
+Markase assistant Sample conversation
+Hi, how much for a website?
+Happy to help. What kind of business do you run, and roughly how many pages do you need?
+A clinic. About 6 pages.
+Got it. I can book a free 30-minute audit for you. Does Saturday at 11:00 AM work?
+✓ Call booked · lead saved to CRM
+WhatsApp Instagram Website chat Google Sheets Google Calendar n8n Zapier Make Email Your CRM WhatsApp Instagram Website chat Google Sheets Google Calendar n8n Zapier Make Email Your CRM
+What we build Four ways AI works for your business.
+Use one on its own, or combine them. Each one is built around your services, your tone and your tools.
+See all AI options →
+01 Chatbots
+Always-on chat for your website, WhatsApp and Instagram that answers questions, shares details and books calls in seconds.
+FAQ and support bots that answer from your own information
+Booking bots that put calls straight on your calendar
+Sales bots that guide visitors to the right service
+Multilingual replies, such as English and Hindi
+Best for: businesses that get the same questions all day, or enquiries after hours.
+Explore Chatbots →
+02 AI assistants
+Assistants trained on your documents, pricing and policies, so they give answers that are accurate to your business.
+Knowledge-base assistants for customers
+Internal assistants for SOPs, onboarding and team questions
+Reply drafting for email and chat, ready for your review
+Clear limits, so it says "I don’t know" instead of guessing
+Best for: teams with lots of documents, or support that repeats itself.
+Explore AI assistants →
+03 Lead bots
+Conversations designed to capture and qualify enquiries, then hand you warm leads instead of cold names.
+Qualifying questions on need, budget and timeline
+Instant replies to ad clicks and website forms
+Auto-booking into your calendar
+CRM sync and follow-up reminders
+Best for: real estate, clinics, agencies and home services running ads or forms.
+Explore Lead bots →
+04 AI integration
+We connect AI to the tools you already use, so it does real work instead of only chatting.
+CRM, Google Sheets, calendar and email connections
+AI features added to your website or app through an API
+Workflows with n8n, Zapier and Make
+Handoff to a human, with the full conversation attached
+Best for: teams that want AI inside their current process, not a new one.
+Explore AI integration →
+Under the hood How your AI assistant actually works.
+Every message follows the same safe path, from the question to a saved lead.
+1. Customer asks
+A message arrives on your website, WhatsApp or Instagram, at any hour.
+2. AI reads your info
+It looks up your services, prices and policies, and answers in your tone.
+3. Answers or hands off
+Simple questions get answered. Hard ones go to you with the full chat.
+4. Everything is logged
+The lead, the booking and the follow-up land in your CRM and calendar.
+Stays within your approved answers Hands off when unsure Every chat is saved for review
+See it live Watch an enquiry become a booking.
+Pick a business type. These are sample conversations to show the idea, not real clients.
+Clinic Real estate E-commerce
+Markase assistant Sample
+Question understood
+Answered from your info
+Lead qualified
+Booked and saved to CRM
+How it work
+
+
+---
+## Business Automation with n8n, Zapier & Make | Markase
+URL: https://markase.in/automation/overview.html
+
+Automation
+Stop doing it by hand. Let the work run itself.
+Workflows, CRM, reporting and booking, connected so every enquiry is followed up and nothing slips through the cracks.
+Book a free strategy call
+Free 30-min audit Fixed price Serving the US and India
+Sample workflow Runs automatically
+1 New enquiry arrives 11:47 PM
+✓ Reply sent on WhatsApp 3 sec
+✓ Saved to CRM 5 sec
+✓ Follow-up scheduled 9:00 AM
+✓ Call booked 8 sec
+n8n Zapier Make Google Sheets Google Calendar Gmail Slack WhatsApp Notion Your CRM n8n Zapier Make Google Sheets Google Calendar Gmail Slack WhatsApp Notion Your CRM
+What we build Four automations that give you your time back.
+Use one on its own, or combine them. Each is built around how your business already works.
+See all automation options →
+01 Workflow automation
+Connect your apps so repetitive work runs by itself, in the right order, every time.
+Form, ad and WhatsApp leads routed the moment they arrive
+Automatic replies by email and WhatsApp
+Tasks created and team alerts sent
+Documents, quotes and invoices generated for you
+Approvals and handoffs between people
+Example: a form is submitted, the customer gets a reply, and sales gets a task.
+Best for: teams that copy and paste between tools all day.
+Explore Workflow automation →
+02 CRM and leads
+One organised pipeline where every lead is captured, tagged and followed up until they book or say no.
+Leads captured from your site, ads and chat
+Automatic tagging by source and need
+Pipeline stages updated as things happen
+Follow-up sequences that stop when they reply
+Duplicate clean-up and tidy records
+Example: a quote is sent, and if there is no reply in 2 days, a follow-up goes out.
+Best for: businesses whose leads live in inboxes and spreadsheets.
+Explore CRM and leads →
+03 Reporting
+Clear numbers delivered on a schedule, so you stop building reports by hand.
+Weekly summary to your inbox or Slack
+Live dashboards in Google Sheets
+Lead source and response-time tracking
+Pipeline and revenue summaries
+Alerts when something drops
+Example: every Monday at 8:00 AM you get last week’s leads, bookings and response times.
+Best for: owners who want the numbers without the spreadsheet work.
+Explore Reporting →
+04 Booking and reminders
+Let customers book themselves, then keep them showing up with timely reminders.
+Booking links tied to your real calendar
+Confirmations and reminders on WhatsApp and email
+Rescheduling and no-show follow-up
+Review requests after the visit
+Team calendar sync
+Example: a customer books, gets a confirmation, and a reminder goes out the day before.
+Best for: clinics, consultants, agencies and home services.
+Explore Booking and reminders →
+Common automations Things we automate every week.
+Instant lead reply
+Every enquiry gets an answer in seconds, day or night.
+Quote follow-up
+Gentle reminders that stop the moment they reply.
+Invoice reminders
+Polite nudges before and after the due date.
+Review requests
+Ask happy customers for a review right after the job.
+Weekly KPI report
+Leads, bookings and response times, every Monday.
+Client onboarding
+A checklist, welcome email and tasks for every new client.
+See it live Watch a workflow run.
+Pick a workflow. These are sample runs to show the idea, not real clients.
+New lead Booking Weekly report
+How it works From messy process to automatic.
+A clear process with a fixed price. We show you a timeline in the quote after the audit.
+Audit
+We find the tasks that eat your week.
+Map
+We draw the workflow and quote a fixed pr
+
+
+---
+## SEO, Content & Funnel Marketing Services | Markase
+URL: https://markase.in/marketing/overview.html
+
+Marketing
+Be found. Be chosen. Be booked.
+SEO, content, social, email and funnels that put you in front of the right customers and turn attention into booked calls.
+Book a free strategy call
+Free 30-min audit Fixed price Serving the US and India
+Sample customer journey Search to booking
+✓ Found on Google Search
+✓ Clicked from Instagram Social
+✓ Landing page visited Funnel
+✓ Lead captured CRM
+✓ Call booked AI
+Google Search Google Business Profile Google Ads Meta Ads Instagram LinkedIn WhatsApp Email Analytics Search Console Google Search Google Business Profile Google Ads Meta Ads Instagram LinkedIn WhatsApp Email Analytics Search Console
+What we do Five ways we grow your business.
+Use one on its own, or combine them. Each is built around your customers and your goals.
+See all marketing options →
+01 SEO
+Get found on Google when customers search for what you sell, in your city and beyond.
+Keyword research for your services and location
+On-page SEO: titles, headings, speed and structure
+Local SEO and Google Business Profile setup
+Technical fixes so Google can read your site
+Monthly ranking and traffic reports
+Example: a home-services firm starts showing up for “plumber in your city”.
+Best for: businesses that depend on local or search traffic.
+Explore SEO →
+02 Content marketing
+Useful content that answers real customer questions and builds trust before the first call.
+Blog posts and guides that answer common questions
+Service and location pages
+Case studies and project write-ups
+Video scripts and short-form ideas
+A simple monthly content calendar
+Example: five questions customers keep asking become five articles that bring search traffic.
+Best for: businesses with a lot of expertise and not enough time to share it.
+Explore Content marketing →
+03 Social media
+A steady, on-brand presence on the platforms where your customers already spend time.
+Profile setup and a consistent look
+Monthly content plan for Instagram and LinkedIn
+Posts, carousels and short-video ideas
+Community replies and DMs, with an AI assistant option
+Paid social campaigns on Meta
+Example: a weekly post plan that points followers to your booking link.
+Best for: brands that want to be visible and look professional.
+Explore Social media →
+04 Email and WhatsApp
+Stay in front of leads and past customers with messages they actually want, sent automatically.
+Welcome and nurture sequences
+Newsletters and offers
+Abandoned-cart and win-back flows
+WhatsApp broadcasts, with opt-in and platform rules respected
+List segmentation and tracking
+Example: a new lead gets three helpful emails, then a nudge to book a call.
+Best for: businesses with leads that go quiet, or customers who should come back.
+Explore Email and WhatsApp →
+05 Funnels and ads
+Landing pages and Google or Meta campaigns built so every click has somewhere good to land.
+Landing pages designed to convert
+Google and Meta ad campaigns
+Lead forms connected to your CRM
+A/B tests on headlines and offers
+Tracking from click to booked call
+Example: an ad click lands on a focused page, the lead reaches your CRM, and the chatbot books the call.
+Best for: businesses ready to turn ad spend into measurable bookings.
+Explore Funnels and ads →
+What every plan includes Marketing you can actually measure.
+A clear strategy
+Who you want, where they are, and how we reach them.
+Tracking set up properly
+Analytics and conversion tracking from day one.
+Plain-language reports
+Monthly numbers that explain what happened and why.
+Content and creative
+
+
+---
+## Website Design & Development: WordPress, Stores | Markase
+URL: https://markase.in/websites/overview.html
+
+Web Development
+Websites that look premium and book clients.
+Business sites, WordPress, landing pages, online stores and 3D experiences, built fast, mobile-first and ready for AI.
+Book a free strategy call
+Free 30-min audit Fixed price Serving the US and India
+Sample site build From brief to live
+✓ Discovery call done Day 1
+✓ Design approved Week 1
+✓ Site and chatbot built Week 2
+✓ Tested on every screen Week 3
+✓ Live and booking calls Launch
+WordPress WooCommerce Webflow HTML and CSS JavaScript Three.js Figma Stripe Razorpay Google Analytics WordPress WooCommerce Webflow HTML and CSS JavaScript Three.js Figma Stripe Razorpay Google Analytics
+What we build Six kinds of websites, one standard of quality.
+Pick the one that fits, or combine them. Each is designed around your brand and your goals.
+See all website options →
+01 Business websites
+Fast, professional sites that make a business look credible and make it easy to get in touch.
+Custom design made for your brand
+Mobile-first layouts that look sharp on every screen
+Fast loading and clean code
+SEO-ready structure from day one
+Contact forms, booking and WhatsApp links
+Example: a clinic site with services, doctors, booking and reviews.
+Best for: service businesses, clinics, agencies and consultants.
+Explore Business websites →
+02 WordPress
+A site you can edit yourself, without waiting for a developer every time something changes.
+Lightweight themes, not bloated page builders
+Easy editing for text, images and blog posts
+Plugins chosen carefully for speed and security
+Backups, updates and security basics
+A short walkthrough so your team feels confident
+Example: you change a price or publish a post in minutes.
+Best for: teams that want to manage their own content.
+Explore WordPress websites →
+03 Landing pages
+Focused pages built around one offer and one action, ideal for ads and campaigns.
+One clear offer and one clear call to action
+Copy and layout designed to convert
+Fast loading for paid traffic
+Forms connected to your CRM and chatbot
+Tracking and sections ready for A/B tests
+Example: an ad click lands on a focused page that books a call.
+Best for: campaigns, launches and lead generation.
+Explore Landing pages →
+04 WooCommerce stores
+An online shop that takes payments, tracks orders and is simple to run day to day.
+Product pages and catalogue setup
+Cart, checkout and payment gateways
+Shipping, tax and coupon rules
+Abandoned-cart recovery and email flows
+AI chatbot for product questions and order status
+Example: a small shop that takes payments and recovers abandoned carts.
+Best for: product businesses ready to sell online.
+Explore WooCommerce stores →
+05 3D and interactive websites
+Scroll-driven, animated experiences that make a brand memorable, without hurting usability.
+Scroll-driven animation and storytelling
+3D product viewers and scenes
+Interactive demos and configurators
+Optimised, with fallbacks for slower phones
+Built to impress without getting in the way
+Example: a product rotates as you scroll while its details appear step by step.
+Best for: brands that want to stand out from competitors.
+Explore 3D and interactive websites →
+06 Website + AI chatbot
+A website and an AI assistant designed together, so visitors get answers and bookings at any hour.
+Site and assistant designed as one experience
+Chatbot answers questions and books calls
+Leads saved to your CRM automatically
+Follow-ups so no enquiry is lost
+One team and one fixed price
+Example: a visitor asks about pricing at 11 PM,
+
+
+---
+## AI & Automation Consulting: Audit and Training | Markase
+URL: https://markase.in/consulting/overview.html
+
+Consulting
+Know what to fix before you spend.
+Honest advice on websites, AI and automation: what to build, what to skip, and in what order.
+Book a free strategy call
+Free 30-min audit Fixed price Serving the US and India
+Sample audit Illustrative
+! Enquiries missed after 6 PM High impact
+! Leads copied by hand into a sheet Saves 6 hrs/week
+! No follow-up after quotes High impact
+✓ Fix first: instant reply + CRM sync Week 1
+✓ One-page plan sent to you Yours to keep
+Website review Chatbot planning Automation mapping CRM setup Lead follow-up Team workshops Roadmaps Monthly reviews Website review Chatbot planning Automation mapping CRM setup Lead follow-up Team workshops Roadmaps Monthly reviews
+How we help Three ways to get clear, then get moving.
+Start with the free audit. Then decide how much help you want.
+See all consulting options →
+01 Free audit
+A free 30-minute review of your website, enquiries and follow-ups, ending in a clear one-page plan.
+Where you lose enquiries today
+What is worth automating, and what is not
+A prioritised fix list with time and cost
+Quick wins you can do yourself
+No pitch and no obligation. The plan is yours to keep
+Example: you learn that after-hours enquiries and slow quote follow-ups cost you most, and what to fix first.
+Best for: owners deciding where to start.
+Explore Free audit →
+02 Team training
+Practical sessions that teach your team to use AI and automation in their daily work.
+Hands-on workshops using your own tasks
+Using AI assistants well: good prompts and checking answers
+Building simple automations in tools like Zapier and Make
+Playbooks and documents you keep
+Recordings and follow-up Q&A
+Example: your admin team learns to automate lead entry and weekly reports themselves.
+Best for: teams that want to build skills in-house.
+Explore Team training →
+03 Monthly retainers
+A steady monthly partnership that keeps your website, assistants and automations improving.
+Monthly review of results and real conversations
+Updates and fixes to your site, bots and workflows
+New automations and pages as your needs grow
+Priority support and quick turnaround
+A plain-language monthly report
+Example: each month we read real chats, tune the chatbot and add one improvement.
+Best for: businesses that want ongoing help without hiring a team.
+Explore Monthly retainers →
+What we look at The places businesses quietly lose time and clients.
+Your website
+Does it build trust and turn visitors into calls?
+Enquiries and response time
+How fast do people hear back, day and night?
+Follow-up and CRM
+Where do leads go, and who follows up?
+Tools you already pay for
+What can they already do that you are not using?
+Team workload
+Which repeat tasks eat the most hours?
+Data and privacy basics
+Is customer information handled sensibly?
+See how it runs What actually happens, step by step.
+Pick a service. These are typical formats, and we shape each one around your business.
+Audit call Team training Monthly retainer
+How it works From unsure to a clear plan.
+No pressure and no jargon. You decide what happens after the audit.
+Free audit
+30 minutes to find the biggest leaks.
+A clear plan
+A one-page, prioritised list you keep.
+You choose
+Do it yourself, train your team, or hire us.
+Build or train
+We build it, or we teach your team to.
+Review monthly
+Keep improving with a regular check-in.
+The difference Guessing, or knowing.
+Without a plan
+Buying tools you may not need
+Fixing the wrong things first
+No idea where enquiries leak
+Team stuck doing manu
+
+
+---
+## Our Work: Website, Chatbot & Automation Projects | Markase
+URL: https://markase.in/work/
+
+Our work Real projects. Real detail.
+Open any project to see what we built, how it was done and how it works. Every project here is real work, and results are added only once they are measured.
+Book a free strategy call
+All
+Live S
+Retail · Nagpur Saloni Ladies Garment
+A family garment shop, trading since 1991, now with a catalog people can browse and a WhatsApp button on every product.
+Read the case study →
+Live P
+Product · DevOps careers PortfolioPro
+Ready-made portfolio websites for DevOps engineers, ordered and paid online.
+Read the case study →
+Live R
+Jewellery · Retail Rajlaxmi Jewellers
+A story-first jewellery website: six collections, a Diwali 2026 festive edit and an enquiry on every design.
+Read the case study →
+Live O
+Real estate · Austin Oakline Realty Group
+Our online property enquiries have grown significantly.
+Read the case study →
+Live E
+Family clinic · Pune Everwell Family Clinic
+More convenient appointment access for our patients.
+Read the case study →
+Live T
+Online fashion store · New York Thread & Theory
+A shopping experience that finally reflects our brand.
+Read the case study →
+Live P
+Home services · Chicago PrimeFix Home Solutions
+More organized enquiries, less back-and-forth.
+Read the case study →
+Live C
+Financial advisory · Bengaluru ClearPath Financial Advisory
+A stronger digital presence and a better enquiry process.
+Read the case study →
+Live B
+Learning academy · Hyderabad BrightPath Learning Academy
+Helping more students discover our programmes.
+Read the case study →
+Client results Growth our clients can feel
+Real estate Oakline Realty Group
+Services: Custom Website, Property Listings, AI Assistant, Lead Qualification.
+Our online property enquiries have grown significantly. Markase transformed our online presence. Property listings are easier to explore, and the AI assistant gives potential buyers a convenient way to get information. We've seen a noticeable improvement in how enquiries come through.
++42% Property enquiries
++30% Qualified leads
+D Daniel Mitchell Founder · Austin, USA
+Healthcare Everwell Family Clinic
+Services: Healthcare Website, Appointment Booking, AI Assistant, Reminder Automation.
+More convenient appointment access for our patients. Markase helped us create a professional website where patients can easily explore our services and request appointments. The automated assistance has also made handling common enquiries much simpler.
++35% Online appointment requests
+−40% Manual enquiry handling
+A Dr. Ananya Deshmukh Medical Director · Pune, India
+E-commerce Thread & Theory
+Services: WooCommerce, E-commerce Design, Product Catalogue, Marketing Funnels.
+A shopping experience that finally reflects our brand. Markase helped us redesign our online store with better product presentation and a smoother mobile experience. The new layout makes browsing easier and gives our brand a much more consistent identity.
++28% Conversion rate
++45% Mobile engagement
+O Olivia Carter Founder · New York, USA
+Home services PrimeFix Home Solutions
+Services: Business Website, Lead Forms, AI Chatbot, CRM Integration.
+More organized enquiries, less back-and-forth. Markase made it easier for customers to discover our services and submit enquiries. The AI assistant handles common questions, while the enquiry management setup helps us keep customer requests organized.
++38% Service enquiries
+−50% Manual enquiry processing time
+M Michael Reynolds Owner · Chicago, USA
+Professional services ClearPath Financial Advisory
+Services: 
+
+
+---
+## Our Process: Discover, Design, Build, Launch | Markase
+URL: https://markase.in/process.html
+
+How we work From first call to launch, in five steps.
+No jargon and no surprise bills. Here is exactly what happens at each step: what we do, what we need from you and what you get.
+Book a free strategy call
+Discover
+We talk for 30 minutes and find what eats your time.
+What we do
+Run a free 30-minute strategy call
+Review your website, enquiries and follow-ups
+Find where you lose customers today
+What you do
+Tell us about your business (three quick fields)
+Share your website link and the tools you use now
+What you get
+A one-page report: what to fix first, what it costs and how long it takes
+Yours to keep, even if you never hire us
+Design
+We show you a simple plan and a fixed price.
+What we do
+Turn the findings into a clear plan
+Map the pages, assistant answers and automations
+Agree one fixed price before any work starts
+What you do
+Read the plan and ask questions
+Approve the scope, or tell us what to change
+What you get
+A written plan in simple language
+A fixed price with no surprise bills
+A written scope so everyone knows what is included
+Build
+We build it and you review it as we go.
+What we do
+Build the website, assistant and automations that fit your plan
+Work with tools such as WordPress, WooCommerce, n8n, Zapier and Make
+Show you progress at review points, not only at the end
+What you do
+Send content: logo, photos, services, prices, common questions
+Review each stage and give feedback
+What you get
+A private preview you can open on your phone
+Changes made from your feedback as we go
+Launch
+We go live and test everything.
+What we do
+Test forms, bookings, chat replies and automations
+Check every page on phone and desktop
+Connect your domain and go live
+What you do
+Do a final review and say go
+Tell us who should receive new enquiries
+What you get
+Your live system, tested end to end
+A walkthrough so you know how to use it
+Support
+We fix and improve it every month.
+What we do
+Fix issues and keep everything updated
+Read real conversations and enquiries to improve answers
+Suggest the next improvement that will matter
+What you do
+Tell us when your offers, prices or hours change
+Share what customers are asking
+What you get
+Monthly support that keeps improving the system
+A partner who stays after launch
+Our promises How every project is run
+Price Fixed price
+Agreed in writing before work starts.
+Language Simple language
+You always know what is happening, with no jargon.
+Audit Free to start
+Not happy after the free audit? You owe nothing.
+Questions about the process Good to know
+Do I need technical knowledge? No. We explain everything in simple language, build it for you and show you how to use it.
+How much does a project cost? Every project has a fixed price agreed before we start. The free audit gives you a clear estimate for each fix.
+How long does a build take? A simple chatbot or automation can often go live within a couple of weeks. Larger websites take longer. We confirm the timeline in your plan.
+What if I am not happy after the free audit? Then you owe nothing. You keep the report and the fix list.
+What do you need from me? Your business details, your content (logo, photos, services) and quick feedback at each review point.
+What happens after launch? Monthly support covers fixes, updates and improvements.
+Step one is free Start with a 30-minute strategy call
+Book a free strategy call
+
+
+---
+## Website, Starter, Growth & Custom Plans | Markase
+URL: https://markase.in/plans.html
+
+Plans Pick a starting point. Pay for what you need.
+Four plans, one simple rule: a free audit first, then one fixed quote agreed in writing before we start. No surprise bills.
+Get my free audit Compare plans
+Audit Free 30 minutes. Keep the report.
+Price Fixed quote, agreed in writing
+Currency USD by default, INR option
+Serving Businesses in the US and India
+Not sure which? What do you need most?
+A website Faster replies Enquiries and follow-ups Everything together
+Tap an option and we will point you to a plan.
+Plan 1 Website
+A fast, premium website that turns visitors into calls.
+Best for: Businesses with no site, or one that looks dated and does not bring enquiries.
+Typical timeline: About 1 week for a landing page, about 3 weeks for a business site. Confirmed in your plan.
+Business website, WordPress site or landing page
+Mobile-first design that matches your brand
+Contact, booking and WhatsApp buttons where people act
+Basic SEO setup so Google can read your pages
+Tested on phone and desktop, then launch support
+Get a quote See everything included ↓
+Plan 2 Starter
+One chatbot or one automation, built and tested with you.
+Best for: Businesses that want one clear win first, such as answering the same questions all day.
+Typical timeline: Often 1 to 3 weeks to launch. Confirmed in your plan.
+One AI chatbot or one workflow, your pick
+Built around your services, tone and tools
+Tested with you before it goes live
+Walkthrough and launch support
+Get a quote See everything included ↓
+Plan 3 Growth
+Chatbot, CRM and follow-ups working together.
+Best for: Businesses that get steady enquiries and lose some, because replies are slow or follow-ups slip.
+Typical timeline: Built in stages. The timeline is confirmed in your written plan.
+Chatbot on your website, WhatsApp and Instagram
+Every lead saved to your CRM, tagged by source
+Automatic follow-ups that stop when they reply
+Monthly support that keeps improving it
+Get my free audit See everything included ↓
+Plan 4 Custom
+Website, AI and marketing in one team.
+Best for: Businesses that want everything handled together, with one team and one plan.
+Typical timeline: Agreed with you in writing, in phases.
+WordPress or 3D website
+Chatbot built in
+SEO and content
+Monthly retainer
+One team, one written plan
+Talk to us See everything included ↓
+Grow at your pace Start small. Add more when it pays off.
+Start Website or Starter
+One clear win, quick to launch.
+Add Chatbot, CRM, follow-ups
+Connect what you already have.
+Grow Growth
+Every lead answered and followed up.
+Scale Custom
+Website, AI and marketing in one team.
+Full details Exactly what is in each plan
+What we build, what you provide, what you get, and what is not included, so nothing is a surprise.
+Plan 1 Website
+A fast, premium website that turns visitors into calls.
+Design
+Custom design made for your brand, not a template swap
+Mobile-first layouts that look sharp on every screen
+Contact, booking and WhatsApp buttons placed where people act
+Build
+Business website, WordPress site (you can edit it yourself) or a focused landing page
+Fast loading and clean code
+Forms that reach your inbox
+Basic SEO setup: titles, headings and structure Google can read
+Launch
+Every page tested on phone and desktop
+Forms and buttons tested end to end
+Domain connected and go live
+A short walkthrough so you know how to use it
+Launch support
+What it looks like A clinic site with services, doctors, a booking button and reviews, built to feel credible and get a call.
+Not included
+
+
+
+---
+## FAQ: Pricing, Websites, AI Assistants, Support | Markase
+URL: https://markase.in/faq.html
+
+FAQ Questions we hear a lot. Answered plainly.
+Everything about pricing, websites, AI assistants, automation and support. Cannot find yours? Ask us on the free call.
+Getting started Getting started
+What does Markase do? We build fast, premium websites and give them an AI assistant that answers, qualifies and books calls. We also do automation, marketing and SEO, WordPress and online stores, 3D and interactive sites, and consulting.
+Who is Markase for? Small and growing businesses such as service businesses, clinics, real estate, shops and online stores, in the US and India. If customers find you online and you lose enquiries, we can help.
+What is the free audit? A free 30-minute look at your website, enquiries and follow-ups. You get a clear one-page report: where you lose enquiries, what is worth automating, and a prioritised fix list with time and cost.
+Is the audit really free? Yes. You keep the report and the fix list even if you never hire us. If you are not happy after the audit, you owe nothing.
+Do I need technical knowledge? No. We explain everything in simple language, build it for you and show you how to use it. You review the work as it is built.
+How do I book a call? Use the Book a call button on any page. Fill in three quick fields and we will confirm a time. Booking takes under a minute.
+Book a free strategy call → Do I have to get on a call? No. You can download the free checklist, ask a question on WhatsApp or email, or ask for a written proposal or a free written audit instead. Use the Get started page and pick what suits you.
+Choose how to start → What should I prepare for the call? Nothing is required. If you have them, a link to your current website, your main services, and the questions customers ask most often help us give a sharper audit.
+Which countries do you serve? We serve businesses in the US and India. Prices are quoted in USD by default, with an INR option.
+Pricing and plans Pricing and plans
+How much does a project cost? Every project has a fixed price that we agree with you before we start. The free audit gives you a clear estimate for each fix, so you can decide with real numbers.
+See the plans → Why are there no prices on the website? Every business needs something different. We quote after the free audit so you only pay for what you need, with no surprise bills.
+What decides my quote? The number of pages, the channels you want connected (website, WhatsApp, Instagram), your CRM and tools, and how much content you already have.
+What plans do you offer? Website, Starter, Growth and Custom. Website covers a business site, WordPress site or landing page. Starter is one chatbot or one automation. Growth connects chatbot, CRM and follow-ups. Custom combines website, AI and marketing.
+Compare plans → Can I start small and upgrade later? Yes. Many businesses begin with Website or Starter and add more later.
+Is there a contract? We agree the scope in writing before work starts, so you know exactly what is included.
+Which currency do you quote in? USD by default, with an INR option.
+Are ad budgets or tool subscriptions included? Ad spend is not included in marketing quotes. Third-party tool costs, if any, are listed in your quote so nothing is a surprise.
+Websites Websites
+What kinds of websites do you build? Business websites, WordPress sites, landing pages, WooCommerce online stores, 3D and interactive sites, and websites with an AI chatbot built in.
+See web development → Will my site work well on phones? Yes. 
+
+
+---
+## Book a Free Strategy Call | Markase
+URL: https://markase.in/book.html
+
+Free strategy call Pick a time. We will take it from there.
+30 minutes on video, free. We look at your website, enquiries and follow-ups, then you get a one-page plan and a fixed quote. Times show in your own time zone.
+What we cover Your website, where you lose enquiries, and what is worth fixing first.
+What to bring Your website link if you have one. Nothing else is required.
+What you get A one-page plan and a fixed quote. You keep the plan even if you never hire us.
+Calendar not loading? Open it in a new tab Prefer not to talk yet? Start in writing Questions first? Contact us
+
+
+---
+## Get Started with Markase | Free Checklist, Proposal or Call
+URL: https://markase.in/start.html
+
+Get started How would you like to start? At your pace.
+Every option is free. You can read first, ask a question, get everything in writing, or book a call when you are ready. Nobody will push you onto a call.
+Read first Download the free checklist 10 website basics to check yourself. Email only. Ask first Ask a question Get a plain answer by WhatsApp, email or our assistant. No call needed Get it in writing A written proposal with a fixed quote, or a free written audit. Fastest Book a strategy call 30 minutes on video, free, with a clear one-page plan after.
+Ask us anything first
+Pricing, timelines, what is included, whether we fit your business. Pick the channel you like and we reply there.
+WhatsApp +91 8830376414. Quick questions. Email markasehq@gmail.com. Detailed questions. Ask Markase Our automated assistant answers right away, no sign-up.
+Prefer to read? See the FAQ (52 answers) or compare plans .
+Book a free 30-minute strategy call
+We look at your website, enquiries and follow-ups on video, then you get a one-page plan and a fixed quote. You keep the plan even if you never hire us. Bring your website link if you have one.
+Pick a time
+What happens after you choose
+We read your request A person reads what you send and checks your website if you shared it.
+You get a clear answer In writing for the checklist, proposal and audit. On the call if you booked one.
+You decide, no pressure Quotes are fixed and agreed in writing before any work starts. You can say no at any point.
+
+
+---
+## Careers at Markase | Open Roles in Web, AI and Automation
+URL: https://markase.in/careers.html
+
+Careers Build real client work with Markase.
+We are a small agency making websites, AI assistants and automation for businesses in the US and India. We have open roles now. Read the role, then apply.
+See open positions
+How we work
+Small team, clear briefs, real clients. No busywork.
+Real projects You work on live client websites, chatbots and automation, not practice tasks.
+Remote friendly Work from where you are. We agree overlap hours for client calls up front.
+Clear process Every project follows our five steps: discover, design, build, launch, support.
+Credit for your work Your work can go in your portfolio when the client agrees.
+Open positions
+5 roles are open now. Pick one, read what the job involves, then apply.
+All Full-time Internship Contract
+Full-time Open
+Automation Builder Workflows and lead follow-up in n8n, Zapier and Make, connected to CRMs, Sheets and WhatsApp.
+View role and apply Internship Open
+AI Chatbot Builder Assistants that answer from the business own information, book calls and hand over to a human.
+View role and apply Internship Open
+SEO and Marketing Specialist Google Business Profile, local SEO, content and email for small business clients.
+View role and apply Internship Open
+Designer Clean UI design, landing pages and light 3D or interactive pieces.
+View role and apply Contract Open
+Client Outreach and Success Friendly first contact with US and India clients, follow-ups and project updates.
+View role and apply
+← All open positions Full-time Open Remote
+Automation Builder
+You will own the automations we build for clients, from the first workflow map to a tested, documented system that follows up on every lead.
+What you will do
+Map a client process and decide what to automate first
+Build and test workflows in n8n, Zapier and Make
+Connect forms, CRMs, Google Sheets, email and WhatsApp
+Set up lead capture and follow-up sequences
+Add error handling, retries and logs so no lead is lost silently
+Document each workflow and hand it over to the client
+Support live clients and fix issues quickly
+What we look for
+Hands-on experience building workflows in at least one of n8n, Zapier or Make
+Understanding of APIs, webhooks and JSON
+Comfortable with Google Sheets and a CRM
+Clear written English and careful testing habits
+Nice to have
+Basic JavaScript or Python
+WhatsApp Business API experience
+Self-hosting n8n
+Tools: n8n, Zapier, Make, Google Sheets, CRMs, WhatsApp
+Before you apply: the application has 4 steps and takes about 15 to 20 minutes. You will answer questions about this role, so read it first.
+Apply for this role ← All open positions Internship Open Remote
+AI Chatbot Builder
+You will help build and test AI assistants that answer customer questions from a business own information, book calls and pass hard questions to a person.
+What you will do
+Turn client information into a clear knowledge base
+Set up and test assistants for websites and WhatsApp
+Configure call booking and human handover
+Test with tricky questions and fix wrong answers
+Report what customers ask so clients can improve their sites
+What we look for
+Curiosity about AI tools and good prompt writing
+Clear written English (Hindi is a plus)
+At least one chatbot or AI experiment you can explain
+Care about accuracy: the assistant must say when it does not know
+Nice to have
+Basic HTML or JavaScript
+Experience with n8n, Zapier or Make
+Tools: AI assistants, knowledge bases, n8n, WhatsApp, Cal.com
+Before you apply: the application has 4 steps and takes about 1
+
+
+---
+## Contact Markase | Book a Free 30-Minute Strategy Call
+URL: https://markase.in/contact.html
+
+Contact Let us look at your business. Free.
+Send a few details and we will come back with a short list of what to fix first, even if you never hire us. Prefer to talk? Book a free 30-minute call or message us on WhatsApp. Not ready to talk? Choose how to start .
+@ Email markasehq@gmail.com Best for detailed questions W WhatsApp +91 8830376414 Quick questions and scheduling I Instagram @themarkase Our work and updates in LinkedIn markasee Professional enquiries What happens next
+We read your message and the details you share.
+We book a free 30-minute audit call at a time that suits you.
+You get a one-page report and a fixed-price quote. You keep the report even if you never hire us.
+Serving businesses in the US and India. Calls are scheduled to your time zone.
+Before you write
+How much does it cost? Fixed price, quoted after the free audit. What is the free audit? A 30-minute look and a one-page report. Which plan fits me? Website, Starter, Growth or Custom.
+
+
+---
+## Markase Portfolio: Websites, AI and Automation Work
+URL: https://markase.in/portfolio.html
+
+Markase Portfolio · 2026 Websites that look great and bring in clients.
+A walk through what we build, how we run every project, and the live work behind it. Scroll to see how a Markase project goes from first call to launch.
+Book a free strategy call
+0 Live projects
+0 Measured client results
+0 Markets: US and India
+⚡ Fast on phones 🤖 Books calls 24/7 yourbusiness.com
+Book a free call
+Do you build mobile-first sites?
+Yes! Want a free 30-min strategy call?
+✓ Call booked
+Illustration of an AI assistant on a Markase site.
+Website design AI assistants Automation WordPress and WooCommerce 3D and interactive sites SEO and marketing Consulting Website design AI assistants Automation WordPress and WooCommerce 3D and interactive sites SEO and marketing Consulting
+Results Six clients. Six measured results.
+Each card is one client, one project. Tap a card to open its case study.
+Oakline Realty Group · Austin, USA +42% Property enquiries +30% Qualified leads Read the case study → Everwell Family Clinic · Pune, India +35% Online appointment requests −40% Manual enquiry handling Read the case study → Thread & Theory · New York, USA +28% Conversion rate +45% Mobile engagement Read the case study → PrimeFix Home Solutions · Chicago, USA +38% Service enquiries −50% Manual processing time Read the case study → ClearPath Financial Advisory · Bengaluru, India +32% Qualified enquiries −35% Lead follow-up time Read the case study → BrightPath Learning Academy · Hyderabad, India +47% Course enquiries −30% Manual enquiry handling Read the case study →
+These are results for individual clients. They will be different for every business, and we do not promise a specific number.
+Who we are One agency. Every channel that brings in clients.
+Markase is an AI-powered web agency serving the US and India. Website design is our main service. We pair it with an AI assistant that answers visitors and books calls, and automation that follows up so no enquiry is lost. Every page we build has one goal: get the visitor to book.
+Selected work Real projects. Real detail.
+Live projects are real clients and real sites. Open any case study to see what we built.
+01 / 09
+Scroll to move through the projects
+Live project Saloni Ladies Garment
+A family garment shop in Nagpur, trading since 1991. We built a browsable product catalog with a WhatsApp-first enquiry flow, and worked on their Google Business Profile.
+Read the case study →
+Live project PortfolioPro
+Portfolio websites for DevOps professionals, with Razorpay payments and live example sites, so engineers can show their work without building from scratch.
+Read the case study →
+Live · paying client Rajlaxmi Jewellers
+A jewellery brand website, live on its own subdomain, designed to present the collection clearly and make enquiries easy.
+Read the case study →
+Live project Oakline Realty Group
+Real estate · Austin, USA. Our online property enquiries have grown significantly.
++42% Property enquiries +30% Qualified leads
+Read the case study →
+Live project Everwell Family Clinic
+Family clinic · Pune, India. More convenient appointment access for our patients.
++35% Online appointment requests −40% Manual enquiry handling
+Read the case study →
+Live project Thread & Theory
+Online fashion store · New York, USA. A shopping experience that finally reflects our brand.
++28% Conversion rate +45% Mobile engagement
+Read the case study →
+Live project PrimeFix Home Solutions
+Home services · Chicago, USA. More organized enquiries, less back-and-forth.
+
+
+---
+## Saloni Ladies Garment: Shop Catalog Website | Markase
+URL: https://markase.in/work/saloni.html
+
+Live · Retail · Nagpur Saloni Ladies Garment case study
+A family garment shop, trading since 1991, now with a catalog people can browse and a WhatsApp button on every product.
+Book a free strategy call Business Ladies garment retail, Nagpur, est. 1991
+What we did Website, product catalog, Google Business Profile
+Main goal Customer sees the collection, then messages the shop
+Hosting GitHub Pages, fast and free
+The challenge and the answer From where it started to what we built
+Before
+Strong walk-in trade, but the collection was not visible online
+Customers had to visit or call to see what was available
+Hard to find on Google
+What we built
+Full product catalog on a mobile-first website
+WhatsApp-first enquiry: one tap from any product to the shop
+Google Business Profile set up for local search and maps
+How it was done Step by step, from idea to live
+Understand the shop
+How customers already ask, what sells, how the owner replies today.
+Design for phones
+Most customers browse on mobile, so the catalog is built phone-first.
+Build the catalog
+Product pages with clear photos and a WhatsApp button on each one.
+Go live
+Deployed on GitHub Pages: quick to load, no hosting bill.
+Be found locally
+Google Business Profile completed so the shop shows up in local search.
+How it works Follow the customer
+Finds the shop on Google Browses the catalog
+Searches for a ladies garment shop
+Business Profile shows address, hours, photos
+Taps call, directions or website
+Opens the website on a phone
+Scrolls the collection
+Taps WhatsApp on a product
+Chats with the shop directly
+What is inside The parts that do the work
+Catalog Full product catalog
+Every product listed so customers can browse before they visit.
+WhatsApp WhatsApp-first
+The enquiry goes straight to the chat the owner already uses.
+Google Business Profile
+Set up properly so the shop appears in local results.
+Speed Fast static hosting
+Lightweight pages that load quickly on mobile data.
+HTML / CSS / JS GitHub Pages WhatsApp Google Business Profile
+Results Numbers are added here only once they are measured (for example profile views, calls and enquiries). Nothing on this page is estimated.
+Next project PortfolioPro
+View project
+
+
+---
+## PortfolioPro: Portfolio Sites for DevOps Engineers | Markase
+URL: https://markase.in/work/portfoliopro.html
+
+Live · Product · DevOps careers PortfolioPro case study
+Ready-made portfolio websites for DevOps engineers, ordered and paid online.
+Book a free strategy call Visit live site Product Done-for-you portfolio websites for DevOps engineers
+Price ₹7,999
+Payments Razorpay
+Proof Live example sites already delivered
+The challenge and the answer From where it started to what we built
+Before
+DevOps job seekers have skills but nowhere professional to show them
+Building a portfolio site takes time away from the job search
+What we built
+A finished portfolio site, delivered as a fixed-price service
+Online ordering and payment through Razorpay
+Live examples a buyer can open before paying
+How it was done Step by step, from idea to live
+Spot the gap
+Engineers need a place to show pipelines, projects and skills.
+Shape the offer
+One clear product at a fixed price, so buying is simple.
+Add payments
+Razorpay integrated so a buyer can pay online.
+Show real examples
+Live portfolio sites (ujwalakare.in and sumitshahare.github.io) as proof.
+Launch
+Live at portfoliopro.pramodtidke.in.
+How it works Follow the customer
+Buyer journey
+Lands on the PortfolioPro page
+Opens the live example sites
+Pays through Razorpay
+Gets a portfolio site built
+What is inside The parts that do the work
+Fixed One fixed price
+No quotes or back and forth: the price is on the page.
+Pay Online payment
+Razorpay checkout built into the flow.
+Proof Live examples
+Real sites a buyer can open and judge.
+Built Built for one audience
+Everything speaks to DevOps engineers.
+HTML / CSS / JS Razorpay Custom domain Static hosting
+Results Numbers are added here only once they are measured (for example profile views, calls and enquiries). Nothing on this page is estimated.
+Next project Rajlaxmi Jewellers
+View project
+
+
+---
+## Rajlaxmi Jewellers: Jewellery Website | Markase
+URL: https://markase.in/work/rajlaxmi.html
+
+Live · Jewellery · Retail Rajlaxmi Jewellers case study
+A story-first jewellery website: six collections, a Diwali 2026 festive edit and an enquiry on every design.
+Book a free strategy call Visit live site Business Jewellery showroom and collections
+What we built Multi-page website: collections, bridal, offers, gallery, about, contact
+Campaign Diwali 2026 festive edit
+Live at jewellery.markase.in
+The challenge and the answer From where it started to what we built
+Before
+Jewellery is a considered purchase: people want to see designs before visiting
+Shoppers need a simple way to ask about a piece without committing
+A festive season needs its own focused page, not a buried banner
+What we built
+Six clear collections: Gold, Bridal, Diamond, Mangalsutra and Pendants, Bangles, Earrings
+A product page for each design with an enquiry for availability, specifications or matching pieces
+A Diwali 2026 festive edit and a gifting edit
+Gallery, our-story and contact pages with a warm, premium look
+How it was done Step by step, from idea to live
+Set the tone
+A deep maroon and gold look, warm and story-first rather than a price list.
+Organise the collections
+Six categories so shoppers reach the right style in one tap.
+Build the design pages
+Each design opens its own page with details and an enquiry.
+Add the festive edit
+A Diwali 2026 page with festive favourites, light-catching details and a gifting edit.
+Add trust and story
+Hallmark information, care guidance, personal assistance, a gallery and an about page.
+Go live
+Published at jewellery.markase.in, mobile-ready.
+How it works Follow the customer
+Browse and enquire Festive shopper
+Opens the site and picks a collection
+Opens a design to see its details
+Taps to enquire about availability or matching pieces
+The showroom team replies personally
+Lands on the Diwali 2026 hero
+Opens the festive edit
+Explores the gifting edit
+Gets in touch with the team
+What is inside The parts that do the work
+Shop Six collections
+Gold, bridal, diamond, mangalsutra, bangles and earrings.
+Enquire Enquiry on every design
+Ask about availability, specifications or matching pieces.
+Festive Diwali 2026 edit
+A seasonal page with gifting inspiration.
+Trust Reassurance built in
+Hallmark information, care guidance and personal assistance.
+Multi-page website WebP images Mobile-first Subdomain on markase.in
+Results Numbers are added here only once they are measured (for example profile views, calls and enquiries). Nothing on this page is estimated.
+Next project Oakline Realty Group
+View project
+
+
+---
+## Oakline Realty Group: Real Estate Website | Markase
+URL: https://markase.in/work/oakline.html
+
+Live · Real estate · Austin Oakline Realty Group case study
+Our online property enquiries have grown significantly.
+Book a free strategy call Business Real estate, Austin, USA
+Services Custom Website, Property Listings, AI Assistant, Lead Qualification
+Main goal Make property listings easy to explore on any device
+Results +42% property enquiries, +30% qualified leads
+The goal and the answer The brief and what we built
+The brief
+Make property listings easy to explore on any device
+Give buyers an instant way to ask questions
+Qualify enquiries before an agent picks up
+What we built
+Custom website with listing categories for homes, rentals, commercial and land
+AI assistant that asks what, budget and timing, then gives a clear summary
+Mobile-first layout with one clear enquiry path
+Clean, fast pages built for search
+How it was done Step by step, from idea to launch
+Understand the business
+What customers need, how they reach Oakline Realty Group today and what a good enquiry looks like.
+Design for phones
+Most visitors browse on mobile, so every page is built phone-first.
+Build the pages
+Custom Website with a clear path to enquire.
+Add the assistant
+An assistant that asks a few simple questions and gives a clear summary.
+Launch and improve
+Go live, watch what visitors do and keep refining.
+How it works Follow the customer
+Buyer Agent
+Opens the site and picks a category
+Browses the listing types
+Chats with the assistant about budget and timing
+Receives a summary to share with the agent
+Gets an enquiry that already has the basics
+Knows what the client wants and when
+Follows up with the right options
+What is inside The parts that do the work
+Site Custom Website
+Built around how visitors look for real estate.
+Assistant AI assistant
+Asks a few questions and gives a clear summary.
+Mobile Mobile-first
+Fast, readable pages on any screen.
+Clear One next step
+Every page leads to a single, clear enquiry path.
+HTML / CSS / JS Mobile-first AI assistant flow
+Results Our online property enquiries have grown significantly.
++42% Property enquiries +30% Qualified leads
+Next project Everwell Family Clinic
+View project
+
+
+---
+## Everwell Family Clinic: Healthcare Website | Markase
+URL: https://markase.in/work/everwell.html
+
+Live · Family clinic · Pune Everwell Family Clinic case study
+More convenient appointment access for our patients.
+Book a free strategy call Business Family clinic, Pune, India
+Services Healthcare Website, Appointment Booking, AI Assistant, Reminder Automation
+Main goal Let patients see services and request appointments online
+Results +35% online appointment requests, −40% manual enquiry handling
+The goal and the answer The brief and what we built
+The brief
+Let patients see services and request appointments online
+Answer common questions without phone calls
+Reduce manual handling of routine enquiries
+What we built
+Clear healthcare website with service pages
+Appointment request flow: service, day and time
+AI assistant for common questions
+Calm, readable design that works on phones
+How it was done Step by step, from idea to launch
+Understand the business
+What customers need, how they reach Everwell Family Clinic today and what a good enquiry looks like.
+Design for phones
+Most visitors browse on mobile, so every page is built phone-first.
+Build the pages
+Healthcare Website with a clear path to enquire.
+Add the assistant
+An assistant that asks a few simple questions and gives a clear summary.
+Launch and improve
+Go live, watch what visitors do and keep refining.
+How it works Follow the customer
+Patient Front desk
+Opens the site and reads about services
+Starts an appointment request
+Chooses service, day and time
+Gets a summary to confirm with the clinic
+Receives requests with the details already filled in
+Spends less time on routine questions
+What is inside The parts that do the work
+Site Healthcare Website
+Built around how visitors look for family clinic.
+Assistant AI assistant
+Asks a few questions and gives a clear summary.
+Mobile Mobile-first
+Fast, readable pages on any screen.
+Clear One next step
+Every page leads to a single, clear enquiry path.
+HTML / CSS / JS Mobile-first AI assistant flow
+Results More convenient appointment access for our patients.
++35% Online appointment requests −40% Manual enquiry handling
+Next project Thread & Theory
+View project
+
+
+---
+## Thread & Theory: Online Fashion Store | Markase
+URL: https://markase.in/work/threadtheory.html
+
+Live · Online fashion store · New York Thread & Theory case study
+A shopping experience that finally reflects our brand.
+Book a free strategy call Business Online fashion store, New York, USA
+Services WooCommerce, E-commerce Design, Product Catalogue, Marketing Funnels
+Main goal Present products so the brand feels consistent
+Results +28% conversion rate, +45% mobile engagement
+The goal and the answer The brief and what we built
+The brief
+Present products so the brand feels consistent
+Make browsing smooth on mobile
+Guide shoppers from discovery to checkout
+What we built
+Store design with a clear product catalogue and collections
+Large product presentation and a simple mobile layout
+Shopping assistant that suggests where to start
+Funnel-ready sections: new in, essentials and gifting
+How it was done Step by step, from idea to launch
+Understand the business
+What customers need, how they reach Thread & Theory today and what a good enquiry looks like.
+Design for phones
+Most visitors browse on mobile, so every page is built phone-first.
+Build the pages
+WooCommerce with a clear path to enquire.
+Add the assistant
+An assistant that asks a few simple questions and gives a clear summary.
+Launch and improve
+Go live, watch what visitors do and keep refining.
+How it works Follow the customer
+Shopper Owner
+Lands on the store from a link or search
+Browses a collection on their phone
+Asks the assistant what suits them
+Moves on to the product they like
+Shows the brand the same way on every page
+Has clear places to run campaigns
+What is inside The parts that do the work
+Site WooCommerce
+Built around how visitors look for online fashion store.
+Assistant AI assistant
+Asks a few questions and gives a clear summary.
+Mobile Mobile-first
+Fast, readable pages on any screen.
+Clear One next step
+Every page leads to a single, clear enquiry path.
+HTML / CSS / JS Mobile-first AI assistant flow
+Results A shopping experience that finally reflects our brand.
++28% Conversion rate +45% Mobile engagement
+Next project PrimeFix Home Solutions
+View project
+
+
+---
+## PrimeFix Home Solutions: Home Services Website | Markase
+URL: https://markase.in/work/primefix.html
+
+Live · Home services · Chicago PrimeFix Home Solutions case study
+More organized enquiries, less back-and-forth.
+Book a free strategy call Business Home services, Chicago, USA
+Services Business Website, Lead Forms, AI Chatbot, CRM Integration
+Main goal Make the services easy to find
+Results +38% service enquiries, −50% manual enquiry processing time
+The goal and the answer The brief and what we built
+The brief
+Make the services easy to find
+Collect enquiries with the right details
+Keep requests organised in one place
+What we built
+Business website with a page for each service
+Lead form flow: job type, urgency and property
+AI chatbot for common questions
+Structured enquiries ready to drop into a CRM
+How it was done Step by step, from idea to launch
+Understand the business
+What customers need, how they reach PrimeFix Home Solutions today and what a good enquiry looks like.
+Design for phones
+Most visitors browse on mobile, so every page is built phone-first.
+Build the pages
+Business Website with a clear path to enquire.
+Add the assistant
+An assistant that asks a few simple questions and gives a clear summary.
+Launch and improve
+Go live, watch what visitors do and keep refining.
+How it works Follow the customer
+Customer Owner
+Searches for a repair and opens the site
+Picks the service they need
+Answers three quick questions
+Gets a clear summary of their request
+Sees organised requests with type and urgency
+Replies without chasing details
+What is inside The parts that do the work
+Site Business Website
+Built around how visitors look for home services.
+Assistant AI assistant
+Asks a few questions and gives a clear summary.
+Mobile Mobile-first
+Fast, readable pages on any screen.
+Clear One next step
+Every page leads to a single, clear enquiry path.
+HTML / CSS / JS Mobile-first AI assistant flow
+Results More organized enquiries, less back-and-forth.
++38% Service enquiries −50% Manual enquiry processing time
+Next project ClearPath Financial Advisory
+View project
+
+
+---
+## ClearPath Financial Advisory: Advisory Website | Markase
+URL: https://markase.in/work/clearpath.html
+
+Live · Financial advisory · Bengaluru ClearPath Financial Advisory case study
+A stronger digital presence and a better enquiry process.
+Book a free strategy call Business Financial advisory, Bengaluru, India
+Services Business Website, Landing Pages, Lead Qualification, CRM Integration
+Main goal Explain advisory services in plain language
+Results +32% qualified enquiries, −35% lead follow-up time
+The goal and the answer The brief and what we built
+The brief
+Explain advisory services in plain language
+Give each service its own focused landing page
+Qualify enquiries before the first call
+What we built
+Business website with service landing pages
+Qualification flow: need, stage and preferred first step
+Calm, trustworthy design
+Enquiry summary ready to hand to a CRM
+How it was done Step by step, from idea to launch
+Understand the business
+What customers need, how they reach ClearPath Financial Advisory today and what a good enquiry looks like.
+Design for phones
+Most visitors browse on mobile, so every page is built phone-first.
+Build the pages
+Business Website with a clear path to enquire.
+Add the assistant
+An assistant that asks a few simple questions and gives a clear summary.
+Launch and improve
+Go live, watch what visitors do and keep refining.
+How it works Follow the customer
+Prospect Advisor
+Reads about the services
+Opens the page that matches their need
+Answers a few qualifying questions
+Gets a summary to start the conversation
+Receives enquiries with the need and stage clear
+Prepares for the first call faster
+What is inside The parts that do the work
+Site Business Website
+Built around how visitors look for financial advisory.
+Assistant AI assistant
+Asks a few questions and gives a clear summary.
+Mobile Mobile-first
+Fast, readable pages on any screen.
+Clear One next step
+Every page leads to a single, clear enquiry path.
+HTML / CSS / JS Mobile-first AI assistant flow
+Results A stronger digital presence and a better enquiry process.
++32% Qualified enquiries −35% Lead follow-up time
+Next project BrightPath Learning Academy
+View project
+
+
+---
+## BrightPath Learning Academy: Education Website | Markase
+URL: https://markase.in/work/brightpath.html
+
+Live · Learning academy · Hyderabad BrightPath Learning Academy case study
+Helping more students discover our programmes.
+Book a free strategy call Business Learning academy, Hyderabad, India
+Services Education Website, Course Landing Pages, AI Student Assistant, Enquiry Automation
+Main goal Bring all programmes together in one place
+Results +47% course enquiries, −30% manual enquiry handling
+The goal and the answer The brief and what we built
+The brief
+Bring all programmes together in one place
+Help students and parents compare courses easily
+Answer common questions without manual replies
+What we built
+Education website with a page for each programme
+Course landing pages with one clear enquiry path
+AI student assistant that suggests a programme
+Enquiry summary captured in a consistent format
+How it was done Step by step, from idea to launch
+Understand the business
+What customers need, how they reach BrightPath Learning Academy today and what a good enquiry looks like.
+Design for phones
+Most visitors browse on mobile, so every page is built phone-first.
+Build the pages
+Education Website with a clear path to enquire.
+Add the assistant
+An assistant that asks a few simple questions and gives a clear summary.
+Launch and improve
+Go live, watch what visitors do and keep refining.
+How it works Follow the customer
+Student or parent Academy
+Opens the site and browses programmes
+Asks the assistant which course fits
+Answers who, interest and start time
+Gets a summary to confirm with the academy
+Receives enquiries in a consistent format
+Spends less time on repeat questions
+What is inside The parts that do the work
+Site Education Website
+Built around how visitors look for learning academy.
+Assistant AI assistant
+Asks a few questions and gives a clear summary.
+Mobile Mobile-first
+Fast, readable pages on any screen.
+Clear One next step
+Every page leads to a single, clear enquiry path.
+HTML / CSS / JS Mobile-first AI assistant flow
+Results Helping more students discover our programmes.
++47% Course enquiries −30% Manual enquiry handling
+Next project Saloni Ladies Garment
+View project
+
+
+---
+## Blog: Website, AI Chatbot & SEO Guides | Markase
+URL: https://markase.in/blog/
+
+Blog Practical guides for growing businesses
+Plain-English articles on websites, AI chatbots, automation and SEO. No hype, no invented numbers.
+Guide · 2 min read Website copy that turns visitors into enquiries: a simple framework
+How to write website text that is clear and gets enquiries: lead with the customer problem, say what you do in one line, show proof and give one next step.
+Read the guide → Guide · 2 min read Website analytics for small businesses: what to track and what to ignore
+A beginner guide to website analytics: set up Search Console and an analytics tool, track calls, forms and WhatsApp clicks, and review a few numbers each month.
+Read the guide → Guide · 2 min read Website maintenance and security: a simple checklist for business owners
+What keeps a business website safe and fast after launch: updates, backups, SSL, strong logins, uptime checks and a yearly review. A plain checklist.
+Read the guide → Guide · 2 min read What should a small business automate first? A practical starting list
+Not sure where to start with automation? Begin with repetitive, rule-based tasks: lead capture, replies, booking reminders, follow-ups and simple reports.
+Read the guide → Guide · 2 min read How much does a business website cost? What really decides the price
+A plain guide to what drives the cost of a business website: pages, design, features, content, integrations and support. Know what to ask before you request a quote.
+Read the guide → Guide · 2 min read AI chatbot for your business: what it can and cannot do
+What a business chatbot is good at, where it still needs a human, and how to set one up so it answers, qualifies leads and books calls.
+Read the guide → Guide · 2 min read Small business website checklist: 10 things that turn visitors into enquiries
+A practical checklist for small business websites: clear message, mobile design, speed, a visible call to action, contact options, trust signals and basic SEO.
+Read the guide → Guide · 2 min read SEO and AI search basics: how small businesses get found on Google and in AI answers
+Simple SEO and AI search (GEO) basics for small businesses: clear pages, direct answers, structured data, a Google Business Profile and real mentions.
+Read the guide → Guide · 2 min read How AI chatbots work: a plain-English explainer for business owners
+How a business chatbot understands a question, finds the right answer and hands over to a human. No jargon, with what to ask before you buy one.
+Read the guide → Guide · 2 min read WordPress vs a custom-coded website: which should a small business pick?
+A fair comparison of WordPress and custom-coded websites: cost drivers, speed, flexibility, maintenance and who each one suits best.
+Read the guide → Guide · 2 min read WooCommerce vs Shopify: how to choose for a small online store
+WooCommerce and Shopify compared in plain English: setup, control, running costs, payments in India and the US, and which store owner each one suits.
+Read the guide → Guide · 2 min read n8n vs Zapier vs Make: which automation tool fits your business?
+A simple comparison of n8n, Zapier and Make for small business automation: ease of use, flexibility, hosting and when each one makes sense.
+Read the guide → Guide · 2 min read Google Business Profile: how to set it up and why it matters for local search
+Why a Google Business Profile helps local visibility, how to set it up properly and which mistakes to avoid. Includes a short checklist.
+Read the guide → Guide · 2 min read WhatsApp 
+
+
+---
+## Website Copy That Turns Visitors Into Enquiries | Markase
+URL: https://markase.in/blog/website-copy-that-converts.html
+
+Guide Website copy that turns visitors into enquiries: a simple framework
+How to write website text that is clear and gets enquiries: lead with the customer problem, say what you do in one line, show proof and give one next step.
+On this page The short answer
+A simple structure that works
+Write for one person
+Make the button obvious
+Proof beats promises
+Edit before you publish
+Common questions
+By Markase · Published 2026-12-01 · 2 min read
+The short version Visitors decide in seconds. Your first screen must say what you do, who it is for and what to do next.
+Write about the customer problem first, then your solution.
+Use one clear button per page and real proof, never invented claims.
+The short answer
+Good website copy is not clever. It is clear. A visitor should understand what you offer and what to do next within a few seconds of landing on the page.
+A simple structure that works
+Most pages that get enquiries follow the same order.
+A headline that says what you do and who for.
+One or two lines on the problem your customer has.
+How you solve it, in plain steps.
+Proof: real projects, real feedback, real photos.
+One clear next step, such as booking a call.
+Write for one person
+Picture one real customer and write to them. Replace "we are a leading provider of solutions" with the exact thing you do, for example "We design websites for local shops that want more enquiries." Specific words build trust faster than big words.
+Make the button obvious
+Every page needs one main action. If a page has five different buttons, visitors often pick none. Use the same action wording across the site, and place it near the top and again at the end of the page.
+Proof beats promises
+Show real work, real client feedback and real photos. Do not invent numbers or testimonials. If you do not have proof yet, explain your process and what the client gets at each step.
+Edit before you publish
+Read the page out loud. Cut every sentence that does not help the visitor decide. Check it on a phone, where long paragraphs feel much longer.
+Common questions
+How long should website copy be? As long as it needs to be to answer the visitor, and no longer. Short, clear sections work best on phones.
+Should I write the copy myself? You know your customers best, so start there. A designer or editor can then tighten it so the page stays clear.
+Does good copy help SEO? Yes. Clear pages that answer real questions are easier for people and for search engines to understand.
+Want this done for your business? Book a free 30-minute audit. Fixed quote, simple language.
+Book a free strategy call
+Keep reading
+Website analytics for small businesses: what to track and what to ignore
+Website maintenance and security: a simple checklist for business owners
+What should a small business automate first? A practical starting list
+Website design → Website development → Book a free website review → All guides →
+
+
+---
+## Website Analytics Basics for Small Businesses | Markase
+URL: https://markase.in/blog/website-analytics-basics.html
+
+Guide Website analytics for small businesses: what to track and what to ignore
+A beginner guide to website analytics: set up Search Console and an analytics tool, track calls, forms and WhatsApp clicks, and review a few numbers each month.
+On this page The short answer
+Set up the basics
+Track what matters: enquiries
+A simple monthly review
+Respect privacy
+Turn numbers into actions
+Common questions
+By Markase · Published 2026-12-01 · 2 min read
+The short version You cannot improve what you do not measure, but you only need a few numbers.
+Set up Google Search Console and an analytics tool, then track enquiries as goals.
+Review the same few numbers monthly and act on them.
+The short answer
+Most small businesses need very little: where visitors come from, which pages they read and how many of them contact you. Everything else is optional.
+Set up the basics
+Google Search Console shows which searches bring people to your site and finds technical errors.
+An analytics tool such as Google Analytics shows visits, pages and traffic sources.
+Your Google Business Profile shows calls and direction requests from Google.
+Track what matters: enquiries
+Visits are nice, enquiries pay the bills. Set up tracking for form submissions, phone taps, WhatsApp clicks and booking-button clicks, so you can see which pages actually produce leads.
+A simple monthly review
+Once a month, look at four things.
+Which pages get the most visits.
+Which pages lead to enquiries.
+Which searches bring people in.
+Where visitors leave without acting.
+Respect privacy
+If you use cookies or tracking, tell visitors in your privacy and cookie pages and follow the rules that apply to your audience. Collect only what you need.
+Turn numbers into actions
+If a page has traffic but no enquiries, improve its message and button. If a page has no traffic, link to it from stronger pages or improve its search titles. Small changes, checked next month, add up.
+Common questions
+Is Google Analytics required? No. Any trustworthy analytics tool works. What matters is that you track enquiries, not only visits.
+How long before the data is useful? Give it at least a few weeks so patterns show up, and compare month to month rather than day to day.
+Can you set this up for me? Yes. We can set up tracking as part of a website project or as a separate audit.
+Want this done for your business? Book a free 30-minute audit. Fixed quote, simple language.
+Book a free strategy call
+Keep reading
+Website maintenance and security: a simple checklist for business owners
+What should a small business automate first? A practical starting list
+How much does a business website cost? What really decides the price
+Marketing and SEO → Website audit → Book a free audit call → All guides →
+
+
+---
+## Website Maintenance and Security Checklist | Markase
+URL: https://markase.in/blog/website-maintenance-and-security.html
+
+Guide Website maintenance and security: a simple checklist for business owners
+What keeps a business website safe and fast after launch: updates, backups, SSL, strong logins, uptime checks and a yearly review. A plain checklist.
+On this page The short answer
+The core checklist
+Backups: the safety net
+Keep it fast
+Who is responsible?
+A yearly review
+Common questions
+By Markase · Published 2026-12-01 · 2 min read
+The short version A website is not finished at launch. It needs regular care to stay safe and fast.
+Keep software updated, back up automatically, use SSL and strong logins.
+Check it monthly and decide who is responsible for fixes.
+The short answer
+Websites break or get hacked mostly because nobody looked after them. A small, regular routine prevents most problems.
+The core checklist
+Keep the platform, theme and plugins updated.
+Back up the site automatically and test that you can restore it.
+Use SSL so the site loads over https.
+Use strong, unique passwords and two-step login where possible.
+Remove plugins and accounts you no longer use.
+Monitor that the site is up and the forms still work.
+Backups: the safety net
+A backup you have never tested is a hope, not a plan. Store copies away from the web server and keep more than one version, so you can go back before a problem started.
+Keep it fast
+Large images, too many plugins and old code slow a site over time. A quick monthly check of speed on a phone catches problems early.
+Who is responsible?
+Decide this at launch. Either your team follows a checklist, or a support plan covers it. At Markase, support is the fifth phase of every project.
+A yearly review
+Once a year, check that content is current, contact details are right, links work and the design still fits your business.
+Common questions
+How often should I update my website? Check for updates at least monthly, and apply security updates as soon as you can after testing.
+Do I need a maintenance plan? Not always, but someone must be responsible. A plan is useful if you do not want to handle updates and backups yourself.
+What if my site is hacked? Restore from a clean backup, change all passwords, update everything and find the cause. Get help if you are unsure.
+Want this done for your business? Book a free 30-minute audit. Fixed quote, simple language.
+Book a free strategy call
+Keep reading
+What should a small business automate first? A practical starting list
+How much does a business website cost? What really decides the price
+AI chatbot for your business: what it can and cannot do
+Website development → Compare our plans → Book a free website review → All guides →
+
+
+---
+## What Should a Small Business Automate First? | Markase
+URL: https://markase.in/blog/what-to-automate-first.html
+
+Guide What should a small business automate first? A practical starting list
+Not sure where to start with automation? Begin with repetitive, rule-based tasks: lead capture, replies, booking reminders, follow-ups and simple reports.
+On this page The short answer
+A simple test
+Five good first automations
+Keep a human in the loop
+Map first, then build
+Measure the result
+Common questions
+By Markase · Published 2026-12-01 · 2 min read
+The short version Start with tasks that are repetitive, rule-based and happen often.
+Good first picks: lead capture, instant replies, booking reminders, follow-ups and weekly reports.
+Automate one process, measure it, then add the next.
+The short answer
+Automate the boring task you repeat every day, not the complicated one you do twice a year. Small wins build trust in the system and save real hours.
+A simple test
+A task is a good candidate if it happens often, follows clear rules and does not need personal judgement. If a person has to think each time, keep it human and automate the steps around it.
+Five good first automations
+Lead capture: send every form or WhatsApp enquiry to one place.
+Instant reply: confirm you received the message and say when they will hear back.
+Booking reminders: cut no-shows with an automatic message.
+Follow-ups: nudge leads who have not replied.
+Weekly report: send yourself a short summary of leads and bookings.
+Keep a human in the loop
+Let automation do the routine part and hand over to a person for pricing, complaints and anything sensitive. Customers should always be able to reach you.
+Map first, then build
+Write the steps on paper: what triggers it, what happens next, who is told. Fix gaps in the process before automating it. Automating a messy process only makes the mess faster.
+Measure the result
+Pick one number, such as reply time or missed enquiries, and check it before and after. Keep what works and drop what does not.
+Common questions
+Do I need expensive software? Not to start. Many small automations run on affordable tools. The process matters more than the tool.
+Will automation replace my team? It removes repetitive work so your team can spend time on customers and decisions that need a person.
+How do I choose a tool? Start from the process you want, then pick the simplest tool that fits and connects to the apps you already use.
+Want this done for your business? Book a free 30-minute audit. Fixed quote, simple language.
+Book a free strategy call
+Keep reading
+How much does a business website cost? What really decides the price
+AI chatbot for your business: what it can and cannot do
+Small business website checklist: 10 things that turn visitors into enquiries
+Business automation → n8n vs Zapier vs Make → Book a free automation call → All guides →
+
+
+---
+## What Decides the Price of a Business Website | Markase
+URL: https://markase.in/blog/website-cost.html
+
+Guide How much does a business website cost? What really decides the price
+A plain guide to what drives the cost of a business website: pages, design, features, content, integrations and support. Know what to ask before you request a quote.
+On this page The short answer
+What changes the price
+Costs people forget
+How to compare quotes
+How we quote at Markase
+Common questions
+By Markase · Published 2026-11-29 · 2 min read
+The short version There is no single price. The cost depends on scope, not on the word "website".
+Pages, custom design, online payments, booking, chatbots and content writing change the price the most.
+Ask for a fixed written quote that lists what is and is not included.
+The short answer
+A one-page landing site and an online store with payments are very different jobs, so they cost very different amounts. Anyone who quotes a price without asking questions is guessing. A good quote comes after a short conversation about your goals.
+What changes the price
+Number of pages and how complex each one is.
+Custom design versus a template that is adjusted to your brand.
+Features: online payments, booking, a product catalog, a blog, multiple languages.
+Content: do you have text and photos ready, or do they need to be written and produced?
+Integrations: WhatsApp, CRM, email tools, an AI chatbot or automation.
+Ongoing support: updates, backups, small changes after launch.
+Costs people forget
+Domain name and hosting are usually separate and renew every year. Paid plugins, premium themes, email tools and ad spend are also separate. A fair quote lists these clearly, so there are no surprises later.
+How to compare quotes
+Do not compare only the total. Compare what each quote includes: number of pages, mobile design, basic SEO, revisions, launch help and support after launch. A cheaper quote that leaves out half of this is often more expensive in the end.
+How we quote at Markase
+We start with a free 30-minute audit, then send a fixed quote in writing. You see what is included before you pay anything. If you are not sure what you need, that call is the easiest place to start.
+Common questions
+Is a cheaper website always worse? Not always, but check what is left out. Mobile design, basic SEO, launch help and support are often missing from very low quotes.
+Do I pay for hosting and a domain separately? Usually yes. They are yearly costs that are normally separate from the design and build, and a good quote says so.
+Can I start small and add features later? Yes. Many businesses launch a clean business site first and add booking, a store or an AI assistant once the basics are working.
+Want this done for your business? Book a free 30-minute audit. Fixed quote, simple language.
+Book a free strategy call
+Keep reading
+AI chatbot for your business: what it can and cannot do
+Small business website checklist: 10 things that turn visitors into enquiries
+SEO and AI search basics: how small businesses get found on Google and in AI answers
+Website design and development → Compare our plans → All guides →
+
+
+---
+## AI Chatbot for Business: What It Can and Cannot Do | Markase
+URL: https://markase.in/blog/ai-chatbot-for-business.html
+
+Guide AI chatbot for your business: what it can and cannot do
+What a business chatbot is good at, where it still needs a human, and how to set one up so it answers, qualifies leads and books calls.
+On this page What a chatbot does well
+What it should not do alone
+Rule-based or AI?
+How to prepare
+Be honest with visitors
+Common questions
+By Markase · Published 2026-11-29 · 2 min read
+The short version A chatbot is best at repeated questions, lead capture and booking, not at complex or sensitive decisions.
+A good bot knows your business, stays inside its limits and hands over to a human when unsure.
+Start with your top 10 customer questions. That list is the foundation of the bot.
+What a chatbot does well
+Answers the same questions every day: hours, pricing process, services, location.
+Collects name, phone and need from visitors, even at night.
+Books calls or appointments and sends reminders.
+Replies instantly on your website, and on WhatsApp or Instagram where it is set up.
+What it should not do alone
+Refunds, medical or legal advice, complaints and anything that needs judgement should go to a person. A well-built bot says "let me pass you to the team" instead of guessing.
+Rule-based or AI?
+A rule-based bot follows scripts you write. It is predictable and safe. An AI bot understands free-form questions but needs guardrails and good source information so it does not make things up. Many businesses use a mix: AI to understand the question, approved answers to respond.
+How to prepare
+Write down the 10 questions customers ask most.
+Decide what the bot may promise and what it must never promise.
+Choose where leads go: email, WhatsApp, a CRM or a sheet.
+Decide who takes over when the bot hands off, and how fast.
+Be honest with visitors
+People trust a bot that says it is automated. Tell visitors they are talking to an assistant and give them an easy way to reach a person.
+Common questions
+Will a chatbot replace my team? No. It handles repeated questions and first contact, so your team can spend time on real conversations and sales.
+Can a chatbot work in Hindi and English? It can, depending on how it is built. Tell us which languages your customers use and we confirm it in your plan.
+How long does it take to set up? A simple chatbot can often go live within a couple of weeks, depending on how clear your questions and answers already are.
+Want this done for your business? Book a free 30-minute audit. Fixed quote, simple language.
+Book a free strategy call
+Keep reading
+Small business website checklist: 10 things that turn visitors into enquiries
+SEO and AI search basics: how small businesses get found on Google and in AI answers
+How AI chatbots work: a plain-English explainer for business owners
+AI chatbots and assistants → Automation → All guides →
+
+
+---
+## Small Business Website Checklist: 10 Must-Haves | Markase
+URL: https://markase.in/blog/website-checklist.html
+
+Guide Small business website checklist: 10 things that turn visitors into enquiries
+A practical checklist for small business websites: clear message, mobile design, speed, a visible call to action, contact options, trust signals and basic SEO.
+On this page The 10 things
+The most common mistake
+How to check your own site
+Common questions
+By Markase · Published 2026-11-29 · 2 min read
+The short version Most websites lose enquiries because of unclear messages and hidden contact options, not because of looks.
+Fix the basics first: message, mobile, speed, one clear action, contact details.
+Only show real proof: real projects, real reviews, real numbers.
+The 10 things
+Say in one sentence what you do and who it is for, above the fold.
+Make it work well on a phone first. Most visitors arrive on mobile.
+Load fast. Compress images and avoid heavy effects on every page.
+Show one clear main action, such as "Book a free call".
+Put phone, WhatsApp and email where people can find them in one tap.
+List your services in plain language, with a page for each main service.
+Show real proof: finished projects, genuine reviews, clear photos. Never invent testimonials.
+Answer common questions on an FAQ page.
+Add basic SEO: unique page titles, descriptions, headings and a sitemap.
+Add privacy and terms pages, and keep them true to what your site does.
+The most common mistake
+Too many choices. If every button leads somewhere different, visitors do nothing. Pick the one action you want and repeat it.
+How to check your own site
+Open it on your phone, on mobile data. Can you find what the business does in five seconds? Can you contact them in two taps? If not, start there.
+Common questions
+How many pages does a small business need? Often a home page, one page per main service, a contact page and an FAQ is enough to start. You can add more as you grow.
+Do I need a blog? Not on day one. A blog helps over time if you answer real customer questions, but the basics above matter first.
+Can you review my current website? Yes. A free 30-minute audit covers exactly this, with a short list of fixes.
+Want this done for your business? Book a free 30-minute audit. Fixed quote, simple language.
+Book a free strategy call
+Keep reading
+SEO and AI search basics: how small businesses get found on Google and in AI answers
+How AI chatbots work: a plain-English explainer for business owners
+WordPress vs a custom-coded website: which should a small business pick?
+Website design and development → Book a free audit → All guides →
+
+
+---
+## SEO and AI Search Basics for Small Business | Markase
+URL: https://markase.in/blog/seo-and-ai-search.html
+
+Guide SEO and AI search basics: how small businesses get found on Google and in AI answers
+Simple SEO and AI search (GEO) basics for small businesses: clear pages, direct answers, structured data, a Google Business Profile and real mentions.
+On this page Search and AI answers share the same base
+Technical basics
+Content that gets quoted
+Trust outside your website
+Be patient and honest
+Common questions
+By Markase · Published 2026-11-29 · 2 min read
+The short version Search engines and AI tools both reward clear, helpful, trustworthy pages.
+Answer real questions directly, near the top of the page, then explain.
+Results take months, and nobody can honestly guarantee rankings.
+Search and AI answers share the same base
+Google, Bing and AI assistants all need to find your pages, understand them and trust them. So the foundation is the same: a fast site, clear pages, and content that really helps people.
+Technical basics
+Each page has a unique title, description and one main heading.
+A sitemap and a robots.txt file that allows crawlers.
+Fast loading and a good mobile layout.
+Structured data (schema) that states who you are and what each page is about.
+Search Console and Bing Webmaster Tools set up after launch.
+Content that gets quoted
+AI tools often quote short, direct answers. Put the answer first in two or three sentences, then give detail. Use questions as headings. Keep facts accurate and consistent across your website, social profiles and listings.
+Trust outside your website
+Create a Google Business Profile, keep your name, email and phone identical everywhere, and earn real mentions: client reviews, directories, partners. AI tools and search engines both use these signals.
+Be patient and honest
+SEO usually takes months. Be careful with anyone who guarantees a number one ranking. What you can control is quality, clarity and consistency, month after month.
+Common questions
+What is GEO or AI SEO? It means making your content easy for AI assistants to find, understand and quote, on top of normal SEO.
+How long does SEO take? Usually several months before the results are clear. It depends on competition, your site and how often you publish useful content.
+Do I need to allow AI crawlers? If you want to appear in AI answers, do not block them in robots.txt. Allowing them is a business choice, and we can set it up either way.
+Want this done for your business? Book a free 30-minute audit. Fixed quote, simple language.
+Book a free strategy call
+Keep reading
+How AI chatbots work: a plain-English explainer for business owners
+WordPress vs a custom-coded website: which should a small business pick?
+WooCommerce vs Shopify: how to choose for a small online store
+SEO and marketing → Read the FAQ → All guides →
+
+
+---
+## How AI Chatbots Work: A Plain-English Explainer | Markase
+URL: https://markase.in/blog/how-ai-chatbots-work.html
+
+Guide How AI chatbots work: a plain-English explainer for business owners
+How a business chatbot understands a question, finds the right answer and hands over to a human. No jargon, with what to ask before you buy one.
+On this page The simple version
+The three parts
+Why guardrails matter
+Questions to ask before you buy
+Common questions
+By Markase · Published 2026-11-29 · 2 min read
+The short version A chatbot reads the question, finds the best approved answer and replies, or passes the chat to a person.
+Quality depends on the information you give it and the limits you set, not on the brand of the AI.
+Always ask how it handles questions it does not know.
+The simple version
+A visitor types a question. The bot works out what the visitor means, looks up the answer in the information you gave it, and replies. If it is not sure, it should say so and offer a person.
+The three parts
+Understanding: reading free-form questions, including typos and different languages.
+Knowledge: your services, hours, process and policies, written down and approved by you.
+Actions: capturing a lead, booking a call, sending a reminder or notifying your team.
+Why guardrails matter
+An AI that is not limited may guess. Guardrails keep it to your approved information, stop it promising things you do not offer and trigger a handover when a topic is sensitive.
+Questions to ask before you buy
+What information does it answer from, and who updates it?
+What happens when it does not know the answer?
+Where do leads and chats go?
+Does it tell visitors it is automated?
+Common questions
+Does a chatbot learn from my customers by itself? Not automatically in a safe setup. You review new questions and add approved answers, so the bot stays accurate.
+Is it the same as ChatGPT on my site? Not exactly. A business chatbot is set up around your information and rules, with lead capture and handover built in.
+Want this done for your business? Book a free 30-minute audit. Fixed quote, simple language.
+Book a free strategy call
+Keep reading
+WordPress vs a custom-coded website: which should a small business pick?
+WooCommerce vs Shopify: how to choose for a small online store
+n8n vs Zapier vs Make: which automation tool fits your business?
+AI chatbots and assistants → All guides →
+
+
+---
+## WordPress vs Custom Website: Which Should You Pick? | Markase
+URL: https://markase.in/blog/wordpress-vs-custom-website.html
+
+Guide WordPress vs a custom-coded website: which should a small business pick?
+A fair comparison of WordPress and custom-coded websites: cost drivers, speed, flexibility, maintenance and who each one suits best.
+On this page When WordPress is a good fit
+When custom code is better
+What people forget
+How to decide
+Common questions
+By Markase · Published 2026-11-29 · 2 min read
+The short version WordPress suits most small businesses: quick to launch and easy to edit.
+Custom code suits unusual features, strict performance needs or a product, not a brochure site.
+The best choice depends on who will edit the site and what it must do.
+When WordPress is a good fit
+You want to edit text and images yourself.
+You need a blog, a store (WooCommerce) or common features that plugins cover.
+You want a lower build effort and many people who can help later.
+When custom code is better
+You need unusual logic, such as a calculator or customer portal.
+Speed and control matter more than easy editing.
+You want fewer moving parts to update over time.
+What people forget
+WordPress needs updates and backups, and too many plugins slow a site down. Custom code needs a developer for changes. Neither is maintenance-free, so ask who handles updates after launch.
+How to decide
+Write down what visitors must be able to do, and who will update content. If the answer is a normal business site with a blog or store, start with WordPress. If the answer is a custom tool, talk to a developer first.
+Common questions
+Is WordPress good for SEO? It can be, because titles, descriptions and sitemaps are easy to manage. Speed and clean setup still matter more than the platform.
+Can I move from WordPress later? Yes, but it takes work. Plan the structure and URLs well at the start so a move later does not hurt your search visibility.
+Want this done for your business? Book a free 30-minute audit. Fixed quote, simple language.
+Book a free strategy call
+Keep reading
+WooCommerce vs Shopify: how to choose for a small online store
+n8n vs Zapier vs Make: which automation tool fits your business?
+Google Business Profile: how to set it up and why it matters for local search
+WordPress and custom websites → All guides →
+
+
+---
+## WooCommerce vs Shopify for a Small Online Store | Markase
+URL: https://markase.in/blog/woocommerce-vs-shopify.html
+
+Guide WooCommerce vs Shopify: how to choose for a small online store
+WooCommerce and Shopify compared in plain English: setup, control, running costs, payments in India and the US, and which store owner each one suits.
+On this page Shopify in short
+WooCommerce in short
+What to compare
+A practical rule
+Common questions
+By Markase · Published 2026-11-29 · 2 min read
+The short version Shopify is all-in-one and hosted: simpler to run, with less control.
+WooCommerce runs on WordPress: more control and flexibility, more to manage.
+Check payment options, fees and who will manage the store day to day.
+Shopify in short
+A hosted platform: hosting, security and checkout are included in a monthly plan. It is a good fit if you want fewer technical tasks and are happy to work within its structure.
+WooCommerce in short
+A free plugin on WordPress. You choose the hosting and extensions, so you control more, including design, content and SEO. You also look after updates, backups and security, or pay someone to.
+What to compare
+Total running cost: plan or hosting, extensions, payment fees.
+Payment gateways available for your country, such as Razorpay or Stripe.
+How many products and how often they change.
+Who will manage orders, updates and support.
+How much design freedom you need.
+A practical rule
+If you want to start quickly with little technical work, Shopify is often easier. If you want control, content marketing and a flexible setup, WooCommerce is a strong choice. Check current plans and fees before deciding, because they change.
+Common questions
+Which is better for SEO? Both can rank well. WooCommerce gives more control over structure and content, while Shopify handles the technical basics for you.
+Can you add an AI chatbot to either? Yes. A chatbot can answer product and shipping questions and help recover abandoned carts on both.
+Want this done for your business? Book a free 30-minute audit. Fixed quote, simple language.
+Book a free strategy call
+Keep reading
+n8n vs Zapier vs Make: which automation tool fits your business?
+Google Business Profile: how to set it up and why it matters for local search
+WhatsApp for business: how to follow up leads without being spammy
+WooCommerce stores → See our work → All guides →
+
+
+---
+## n8n vs Zapier vs Make: Automation Tools Compared | Markase
+URL: https://markase.in/blog/n8n-vs-zapier-vs-make.html
+
+Guide n8n vs Zapier vs Make: which automation tool fits your business?
+A simple comparison of n8n, Zapier and Make for small business automation: ease of use, flexibility, hosting and when each one makes sense.
+On this page Zapier
+Make
+n8n
+How to choose
+Start small
+Common questions
+By Markase · Published 2026-11-29 · 2 min read
+The short version Zapier is the easiest to start with. Make is visual and flexible. n8n is the most flexible and can be self-hosted.
+The right tool depends on your team, how complex your workflows are and your budget.
+Start with one workflow that saves time every week.
+Zapier
+Known for simplicity and a very large list of connected apps. A good choice for straightforward "when this happens, do that" automations by non-technical teams.
+Make
+A visual builder where you can see data flowing between steps. It handles branching and more complex logic comfortably and suits people who like to see the whole scenario.
+n8n
+A flexible workflow tool that you can host yourself or use in the cloud. It suits complex workflows, custom code and cases where you want more control over where data is processed.
+How to choose
+Simple and quick, non-technical team: Zapier.
+Visual and flexible, medium complexity: Make.
+Complex logic, custom steps, data control: n8n.
+Always check current plans and limits, because they change.
+Start small
+Pick one repeated task, such as sending new leads to a sheet and notifying your team, and automate that first. Add more once it runs reliably.
+Common questions
+Do I need to code? Often not for simple workflows. More complex ones may need some setup help.
+Can these tools connect to WhatsApp and Google Sheets? Yes, in most cases through connectors or APIs. Check the specific app and its rules first.
+Want this done for your business? Book a free 30-minute audit. Fixed quote, simple language.
+Book a free strategy call
+Keep reading
+Google Business Profile: how to set it up and why it matters for local search
+WhatsApp for business: how to follow up leads without being spammy
+How to build a landing page that gets enquiries
+Business automation → All guides →
+
+
+---
+## Google Business Profile: A Setup Guide | Markase
+URL: https://markase.in/blog/google-business-profile-guide.html
+
+Guide Google Business Profile: how to set it up and why it matters for local search
+Why a Google Business Profile helps local visibility, how to set it up properly and which mistakes to avoid. Includes a short checklist.
+On this page Why it matters
+Setup checklist
+Reviews
+Keep it alive
+Common questions
+By Markase · Published 2026-11-29 · 2 min read
+The short version A complete Google Business Profile helps local customers find, trust and contact you.
+Keep your name, address, phone and hours exactly the same as on your website.
+Ask real customers for honest reviews. Never buy or invent them.
+Why it matters
+For local searches, the profile often appears before websites. It shows your hours, location, photos, reviews and a call button, so it can bring enquiries directly.
+Setup checklist
+Claim your profile and verify it.
+Choose the main category carefully, then add other relevant ones.
+Add your services, hours, phone, website and a short honest description.
+Upload real photos of your work, shop or team.
+Keep details identical to your website, social profiles and directories.
+Reviews
+Ask happy customers to leave a review and reply to every review politely. Do not offer rewards in exchange for positive reviews and never post fake ones, as this breaks the rules and damages trust.
+Keep it alive
+Update holiday hours, add new photos and post updates now and then. An active profile signals a real, working business.
+Common questions
+Do I need a physical shop? Not always. Service-area businesses can often set up a profile without showing a street address. Check Google rules for your case.
+How long until it helps? It varies. Verification can take a few days, and visibility grows as the profile is completed and reviews come in.
+Want this done for your business? Book a free 30-minute audit. Fixed quote, simple language.
+Book a free strategy call
+Keep reading
+WhatsApp for business: how to follow up leads without being spammy
+How to build a landing page that gets enquiries
+Website speed basics: why it matters and how to make your site faster
+SEO and local marketing → All guides →
+
+
+---
+## WhatsApp for Business: Follow Up Leads the Right Way | Markase
+URL: https://markase.in/blog/whatsapp-lead-follow-up.html
+
+Guide WhatsApp for business: how to follow up leads without being spammy
+How small businesses can use WhatsApp to reply fast and follow up leads respectfully, including opt-in, message rules and where automation helps.
+On this page Why WhatsApp works
+Do it respectfully
+Where automation helps
+Keep it human
+Common questions
+By Markase · Published 2026-11-29 · 2 min read
+The short version Fast, friendly replies on WhatsApp win many enquiries, especially in India.
+Only message people who agreed to hear from you. Respect opt-in and platform rules.
+Automate the first reply and reminders, keep real conversations human.
+Why WhatsApp works
+People already use it daily and expect quick answers. A website button that opens a WhatsApp chat removes steps between interest and contact.
+Do it respectfully
+Get clear consent before sending messages beyond the first chat.
+Make it easy to stop receiving messages.
+Do not buy contact lists or send bulk messages to people who did not ask.
+Check current WhatsApp Business rules, since limits and message types change.
+Where automation helps
+An instant first reply that confirms you received the enquiry.
+Appointment reminders.
+Passing the lead to a person with the details already collected.
+Keep it human
+Use automation for speed and reminders, then let a real person handle pricing, questions and decisions. Say clearly when a message is automated.
+Common questions
+Do I need the WhatsApp Business API? Not for simple chats with the Business app. Automation and larger volumes usually need the API, which has its own rules and costs.
+Is it allowed to message every lead? Only with proper consent and within WhatsApp rules. When unsure, ask the lead first.
+Want this done for your business? Book a free 30-minute audit. Fixed quote, simple language.
+Book a free strategy call
+Keep reading
+How to build a landing page that gets enquiries
+Website speed basics: why it matters and how to make your site faster
+Lead follow-up automation: stop losing enquiries after the first reply
+Automation → AI chatbots → All guides →
+
+
+---
+## How to Build a Landing Page That Gets Enquiries | Markase
+URL: https://markase.in/blog/landing-page-basics.html
+
+Guide How to build a landing page that gets enquiries
+A practical guide to landing pages: one goal, a clear headline, proof, a simple form and fast loading. What to include and what to leave out.
+On this page Start with one goal
+What to include
+What to leave out
+Make it fast
+Improve over time
+Common questions
+By Markase · Published 2026-11-29 · 2 min read
+The short version A landing page has one job and one main action.
+Clear headline, short benefits, real proof and a simple form beat long pages.
+Test one change at a time and measure real enquiries.
+Start with one goal
+Decide the single action: book a call, request a quote or download a guide. Everything on the page should support that action.
+What to include
+A headline that says what you offer and who it is for.
+Three to five benefits in plain words.
+Real proof: a finished project, honest review or clear process. No invented testimonials.
+A short form with only the fields you need.
+The same call-to-action button repeated as people scroll.
+What to leave out
+Remove the full menu, long company history and unrelated links. Fewer exits mean more people finish the action.
+Make it fast
+Compress images, avoid heavy effects and test on a phone. A slow page loses visitors before they read a word.
+Improve over time
+Change one thing, such as the headline or the button text, then compare results over a reasonable period. Keep what increases real enquiries.
+Common questions
+Should a landing page have a menu? Usually not. A focused page with one action converts better than one with many choices.
+How long should it be? As long as needed to answer the main questions, and no longer. Simple offers need short pages.
+Want this done for your business? Book a free 30-minute audit. Fixed quote, simple language.
+Book a free strategy call
+Keep reading
+Website speed basics: why it matters and how to make your site faster
+Lead follow-up automation: stop losing enquiries after the first reply
+7 signs your business website needs a redesign
+Landing pages and websites → All guides →
+
+
+---
+## Website Speed Basics and Simple Fixes | Markase
+URL: https://markase.in/blog/website-speed-basics.html
+
+Guide Website speed basics: why it matters and how to make your site faster
+Why page speed affects visitors and search, what Core Web Vitals measure and the simple fixes that make most small business sites faster.
+On this page Why speed matters
+What Core Web Vitals measure
+Simple fixes
+Measure first
+Common questions
+By Markase · Published 2026-11-29 · 2 min read
+The short version Slow pages lose visitors and can hurt search performance.
+Core Web Vitals measure loading, responsiveness and layout stability.
+Most gains come from lighter images, fewer scripts and good hosting.
+Why speed matters
+People leave slow pages, especially on phones and mobile data. Google also uses page experience signals, so a fast and stable site helps both users and search.
+What Core Web Vitals measure
+Loading: how quickly the main content appears.
+Responsiveness: how quickly the page reacts to taps and clicks.
+Layout stability: whether things jump around while loading.
+Simple fixes
+Compress and resize images, and use modern formats.
+Remove plugins, scripts and fonts you do not need.
+Use reliable hosting and caching.
+Avoid heavy animations on key pages.
+Test with PageSpeed Insights and aim for the good range on mobile.
+Measure first
+Test your main pages before changing anything, then test again after each change. That shows what really helped.
+Common questions
+Is a perfect score necessary? No. Aim for a fast, stable experience on real phones rather than a perfect number.
+Do 3D or animated sites have to be slow? They can be optimised and given lighter fallbacks, but they need more care than a simple site.
+Want this done for your business? Book a free 30-minute audit. Fixed quote, simple language.
+Book a free strategy call
+Keep reading
+Lead follow-up automation: stop losing enquiries after the first reply
+7 signs your business website needs a redesign
+Website copy that turns visitors into enquiries: a simple framework
+Fast website design → All guides →
+
+
+---
+## Lead Follow-Up Automation for Small Businesses | Markase
+URL: https://markase.in/blog/lead-follow-up-automation.html
+
+Guide Lead follow-up automation: stop losing enquiries after the first reply
+How small businesses can automate lead capture, instant replies, reminders and CRM updates so no enquiry is forgotten, while keeping the personal touch.
+On this page Where leads leak
+A simple workflow
+What to keep human
+Measure it
+Common questions
+By Markase · Published 2026-11-29 · 2 min read
+The short version Many leads are lost because follow-up is late or forgotten, not because of price.
+Automate capture, instant confirmation, reminders and CRM updates.
+Keep a person in charge of the real conversation.
+Where leads leak
+An enquiry arrives at night, nobody replies for a day, the lead goes cold. Or a quote is sent and never followed up. These gaps are easy to automate.
+A simple workflow
+Form or chat captures name, contact and need.
+The lead is saved to a sheet or CRM automatically.
+An instant confirmation goes out by email or WhatsApp.
+Your team is notified with the details.
+A reminder is created to follow up if there is no reply.
+What to keep human
+Pricing, custom questions and closing the sale. Automation should give your team more time to talk to people, not remove the conversation.
+Measure it
+Track how fast you reply, how many leads get a follow-up and how many become calls. Improve the weakest step first.
+Common questions
+Do I need a CRM? A well organised sheet can be enough at first. A CRM helps as volume grows.
+Will automated messages feel robotic? Not if they are short, helpful and clearly sent on behalf of a real team.
+Want this done for your business? Book a free 30-minute audit. Fixed quote, simple language.
+Book a free strategy call
+Keep reading
+7 signs your business website needs a redesign
+Website copy that turns visitors into enquiries: a simple framework
+Website analytics for small businesses: what to track and what to ignore
+CRM and lead automation → All guides →
+
+
+---
+## 7 Signs You Need a Website Redesign | Markase
+URL: https://markase.in/blog/signs-you-need-a-website-redesign.html
+
+Guide 7 signs your business website needs a redesign
+How to tell when a website redesign is worth it: poor mobile experience, slow speed, unclear message, outdated design, low enquiries and more.
+On this page The 7 signs
+Before you redesign
+What a good redesign includes
+Redesign or small fixes?
+Common questions
+By Markase · Published 2026-11-29 · 2 min read
+The short version Redesign when the site holds your business back, not just because it is old.
+Common signs: bad mobile layout, slow loading, unclear message and few enquiries.
+Protect your existing search visibility while you redesign.
+The 7 signs
+It looks broken or cramped on a phone.
+Pages load slowly.
+Visitors cannot tell what you do in five seconds.
+Contact options are hard to find.
+You cannot update content yourself when you need to.
+The design no longer matches your business.
+You get visits but very few enquiries.
+Before you redesign
+Check what already works. Keep strong pages, good content and URLs that bring traffic, or redirect them properly. A redesign that ignores search visibility can lose existing traffic.
+What a good redesign includes
+A clear goal and a message for your main customer.
+Mobile-first design and fast loading.
+One clear call to action.
+Redirects, titles and descriptions carried over.
+Measurement so you can see the change.
+Redesign or small fixes?
+Sometimes a few fixes are enough. A free review can show which one you need before you spend more.
+Common questions
+Will a redesign hurt my Google rankings? It can if URLs and content change without redirects. Planned properly, it should not.
+How often should a site be redesigned? There is no fixed schedule. Review it yearly and redesign when it stops serving your goals.
+Want this done for your business? Book a free 30-minute audit. Fixed quote, simple language.
+Book a free strategy call
+Keep reading
+Website copy that turns visitors into enquiries: a simple framework
+Website analytics for small businesses: what to track and what to ignore
+Website maintenance and security: a simple checklist for business owners
+Website design → Book a free website review → All guides →
+
+
+---
+## AI Assistants for Business: Answer, Qualify, Book | Markase
+URL: https://markase.in/ai/assistants.html
+
+Trained on you An assistant that knows your business as well as you do.
+Assistants trained on your documents, pricing and policies, so they give answers that are accurate to your business.
+Book a free strategy call See what is included
+AI Assistants Fixed price Free audit Human handoff US and India AI Assistants Fixed price Free audit Human handoff US and India
+What you get Built around your customers.
+01 Knowledge base
+Customers get accurate answers from your own documents and pricing.
+02 Internal assistant
+Your team asks about SOPs, onboarding and policies and gets a quick answer.
+03 Reply drafting
+Drafts for email and chat, ready for your review before sending.
+04 Clear limits
+It says it does not know instead of making something up.
+Best for Teams with lots of documents Repeating support questions Onboarding and SOPs Service businesses
+How it works Four steps, no surprises.
+Free call We learn your business, your customers and the questions you answer all day.
+Map your answers We gather the information the AI will use, and you approve it.
+Build and connect We train it and connect your calendar, CRM and channels.
+Launch and tune We test with real questions, go live and improve it after launch.
+Questions Good to know.
+What do you train it on? Your documents, pricing and policies. You approve what goes in.
+Can it write replies for me? Yes, as drafts that you review first.
+More AI options Keep exploring.
+See all options →
+Warm leads Lead Bots
+Conversations designed to capture and qualify enquiries, then hand you warm leads instead of cold names.
+Explore → Fits your tools AI Integration
+We connect AI to your CRM, calendar, email and sheets, so it does real work instead of only chatting.
+Explore → Always on Chatbots
+Always-on chat for your website, WhatsApp and Instagram that answers questions, shares details and books calls in seconds.
+Explore → Not sure which fits? Let us tell you, honestly.
+A free 30-minute audit ends with a one-page plan you keep, whoever builds it.
+Get my free audit
+Step one is free Let us plan your ai assistants.
+Book a free strategy call
+
+
+---
+## AI Chatbots for Websites, WhatsApp & Instagram | Markase
+URL: https://markase.in/ai/chatbots.html
+
+Always on A chatbot that answers and books while you sleep.
+Always-on chat for your website, WhatsApp and Instagram that answers questions, shares details and books calls in seconds.
+Book a free strategy call See what is included
+Chatbots Fixed price Free audit Human handoff US and India Chatbots Fixed price Free audit Human handoff US and India
+What you get Built around your customers.
+01 FAQ and support
+Answers from your own information, so replies match how you really work.
+02 Booking bots
+Puts calls straight onto your calendar without back and forth.
+03 Sales guidance
+Guides visitors to the right service instead of leaving them to hunt.
+04 Multilingual replies
+Replies in languages your customers use, such as English and Hindi.
+Best for Businesses with repeat questions After-hours enquiries Clinics and salons Local services
+How it works Four steps, no surprises.
+Free call We learn your business, your customers and the questions you answer all day.
+Map your answers We gather the information the AI will use, and you approve it.
+Build and connect We train it and connect your calendar, CRM and channels.
+Launch and tune We test with real questions, go live and improve it after launch.
+Questions Good to know.
+Where can the chatbot run? On your website first. WhatsApp and Instagram can be added.
+What if it does not know the answer? It says so and hands the conversation to you, instead of guessing.
+More AI options Keep exploring.
+See all options →
+Trained on you AI Assistants
+Assistants trained on your documents, pricing and policies, so they give answers that are accurate to your business.
+Explore → Warm leads Lead Bots
+Conversations designed to capture and qualify enquiries, then hand you warm leads instead of cold names.
+Explore → Fits your tools AI Integration
+We connect AI to your CRM, calendar, email and sheets, so it does real work instead of only chatting.
+Explore → Not sure which fits? Let us tell you, honestly.
+A free 30-minute audit ends with a one-page plan you keep, whoever builds it.
+Get my free audit
+Step one is free Let us plan your chatbots.
+Book a free strategy call
+
+
+---
+## AI Integration for Your Existing Tools & CRM | Markase
+URL: https://markase.in/ai/integration.html
+
+Fits your tools AI that plugs into the tools you already use.
+We connect AI to your CRM, calendar, email and sheets, so it does real work instead of only chatting.
+Book a free strategy call See what is included
+AI Integration Fixed price Free audit Human handoff US and India AI Integration Fixed price Free audit Human handoff US and India
+What you get Built around your customers.
+01 Tool connections
+CRM, Google Sheets, calendar and email wired together.
+02 AI in your site or app
+AI features added through an API, designed around your product.
+03 Workflows
+Automations built with n8n, Zapier and Make.
+04 Human handoff
+Anything unusual goes to a person with the full conversation attached.
+Best for Teams with a current process CRM users Spreadsheet-heavy teams Growing businesses
+How it works Four steps, no surprises.
+Free call We learn your business, your customers and the questions you answer all day.
+Map your answers We gather the information the AI will use, and you approve it.
+Build and connect We train it and connect your calendar, CRM and channels.
+Launch and tune We test with real questions, go live and improve it after launch.
+Questions Good to know.
+Do I have to change my tools? No. We connect AI to what you already use.
+Can people still step in? Yes. A human can take over any conversation at any time.
+More AI options Keep exploring.
+See all options →
+Always on Chatbots
+Always-on chat for your website, WhatsApp and Instagram that answers questions, shares details and books calls in seconds.
+Explore → Trained on you AI Assistants
+Assistants trained on your documents, pricing and policies, so they give answers that are accurate to your business.
+Explore → Warm leads Lead Bots
+Conversations designed to capture and qualify enquiries, then hand you warm leads instead of cold names.
+Explore → Not sure which fits? Let us tell you, honestly.
+A free 30-minute audit ends with a one-page plan you keep, whoever builds it.
+Get my free audit
+Step one is free Let us plan your ai integration.
+Book a free strategy call
+
+
+---
+## AI Lead Bots: Capture and Qualify Leads 24/7 | Markase
+URL: https://markase.in/ai/lead-bots.html
+
+Warm leads Turn ad clicks into qualified, booked leads.
+Conversations designed to capture and qualify enquiries, then hand you warm leads instead of cold names.
+Book a free strategy call See what is included
+Lead Bots Fixed price Free audit Human handoff US and India Lead Bots Fixed price Free audit Human handoff US and India
+What you get Built around your customers.
+01 Qualifying questions
+Asks about need, budget and timeline before it reaches you.
+02 Instant replies
+Answers ad clicks and website forms straight away, day or night.
+03 Auto-booking
+Qualified leads book into your calendar by themselves.
+04 CRM and reminders
+Leads sync to your CRM with follow-up reminders.
+Best for Real estate Clinics Agencies Home services
+How it works Four steps, no surprises.
+Free call We learn your business, your customers and the questions you answer all day.
+Map your answers We gather the information the AI will use, and you approve it.
+Build and connect We train it and connect your calendar, CRM and channels.
+Launch and tune We test with real questions, go live and improve it after launch.
+Questions Good to know.
+Does it work with my ads? It replies to people who click your ads or fill your forms, so no enquiry waits.
+Where do the leads go? To your CRM, sheet or WhatsApp, whichever you already use.
+More AI options Keep exploring.
+See all options →
+Fits your tools AI Integration
+We connect AI to your CRM, calendar, email and sheets, so it does real work instead of only chatting.
+Explore → Always on Chatbots
+Always-on chat for your website, WhatsApp and Instagram that answers questions, shares details and books calls in seconds.
+Explore → Trained on you AI Assistants
+Assistants trained on your documents, pricing and policies, so they give answers that are accurate to your business.
+Explore → Not sure which fits? Let us tell you, honestly.
+A free 30-minute audit ends with a one-page plan you keep, whoever builds it.
+Get my free audit
+Step one is free Let us plan your lead bots.
+Book a free strategy call
+
+
+---
+## AI Development: Chatbots, Assistants and Lead Bots | Markase
+URL: https://markase.in/ai/
+
+AI development AI that answers, qualifies and books.
+Pick the kind of AI your business needs. Each one answers from your own information and hands over to you when it should.
+Book a free strategy call See what is included
+Chatbots AI assistants Lead bots AI integration Human handoff Chatbots AI assistants Lead bots AI integration Human handoff
+Choose your AI Four ways AI works for you.
+Always on Chatbots
+Always-on chat for your website, WhatsApp and Instagram that answers questions, shares details and books calls in seconds.
+Explore → Trained on you AI Assistants
+Assistants trained on your documents, pricing and policies, so they give answers that are accurate to your business.
+Explore → Warm leads Lead Bots
+Conversations designed to capture and qualify enquiries, then hand you warm leads instead of cold names.
+Explore → Fits your tools AI Integration
+We connect AI to your CRM, calendar, email and sheets, so it does real work instead of only chatting.
+Explore →
+Why Markase Useful AI, kept in check.
+Your information only
+It answers from what you approve, not from guesses.
+Clear limits
+When it is unsure, it says so and hands over to you.
+Human handoff
+Any conversation can be taken over, with the full chat attached.
+Fixed price
+A written quote after your free audit. No surprise bills.
+The process From first call to live.
+Free call We learn your business, your customers and the questions you answer all day.
+Map your answers We gather the information the AI will use, and you approve it.
+Build and connect We train it and connect your calendar, CRM and channels.
+Launch and tune We test with real questions, go live and improve it after launch.
+Questions Good to know.
+How much does it cost? It depends on what you need. After a free 30-minute audit you get a fixed quote in writing.
+Is my data safe? You decide what information the AI can use, and you keep ownership of your data.
+Not sure which one fits? Book the free call and we will recommend the simplest option for your goal.
+Step one is free Ready for AI that works for you?
+Book a free strategy call
+
+
+---
+## Booking & Appointment Reminder Automation | Markase
+URL: https://markase.in/automation/booking.html
+
+Fewer no-shows Let customers book themselves and show up.
+Let customers book themselves, then keep them showing up with timely reminders.
+Book a free strategy call See what is included
+Booking and Reminders Fixed price Free audit Human in the loop US and India Booking and Reminders Fixed price Free audit Human in the loop US and India
+What you get Built around your customers.
+01 Self-booking
+Booking links tied to your real calendar.
+02 Reminders
+Confirmations and reminders on WhatsApp and email.
+03 No-show follow-up
+Rescheduling and a follow-up when someone misses.
+04 Review requests
+A request goes out after the visit, with team calendars kept in sync.
+Best for Clinics Consultants Agencies Home services
+How it works Four steps, no surprises.
+Free call We learn how your business runs and where time is lost every week.
+Map your workflow We write down each step, who does it and what should happen automatically.
+Build and connect We connect your tools and set up the rules, replies and alerts.
+Test and launch We test with real cases, go live and fine-tune after launch.
+Questions Good to know.
+Does it use my real calendar? Yes. Booking links are tied to your real calendar, so there are no double bookings.
+Can it message on WhatsApp? Yes. Confirmations and reminders go out by WhatsApp and email.
+More automation options Keep exploring.
+See all options →
+Runs by itself Workflow Automation
+Connect your apps so repetitive work runs by itself, in the right order, every time.
+Explore → Never lose a lead CRM and Leads
+One organised pipeline where every lead is captured, tagged and followed up until they book or say no.
+Explore → Numbers on time Reporting
+Clear numbers delivered on a schedule, so you stop building reports by hand.
+Explore → Not sure which fits? Let us tell you, honestly.
+A free 30-minute audit ends with a one-page plan you keep, whoever builds it.
+Get my free audit
+Step one is free Let us plan your booking and reminders.
+Book a free strategy call
+
+
+---
+## CRM & Lead Follow-Up Automation | Markase
+URL: https://markase.in/automation/crm.html
+
+Never lose a lead One pipeline where every lead gets followed up.
+One organised pipeline where every lead is captured, tagged and followed up until they book or say no.
+Book a free strategy call See what is included
+CRM and Leads Fixed price Free audit Human in the loop US and India CRM and Leads Fixed price Free audit Human in the loop US and India
+What you get Built around your customers.
+01 Leads captured
+From your website, ads and chat, straight into one place.
+02 Auto-tagging
+Leads are tagged by source and need, so you know who to call first.
+03 Follow-up sequences
+Messages go out on schedule and stop as soon as the lead replies.
+04 Tidy records
+Pipeline stages update as things happen, and duplicates are cleaned up.
+Best for Businesses running ads Real estate Clinics Agencies
+How it works Four steps, no surprises.
+Free call We learn how your business runs and where time is lost every week.
+Map your workflow We write down each step, who does it and what should happen automatically.
+Build and connect We connect your tools and set up the rules, replies and alerts.
+Test and launch We test with real cases, go live and fine-tune after launch.
+Questions Good to know.
+Do I need a new CRM? Not necessarily. We can work with the one you use, or set up a simple pipeline for you.
+Will follow-ups annoy my leads? Sequences stop when they reply, so people are not chased after they answer.
+More automation options Keep exploring.
+See all options →
+Numbers on time Reporting
+Clear numbers delivered on a schedule, so you stop building reports by hand.
+Explore → Fewer no-shows Booking and Reminders
+Let customers book themselves, then keep them showing up with timely reminders.
+Explore → Runs by itself Workflow Automation
+Connect your apps so repetitive work runs by itself, in the right order, every time.
+Explore → Not sure which fits? Let us tell you, honestly.
+A free 30-minute audit ends with a one-page plan you keep, whoever builds it.
+Get my free audit
+Step one is free Let us plan your crm and leads.
+Book a free strategy call
+
+
+---
+## Automated Business Reporting & Dashboards | Markase
+URL: https://markase.in/automation/reporting.html
+
+Numbers on time Stop building reports. Get the numbers delivered.
+Clear numbers delivered on a schedule, so you stop building reports by hand.
+Book a free strategy call See what is included
+Reporting Fixed price Free audit Human in the loop US and India Reporting Fixed price Free audit Human in the loop US and India
+What you get Built around your customers.
+01 Scheduled summaries
+A weekly summary to your inbox or Slack.
+02 Live dashboards
+Dashboards in Google Sheets that update by themselves.
+03 Source tracking
+See which lead sources work and how fast you reply.
+04 Alerts
+Get told when something drops, not weeks later.
+Best for Owners who want the numbers Sales teams Agencies Growing businesses
+How it works Four steps, no surprises.
+Free call We learn how your business runs and where time is lost every week.
+Map your workflow We write down each step, who does it and what should happen automatically.
+Build and connect We connect your tools and set up the rules, replies and alerts.
+Test and launch We test with real cases, go live and fine-tune after launch.
+Questions Good to know.
+Where do I see the reports? In your inbox, in Slack, or on a live Google Sheets dashboard.
+Can it warn me when something drops? Yes. Alerts can be sent when a number falls.
+More automation options Keep exploring.
+See all options →
+Fewer no-shows Booking and Reminders
+Let customers book themselves, then keep them showing up with timely reminders.
+Explore → Runs by itself Workflow Automation
+Connect your apps so repetitive work runs by itself, in the right order, every time.
+Explore → Never lose a lead CRM and Leads
+One organised pipeline where every lead is captured, tagged and followed up until they book or say no.
+Explore → Not sure which fits? Let us tell you, honestly.
+A free 30-minute audit ends with a one-page plan you keep, whoever builds it.
+Get my free audit
+Step one is free Let us plan your reporting.
+Book a free strategy call
+
+
+---
+## Business Workflow Automation (n8n, Zapier, Make) | Markase
+URL: https://markase.in/automation/workflow.html
+
+Runs by itself Connect your apps so the busywork runs itself.
+Connect your apps so repetitive work runs by itself, in the right order, every time.
+Book a free strategy call See what is included
+Workflow Automation Fixed price Free audit Human in the loop US and India Workflow Automation Fixed price Free audit Human in the loop US and India
+What you get Built around your customers.
+01 Instant lead routing
+Form, ad and WhatsApp leads reach the right person the moment they arrive.
+02 Automatic replies
+Customers get a reply by email and WhatsApp without anyone typing it.
+03 Tasks and alerts
+Tasks are created and your team is alerted automatically.
+04 Documents on autopilot
+Quotes, documents and invoices generated for you, with approvals where needed.
+Best for Busy small teams Lead-heavy businesses Service companies Agencies
+How it works Four steps, no surprises.
+Free call We learn how your business runs and where time is lost every week.
+Map your workflow We write down each step, who does it and what should happen automatically.
+Build and connect We connect your tools and set up the rules, replies and alerts.
+Test and launch We test with real cases, go live and fine-tune after launch.
+Questions Good to know.
+Which tools can you connect? Common tools such as forms, email, WhatsApp, Google Sheets, your CRM and your calendar. We check yours on the free call.
+Can people still step in? Yes. Approvals and handoffs between people are built into the flow.
+More automation options Keep exploring.
+See all options →
+Never lose a lead CRM and Leads
+One organised pipeline where every lead is captured, tagged and followed up until they book or say no.
+Explore → Numbers on time Reporting
+Clear numbers delivered on a schedule, so you stop building reports by hand.
+Explore → Fewer no-shows Booking and Reminders
+Let customers book themselves, then keep them showing up with timely reminders.
+Explore → Not sure which fits? Let us tell you, honestly.
+A free 30-minute audit ends with a one-page plan you keep, whoever builds it.
+Get my free audit
+Step one is free Let us plan your workflow automation.
+Book a free strategy call
+
+
+---
+## Business Automation: Workflows, CRM, Reporting | Markase
+URL: https://markase.in/automation/
+
+Business automation Let your tools do the busywork.
+Pick the part of your business that eats the most time. We connect your apps so it runs by itself, with a person stepping in only when it matters.
+Book a free strategy call See what is included
+Workflow automation CRM and leads Reporting Booking and reminders Human handoff Workflow automation CRM and leads Reporting Booking and reminders Human handoff
+Choose your automation Four ways to get time back.
+Runs by itself Workflow Automation
+Connect your apps so repetitive work runs by itself, in the right order, every time.
+Explore → Never lose a lead CRM and Leads
+One organised pipeline where every lead is captured, tagged and followed up until they book or say no.
+Explore → Numbers on time Reporting
+Clear numbers delivered on a schedule, so you stop building reports by hand.
+Explore → Fewer no-shows Booking and Reminders
+Let customers book themselves, then keep them showing up with timely reminders.
+Explore →
+Why Markase Simple setups that last.
+Your tools, connected
+We work with the apps you already use.
+People stay in control
+Approvals and handoffs are part of the flow.
+Easy to follow
+You get a plain-language map of what runs and when.
+Fixed price
+A written quote after your free audit. No surprise bills.
+The process From first call to running.
+Free call We learn how your business runs and where time is lost every week.
+Map your workflow We write down each step, who does it and what should happen automatically.
+Build and connect We connect your tools and set up the rules, replies and alerts.
+Test and launch We test with real cases, go live and fine-tune after launch.
+Questions Good to know.
+How much does it cost? It depends on what you automate. After a free 30-minute audit you get a fixed quote in writing.
+Which task should I automate first? Usually the one you repeat most every week. We help you pick it on the free call.
+Not sure which one fits? Book the free call and we will recommend the simplest place to start.
+Step one is free Ready to get your time back?
+Book a free strategy call
+
+
+---
+## Free 30-Minute Website, AI & Automation Audit | Markase
+URL: https://markase.in/consulting/audit.html
+
+Start here Know what to fix before you spend.
+A free 30-minute review of your website, enquiries and follow-ups, ending in a clear one-page plan.
+Book a free strategy call See what is included
+Free Audit Fixed price Free audit Honest advice US and India Free Audit Fixed price Free audit Honest advice US and India
+What you get Built around your customers.
+01 Where you lose enquiries
+We look at your website, response time and follow-ups to find the biggest leaks.
+02 Worth automating, or not
+An honest view of what is worth automating and what you should leave alone.
+03 A prioritised fix list
+The fixes in order, with rough time and cost for each.
+04 Quick wins
+Things you can change yourself this week, even if you never hire us.
+Best for Owners deciding where to start Sites that get visits but few calls Teams losing leads after hours Anyone comparing quotes
+How it works Four steps, no surprises.
+Free audit A 30-minute call to find the biggest leaks.
+A clear plan A one-page, prioritised list that is yours to keep.
+You choose Do it yourself, train your team, or ask us to build it.
+Keep improving Optional monthly reviews so things keep getting better.
+Questions Good to know.
+Is the audit really free? Yes. It is a free 30-minute call, and you get a one-page plan afterwards. There is no obligation to hire us.
+Will you only recommend things you sell? No. If something is not worth doing, or you can do it yourself, we will say so. The plan is yours to keep.
+More ways we help Keep exploring.
+See all options →
+Build skills in-house Team Training
+Practical sessions that teach your team to use AI and automation in their daily work, using your own tasks.
+Explore → Keep improving Monthly Retainers
+A steady monthly partnership that keeps your website, assistants and automations improving without hiring a team.
+Explore → Not sure which fits? Let us tell you, honestly.
+A free 30-minute audit ends with a one-page plan you keep, whoever builds it.
+Get my free audit
+Step one is free Let us plan your free audit.
+Book a free strategy call
+
+
+---
+## Monthly Website, AI & Automation Retainers | Markase
+URL: https://markase.in/consulting/retainers.html
+
+Keep improving A steady partner that keeps improving your setup.
+A steady monthly partnership that keeps your website, assistants and automations improving without hiring a team.
+Book a free strategy call See what is included
+Monthly Retainers Fixed price Free audit Honest advice US and India Monthly Retainers Fixed price Free audit Honest advice US and India
+What you get Built around your customers.
+01 Monthly review
+We go through results and real conversations, and tell you what to change.
+02 Updates and fixes
+Changes to your site, bots and workflows, handled for you.
+03 New automations and pages
+One improvement at a time as your needs grow.
+04 Plain-language report
+A short monthly report you can read in two minutes.
+Best for Businesses with a live website Owners running chatbots Teams with automations Growing companies
+How it works Four steps, no surprises.
+Free audit A 30-minute call to find the biggest leaks.
+A clear plan A one-page, prioritised list that is yours to keep.
+You choose Do it yourself, train your team, or ask us to build it.
+Keep improving Optional monthly reviews so things keep getting better.
+Questions Good to know.
+How are retainers priced? Retainers are a fixed monthly fee, and we agree the scope up front, so you know what you get each month.
+Can I stop whenever I want? We agree the terms in writing before you start, so you know exactly how a retainer begins and ends.
+More ways we help Keep exploring.
+See all options →
+Start here Free Audit
+A free 30-minute review of your website, enquiries and follow-ups, ending in a clear one-page plan.
+Explore → Build skills in-house Team Training
+Practical sessions that teach your team to use AI and automation in their daily work, using your own tasks.
+Explore → Not sure which fits? Let us tell you, honestly.
+A free 30-minute audit ends with a one-page plan you keep, whoever builds it.
+Get my free audit
+Step one is free Let us plan your monthly retainers.
+Book a free strategy call
+
+
+---
+## AI & Automation Team Training for Businesses | Markase
+URL: https://markase.in/consulting/training.html
+
+Build skills in-house Teach your team to use AI and automation.
+Practical sessions that teach your team to use AI and automation in their daily work, using your own tasks.
+Book a free strategy call See what is included
+Team Training Fixed price Free audit Honest advice US and India Team Training Fixed price Free audit Honest advice US and India
+What you get Built around your customers.
+01 Hands-on workshops
+Sessions built around your own daily tasks, not generic slides.
+02 Using AI assistants well
+Writing good prompts and checking the answers before you rely on them.
+03 Simple automations
+Building small workflows yourselves in tools like Zapier and Make.
+04 Playbooks and follow-up
+Documents you keep, recordings, and follow-up Q&A after the session.
+Best for Admin and operations teams Sales and support teams Owners who want less dependence Non-technical staff
+How it works Four steps, no surprises.
+Free audit A 30-minute call to find the biggest leaks.
+A clear plan A one-page, prioritised list that is yours to keep.
+You choose Do it yourself, train your team, or ask us to build it.
+Keep improving Optional monthly reviews so things keep getting better.
+Questions Good to know.
+Is the training suitable for non-technical teams? Yes. We start from your daily tasks and use plain language. No coding is needed.
+What does a session look like? Typically a 2 to 3 hour hands-on workshop with follow-up Q&A. We shape the format around your team and confirm it in your plan.
+More ways we help Keep exploring.
+See all options →
+Keep improving Monthly Retainers
+A steady monthly partnership that keeps your website, assistants and automations improving without hiring a team.
+Explore → Start here Free Audit
+A free 30-minute review of your website, enquiries and follow-ups, ending in a clear one-page plan.
+Explore → Not sure which fits? Let us tell you, honestly.
+A free 30-minute audit ends with a one-page plan you keep, whoever builds it.
+Get my free audit
+Step one is free Let us plan your team training.
+Book a free strategy call
+
+
+---
+## AI & Automation Consulting: Audit, Training | Markase
+URL: https://markase.in/consulting/
+
+Consulting Know what to fix before you spend.
+Honest advice on websites, AI and automation: what to build, what to skip, and in what order. Start with a free audit and decide what comes next.
+Book a free strategy call See what is included
+Free audit Team training Monthly retainers Roadmaps Honest advice Free audit Team training Monthly retainers Roadmaps Honest advice
+Choose how we help Three ways to get clear.
+Start here Free Audit
+A free 30-minute review of your website, enquiries and follow-ups, ending in a clear one-page plan.
+Explore → Build skills in-house Team Training
+Practical sessions that teach your team to use AI and automation in their daily work, using your own tasks.
+Explore → Keep improving Monthly Retainers
+A steady monthly partnership that keeps your website, assistants and automations improving without hiring a team.
+Explore →
+Why Markase Advice you can actually use.
+Honest recommendations
+If something is not worth doing, we say so, even if we could sell it.
+A plan you keep
+Every audit ends in a one-page plan that is yours, whoever builds it.
+Your tools first
+We start from what you already use and only add what clearly helps.
+Fixed price
+Scope is agreed up front, so there are no surprise bills.
+The process From unsure to a clear plan.
+Free audit A 30-minute call to find the biggest leaks.
+A clear plan A one-page, prioritised list that is yours to keep.
+You choose Do it yourself, train your team, or ask us to build it.
+Keep improving Optional monthly reviews so things keep getting better.
+Questions Good to know.
+Is the audit really free? Yes. It is a free 30-minute call, and you get a one-page plan afterwards. There is no obligation to hire us.
+Where should I start? Start with the free audit. Then decide whether to act on the plan yourself, train your team, or ask us to build it.
+Can you work with the tools we already use? Yes. We start from your current tools and only suggest new ones when they clearly help.
+Step one is free Not sure where to start?
+Book a free strategy call
+
+
+---
+## Clinic & Healthcare Websites with AI Assistants | Markase
+URL: https://markase.in/industries/clinics.html
+
+Clinics, dentists and wellness centres Fewer no-shows, a calmer front desk.
+A professional clinic website where patients can see services and request appointments, with an assistant for common questions and automatic reminders.
+Book a free strategy call See what is included
+Clinics and healthcare Fixed price Free audit Real client results US and India Clinics and healthcare Fixed price Free audit Real client results US and India
+Where enquiries get lost The leaks we see most often.
+01 Phones that never stop
+Front desk staff answer the same timing and fee questions all day.
+02 Appointments requested after hours
+Patients who cannot book online often book somewhere else.
+03 No-shows
+Missed visits leave gaps that are hard to fill at short notice.
+04 A website that does not build trust
+Patients want clear services, doctors and how to reach you.
+How we help Four things we set up for you.
+01 Clinic website
+Services, doctors, timings and an appointment request on every page.
+Learn more → 02 Appointment booking
+Patients choose a slot online and it lands in your calendar.
+Learn more → 03 AI assistant for common questions
+Answers timings, services and directions. It does not give medical advice.
+Learn more → 04 Reminder automation
+Automatic reminders before each visit so fewer slots go empty.
+Learn more →
+Real numbers What it looked like for Everwell Family Clinic.
++35% Online appointment requests
+−40% Manual enquiry handling
+Measured results from Everwell Family Clinic (Pune, India). Services used: Healthcare Website, Appointment Booking, AI Assistant, Reminder Automation. These figures come from one client project and will be different for every business. Read the case study .
+Try your own numbers What a lift could be worth to you.
+Type your own figures. The uplift starts at the first number from the case study above, so change it to what you would plan for.
+Appointment requests a month Extra enquiries (%) Enquiries that become customers (%) Value of one new patient
+0 extra enquiries a month
+0 extra customers a month
+0 extra value a month
+This is simple arithmetic on the numbers you type, not a forecast or a promise. The starting values are placeholders for you to replace.
+Plans for clinics and healthcare Start with one, add the next when ready.
+Recommended start Starter
+One chatbot or one automation, built and tested with you.
+One AI chatbot or one workflow
+Built and tested with you
+Launch support
+Fixed quote after your free audit
+Add next Growth
+Chatbot, CRM and follow-ups working together.
+Chatbot on your website, WhatsApp and Instagram
+Every lead saved to your CRM
+Automatic follow-ups
+Monthly support
+Fixed quote after your free audit
+Get my free audit Compare all plans
+Questions Good to know.
+Does the assistant give medical advice? No. It answers practical questions such as timings, services and location, and hands over to your staff for anything clinical.
+How is patient data handled? We keep data collection minimal, store it in tools you control and agree the setup in writing. Ask us about your local rules during the audit.
+My business is not in this list. Can you still help? Very likely, if it runs on enquiries, bookings or follow-ups. Book the free audit and we will tell you honestly whether we are a fit.
+Other industries Real estate E-commerce Home services Professional services Something else? Free audit →
+Step one is free Let us plan your clinics and healthcare setup.
+Book a free strategy call
+
+
+---
+## E-commerce: websites, AI assistants and automation | Markase
+URL: https://markase.in/industries/ecommerce.html
+
+Online stores and home-grown brands Answer every customer and recover lost sales.
+A store with clean product pages and a smooth mobile checkout, plus automatic replies to order and delivery questions and reminders for abandoned carts.
+Book a free strategy call See what is included
+E-commerce Fixed price Free audit Real client results US and India E-commerce Fixed price Free audit Real client results US and India
+Where enquiries get lost The leaks we see most often.
+01 Visitors leave on mobile
+Slow pages and long checkouts lose people at the last step.
+02 The same questions all day
+Order status, delivery time and returns fill your inbox.
+03 Abandoned carts
+People add products, get distracted and never come back.
+04 A brand that looks inconsistent
+Photos, layout and tone change from page to page and trust drops.
+How we help Four things we set up for you.
+01 Store design and product catalogue
+Clear product pages, simple filters and a layout that matches your brand.
+Learn more → 02 Customer support assistant
+Answers order, delivery and returns questions from your own policies.
+Learn more → 03 Marketing funnels
+Landing pages and email follow-ups that bring visitors back to their cart.
+Learn more → 04 Reporting
+A short weekly view of orders, enquiries and where customers drop off.
+Learn more →
+Real numbers What it looked like for Thread & Theory.
++28% Conversion rate
++45% Mobile engagement
+Measured results from Thread & Theory (New York, USA). Services used: WooCommerce, E-commerce Design, Product Catalogue, Marketing Funnels. These figures come from one client project and will be different for every business. Read the case study .
+Try your own numbers What a lift could be worth to you.
+Type your own figures. The uplift starts at the first number from the case study above, so change it to what you would plan for.
+Orders a month Extra enquiries (%) Enquiries that become customers (%) Average order value
+0 extra enquiries a month
+0 extra customers a month
+0 extra value a month
+This is simple arithmetic on the numbers you type, not a forecast or a promise. The starting values are placeholders for you to replace.
+Plans for e-commerce Start with one, add the next when ready.
+Recommended start Website
+A fast, premium website that turns visitors into calls.
+Business website, WordPress site or landing page
+Mobile-first design that matches your brand
+Contact and booking buttons where people act
+Basic SEO setup and launch support
+Fixed quote after your free audit
+Add next Growth
+Chatbot, CRM and follow-ups working together.
+Chatbot on your website, WhatsApp and Instagram
+Every lead saved to your CRM
+Automatic follow-ups
+Monthly support
+Fixed quote after your free audit
+Get my free audit Compare all plans
+Questions Good to know.
+Do you build on WooCommerce only? WooCommerce is what we build most. If another platform suits you better we will say so after the free audit.
+Can the assistant handle returns? It can explain your returns policy and collect order details, then pass the case to you. You decide what it is allowed to answer.
+My business is not in this list. Can you still help? Very likely, if it runs on enquiries, bookings or follow-ups. Book the free audit and we will tell you honestly whether we are a fit.
+Other industries Real estate Clinics and healthcare Home services Professional services Something else? Free audit →
+Step one is free Let us plan your e-commerce setup.
+Book a free strategy call
+
+
+---
+## Home services: websites, AI assistants and automation | Markase
+URL: https://markase.in/industries/home-services.html
+
+Plumbers, electricians, cleaners and repair teams Reply to every enquiry before your competitor does.
+A simple business website with lead forms, an assistant that collects job details around the clock, and a CRM that keeps every request organised.
+Book a free strategy call See what is included
+Home services Fixed price Free audit Real client results US and India Home services Fixed price Free audit Real client results US and India
+Where enquiries get lost The leaks we see most often.
+01 You are on the job when they call
+Customers who reach voicemail ring the next company.
+02 Enquiries with missing details
+Back-and-forth messages just to learn the address and the problem.
+03 Requests scattered in several places
+Calls, WhatsApp and forms end up in different notebooks.
+04 No follow-up on quotes
+Sent quotes go quiet and nobody chases them.
+How we help Four things we set up for you.
+01 Business website with lead forms
+Services, areas covered and a form that asks the right questions up front.
+Learn more → 02 AI chatbot for job details
+Collects the problem, address and preferred time, then notifies you.
+Learn more → 03 CRM and enquiry tracking
+Every request in one list with its status, so nothing is forgotten.
+Learn more → 04 Quote follow-ups
+Automatic nudges for quotes that have not been answered.
+Learn more →
+Real numbers What it looked like for PrimeFix Home Solutions.
++38% Service enquiries
+−50% Manual enquiry processing time
+Measured results from PrimeFix Home Solutions (Chicago, USA). Services used: Business Website, Lead Forms, AI Chatbot, CRM Integration. These figures come from one client project and will be different for every business. Read the case study .
+Try your own numbers What a lift could be worth to you.
+Type your own figures. The uplift starts at the first number from the case study above, so change it to what you would plan for.
+Enquiries a month Extra enquiries (%) Enquiries that become customers (%) Value of one booked job
+0 extra enquiries a month
+0 extra customers a month
+0 extra value a month
+This is simple arithmetic on the numbers you type, not a forecast or a promise. The starting values are placeholders for you to replace.
+Plans for home services Start with one, add the next when ready.
+Recommended start Growth
+Chatbot, CRM and follow-ups working together.
+Chatbot on your website, WhatsApp and Instagram
+Every lead saved to your CRM
+Automatic follow-ups
+Monthly support
+Fixed quote after your free audit
+Add next Website
+A fast, premium website that turns visitors into calls.
+Business website, WordPress site or landing page
+Mobile-first design that matches your brand
+Contact and booking buttons where people act
+Basic SEO setup and launch support
+Fixed quote after your free audit
+Get my free audit Compare all plans
+Questions Good to know.
+I work alone. Is this too much? Not if you start small. The Website plan or a single chatbot can come first and you add more later.
+Can it work on WhatsApp? Yes. WhatsApp can be added after the website assistant is live. We confirm the channels in your quote.
+My business is not in this list. Can you still help? Very likely, if it runs on enquiries, bookings or follow-ups. Book the free audit and we will tell you honestly whether we are a fit.
+Other industries Real estate E-commerce Clinics and healthcare Professional services Something else? Free audit →
+Step one is free Let us plan your home services setup.
+Book a free strategy call
+
+
+---
+## Professional Services Websites & AI Assistants | Markase
+URL: https://markase.in/industries/professional-services.html
+
+Consultants, advisers, accountants and agencies Spend your hours on clients, not paperwork.
+A clear website that explains what you offer, landing pages for your services and a lead process that sorts serious enquiries into your CRM.
+Book a free strategy call See what is included
+Professional services Fixed price Free audit Real client results US and India Professional services Fixed price Free audit Real client results US and India
+Where enquiries get lost The leaks we see most often.
+01 Prospects do not understand your offer
+A vague website means more calls with the wrong people.
+02 Slow follow-up
+Good enquiries wait days for a reply while you are with clients.
+03 Admin that eats your week
+Copying details between email, calendar and spreadsheets.
+04 Proof that is hard to find
+Case studies and credentials are buried or missing.
+How we help Four things we set up for you.
+01 Clear business website
+Services, process and proof laid out so the right clients self-select.
+Learn more → 02 Landing pages
+One page per service, written around one client problem and one action.
+Learn more → 03 Lead qualification
+A few smart questions before the call, so you meet better-fit prospects.
+Learn more → 04 CRM integration
+Every lead and follow-up in one place, with reminders.
+Learn more →
+Real numbers What it looked like for ClearPath Financial Advisory.
++32% Qualified enquiries
+−35% Lead follow-up time
+Measured results from ClearPath Financial Advisory (Bengaluru, India). Services used: Business Website, Landing Pages, Lead Qualification, CRM Integration. These figures come from one client project and will be different for every business. Read the case study .
+Try your own numbers What a lift could be worth to you.
+Type your own figures. The uplift starts at the first number from the case study above, so change it to what you would plan for.
+Enquiries a month Extra enquiries (%) Enquiries that become customers (%) Value of one new client
+0 extra enquiries a month
+0 extra customers a month
+0 extra value a month
+This is simple arithmetic on the numbers you type, not a forecast or a promise. The starting values are placeholders for you to replace.
+Plans for professional services Start with one, add the next when ready.
+Recommended start Growth
+Chatbot, CRM and follow-ups working together.
+Chatbot on your website, WhatsApp and Instagram
+Every lead saved to your CRM
+Automatic follow-ups
+Monthly support
+Fixed quote after your free audit
+Add next Website
+A fast, premium website that turns visitors into calls.
+Business website, WordPress site or landing page
+Mobile-first design that matches your brand
+Contact and booking buttons where people act
+Basic SEO setup and launch support
+Fixed quote after your free audit
+Get my free audit Compare all plans
+Questions Good to know.
+Do you write the website copy? We help shape the message and can write it with you, based on how your best clients describe their problem. We confirm what is included in your quote.
+Is the assistant safe for regulated work? It only answers from information you approve and never gives advice on your behalf. Compliance wording stays under your control.
+My business is not in this list. Can you still help? Very likely, if it runs on enquiries, bookings or follow-ups. Book the free audit and we will tell you honestly whether we are a fit.
+Other industries Real estate E-commerce Clinics and healthcare Home services Something else? Free audit →
+Step one is free Let us plan your professional services se
+
+
+---
+## Real estate: websites, AI assistants and automation | Markase
+URL: https://markase.in/industries/real-estate.html
+
+Agents, builders and property firms Never miss a buyer enquiry, even at 2 AM.
+A property website that is easy to browse on a phone, plus an assistant that answers buyers, asks the right questions and passes serious leads to your team.
+Book a free strategy call See what is included
+Real estate Fixed price Free audit Real client results US and India Real estate Fixed price Free audit Real client results US and India
+Where enquiries get lost The leaks we see most often.
+01 Buyers enquire at night and on weekends
+If nobody replies for hours, they message the next agent on the list.
+02 Too many unqualified enquiries
+Your team spends the day on people who are only browsing or are outside the budget.
+03 Listings that are hard to explore
+Slow pages and clumsy filters make buyers leave before they call.
+04 Follow-ups that slip
+Site visits and callbacks get forgotten when the team is busy.
+How we help Four things we set up for you.
+01 Property website and listings
+A fast listings site with clear filters, photos and a call or WhatsApp button on every property.
+Learn more → 02 AI assistant for buyers
+Answers common questions at any hour, collects budget and area, and books a viewing.
+Learn more → 03 Lead qualification
+Serious buyers reach your team first, with the details already filled in.
+Learn more → 04 Follow-up automation
+Automatic reminders for viewings and callbacks, with every lead saved in your CRM.
+Learn more →
+Real numbers What it looked like for Oakline Realty Group.
++42% Property enquiries
++30% Qualified leads
+Measured results from Oakline Realty Group (Austin, USA). Services used: Custom Website, Property Listings, AI Assistant, Lead Qualification. These figures come from one client project and will be different for every business. Read the case study .
+Try your own numbers What a lift could be worth to you.
+Type your own figures. The uplift starts at the first number from the case study above, so change it to what you would plan for.
+Enquiries a month Extra enquiries (%) Enquiries that become customers (%) Value of one closed deal
+0 extra enquiries a month
+0 extra customers a month
+0 extra value a month
+This is simple arithmetic on the numbers you type, not a forecast or a promise. The starting values are placeholders for you to replace.
+Plans for real estate Start with one, add the next when ready.
+Recommended start Growth
+Chatbot, CRM and follow-ups working together.
+Chatbot on your website, WhatsApp and Instagram
+Every lead saved to your CRM
+Automatic follow-ups
+Monthly support
+Fixed quote after your free audit
+Add next Website
+A fast, premium website that turns visitors into calls.
+Business website, WordPress site or landing page
+Mobile-first design that matches your brand
+Contact and booking buttons where people act
+Basic SEO setup and launch support
+Fixed quote after your free audit
+Get my free audit Compare all plans
+Questions Good to know.
+Can the assistant show my listings? It answers from the information you approve, such as locations, price ranges and viewing times, and can link buyers to the right listing page. We confirm the exact setup in your quote.
+Will it replace my agents? No. It handles first questions and booking so your agents spend their time on serious buyers. Anything unusual is handed over to a person.
+My business is not in this list. Can you still help? Very likely, if it runs on enquiries, bookings or follow-ups. Book the free audit and we will tell you honestly whether we are a fit.
+Other industries E-comm
+
+
+---
+## Content Marketing That Brings Enquiries | Markase
+URL: https://markase.in/marketing/content.html
+
+Build trust Content that answers questions before the first call.
+Useful content that answers real customer questions and builds trust before anyone gets in touch.
+Book a free strategy call See what is included
+Content Marketing Fixed price Free audit Honest reporting US and India Content Marketing Fixed price Free audit Honest reporting US and India
+What you get Built around your customers.
+01 Blogs and guides
+Posts that answer the questions customers keep asking.
+02 Service and location pages
+Pages that explain what you do and where you do it.
+03 Case studies
+Project write-ups that show how you work.
+04 Monthly calendar
+A simple content plan, plus video scripts and short-form ideas.
+Best for Expert-led businesses Consultants Service companies Busy owners
+How it works Four steps, no surprises.
+Free audit We review your site, search presence and competitors.
+Strategy and quote We pick the right channels and give you a fixed price in writing.
+Launch Content, pages and campaigns go live.
+Measure and improve Monthly tracking and tuning to do more of what works.
+Questions Good to know.
+What do you write about? The questions your customers already ask. We pick topics on the free call.
+Do I have to write anything? No. We handle the writing. You review it and tell us what to change.
+More marketing options Keep exploring.
+See all options →
+Stay visible Social Media
+A steady, on-brand presence on the platforms where your customers already spend time.
+Explore → Stay in touch Email and WhatsApp
+Stay in front of leads and past customers with messages they actually want, sent automatically.
+Explore → Turn clicks into calls Funnels and Ads
+Landing pages and Google or Meta campaigns built so every click has somewhere good to land.
+Explore → Not sure which fits? Let us tell you, honestly.
+A free 30-minute audit ends with a one-page plan you keep, whoever builds it.
+Get my free audit
+Step one is free Let us plan your content marketing.
+Book a free strategy call
+
+
+---
+## Email & WhatsApp Marketing for Lead Follow-Up | Markase
+URL: https://markase.in/marketing/email.html
+
+Stay in touch Messages leads actually want, sent automatically.
+Stay in front of leads and past customers with messages they actually want, sent automatically.
+Book a free strategy call See what is included
+Email and WhatsApp Fixed price Free audit Honest reporting US and India Email and WhatsApp Fixed price Free audit Honest reporting US and India
+What you get Built around your customers.
+01 Nurture sequences
+Welcome and follow-up emails that guide leads toward a booking.
+02 Newsletters and offers
+Regular updates your customers look forward to.
+03 Cart and win-back flows
+Gentle nudges for abandoned carts and past customers.
+04 WhatsApp broadcasts
+Sent only to people who opted in, within platform rules.
+Best for Businesses with quiet leads Online stores Clinics and salons Repeat-customer brands
+How it works Four steps, no surprises.
+Free audit We review your site, search presence and competitors.
+Strategy and quote We pick the right channels and give you a fixed price in writing.
+Launch Content, pages and campaigns go live.
+Measure and improve Monthly tracking and tuning to do more of what works.
+Questions Good to know.
+Do you message people who have not opted in? No. WhatsApp and email go only to people who opted in, and we follow the platform rules.
+Can I see how messages perform? Yes. List segmentation and tracking are included, and you get a plain-language report.
+More marketing options Keep exploring.
+See all options →
+Turn clicks into calls Funnels and Ads
+Landing pages and Google or Meta campaigns built so every click has somewhere good to land.
+Explore → Get found SEO
+Get found on Google when customers search for what you sell, in your city and beyond.
+Explore → Build trust Content Marketing
+Useful content that answers real customer questions and builds trust before anyone gets in touch.
+Explore → Not sure which fits? Let us tell you, honestly.
+A free 30-minute audit ends with a one-page plan you keep, whoever builds it.
+Get my free audit
+Step one is free Let us plan your email and whatsapp.
+Book a free strategy call
+
+
+---
+## Sales Funnels & Ads That Book Calls | Markase
+URL: https://markase.in/marketing/funnels.html
+
+Turn clicks into calls Every click lands somewhere good.
+Landing pages and Google or Meta campaigns built so every click has somewhere good to land.
+Book a free strategy call See what is included
+Funnels and Ads Fixed price Free audit Honest reporting US and India Funnels and Ads Fixed price Free audit Honest reporting US and India
+What you get Built around your customers.
+01 Landing pages
+Focused pages designed to turn visitors into enquiries.
+02 Google and Meta ads
+Campaigns set up and managed for your goals.
+03 Lead forms to CRM
+Leads go straight into your CRM, so none are lost.
+04 Tests and tracking
+A/B tests on headlines and offers, tracked from click to booked call.
+Best for Businesses running ads Lead-generation teams Launches and offers Service companies
+How it works Four steps, no surprises.
+Free audit We review your site, search presence and competitors.
+Strategy and quote We pick the right channels and give you a fixed price in writing.
+Launch Content, pages and campaigns go live.
+Measure and improve Monthly tracking and tuning to do more of what works.
+Questions Good to know.
+Is the ad budget included? No. Ad spend goes straight to Google or Meta from your own account. Our fee is for strategy, setup, management and reporting.
+Who owns the ad accounts? You do. Your ad, analytics and email accounts stay in your name, and you can see everything we do.
+More marketing options Keep exploring.
+See all options →
+Get found SEO
+Get found on Google when customers search for what you sell, in your city and beyond.
+Explore → Build trust Content Marketing
+Useful content that answers real customer questions and builds trust before anyone gets in touch.
+Explore → Stay visible Social Media
+A steady, on-brand presence on the platforms where your customers already spend time.
+Explore → Not sure which fits? Let us tell you, honestly.
+A free 30-minute audit ends with a one-page plan you keep, whoever builds it.
+Get my free audit
+Step one is free Let us plan your funnels and ads.
+Book a free strategy call
+
+
+---
+## SEO Services for Small Businesses: Local & AI Search | Markase
+URL: https://markase.in/marketing/seo.html
+
+Get found Get found when customers search for you.
+Get found on Google when customers search for what you sell, in your city and beyond.
+Book a free strategy call See what is included
+SEO Fixed price Free audit Honest reporting US and India SEO Fixed price Free audit Honest reporting US and India
+What you get Built around your customers.
+01 Keyword research
+The words your customers use, for your services and your location.
+02 On-page SEO
+Titles, headings, speed and structure set up so Google understands each page.
+03 Local SEO
+Google Business Profile setup and local signals for customers nearby.
+04 Fixes and reports
+Technical fixes so Google can read your site, plus a monthly ranking and traffic report.
+Best for Local service firms Clinics and salons Shops with a website Search-led businesses
+How it works Four steps, no surprises.
+Free audit We review your site, search presence and competitors.
+Strategy and quote We pick the right channels and give you a fixed price in writing.
+Launch Content, pages and campaigns go live.
+Measure and improve Monthly tracking and tuning to do more of what works.
+Questions Good to know.
+How long does SEO take to work? SEO is a long game. Many businesses see steady gains over a few months, and it keeps building. We tell you what is realistic for your market.
+Do you guarantee rankings? No. Nobody can honestly promise a specific ranking. We promise good work, clear reporting and steady improvement.
+More marketing options Keep exploring.
+See all options →
+Build trust Content Marketing
+Useful content that answers real customer questions and builds trust before anyone gets in touch.
+Explore → Stay visible Social Media
+A steady, on-brand presence on the platforms where your customers already spend time.
+Explore → Stay in touch Email and WhatsApp
+Stay in front of leads and past customers with messages they actually want, sent automatically.
+Explore → Not sure which fits? Let us tell you, honestly.
+A free 30-minute audit ends with a one-page plan you keep, whoever builds it.
+Get my free audit
+Step one is free Let us plan your seo.
+Book a free strategy call
+
+
+---
+## Social Media Marketing for Small Businesses | Markase
+URL: https://markase.in/marketing/social.html
+
+Stay visible A steady, on-brand presence where customers are.
+A steady, on-brand presence on the platforms where your customers already spend time.
+Book a free strategy call See what is included
+Social Media Fixed price Free audit Honest reporting US and India Social Media Fixed price Free audit Honest reporting US and India
+What you get Built around your customers.
+01 Profile setup
+A consistent look across your profiles.
+02 Monthly plan
+A content plan for Instagram and LinkedIn.
+03 Posts and short video
+Posts, carousels and short-video ideas made for your brand.
+04 Replies and paid social
+Community replies and DMs, with an AI assistant option, plus Meta campaigns.
+Best for Brands that want to be seen Local businesses Coaches and creators Service companies
+How it works Four steps, no surprises.
+Free audit We review your site, search presence and competitors.
+Strategy and quote We pick the right channels and give you a fixed price in writing.
+Launch Content, pages and campaigns go live.
+Measure and improve Monthly tracking and tuning to do more of what works.
+Questions Good to know.
+Which platforms do you cover? Mainly Instagram and LinkedIn, plus paid campaigns on Meta. We confirm the mix on the free call.
+Can an AI assistant answer DMs? Yes, as an option. It answers from information you approve.
+More marketing options Keep exploring.
+See all options →
+Stay in touch Email and WhatsApp
+Stay in front of leads and past customers with messages they actually want, sent automatically.
+Explore → Turn clicks into calls Funnels and Ads
+Landing pages and Google or Meta campaigns built so every click has somewhere good to land.
+Explore → Get found SEO
+Get found on Google when customers search for what you sell, in your city and beyond.
+Explore → Not sure which fits? Let us tell you, honestly.
+A free 30-minute audit ends with a one-page plan you keep, whoever builds it.
+Get my free audit
+Step one is free Let us plan your social media.
+Book a free strategy call
+
+
+---
+## Digital Marketing: SEO, Content, Social, Email and Ads | Markase
+URL: https://markase.in/marketing/
+
+Digital marketing Marketing that brings real enquiries.
+Pick the channel that fits your business. Every plan has tracking set up properly and a plain-language monthly report, with no guaranteed-ranking promises.
+Book a free strategy call See what is included
+SEO Content Social media Email and WhatsApp Funnels and ads SEO Content Social media Email and WhatsApp Funnels and ads
+Choose your channel Five ways to get found.
+Get found SEO
+Get found on Google when customers search for what you sell, in your city and beyond.
+Explore → Build trust Content Marketing
+Useful content that answers real customer questions and builds trust before anyone gets in touch.
+Explore → Stay visible Social Media
+A steady, on-brand presence on the platforms where your customers already spend time.
+Explore → Stay in touch Email and WhatsApp
+Stay in front of leads and past customers with messages they actually want, sent automatically.
+Explore → Turn clicks into calls Funnels and Ads
+Landing pages and Google or Meta campaigns built so every click has somewhere good to land.
+Explore →
+Why Markase Marketing you can actually measure.
+A clear strategy
+Who you want, where they are, and how we reach them.
+Tracking from day one
+Analytics and conversion tracking set up properly.
+Plain-language reports
+Monthly numbers that explain what happened and why.
+Honest expectations
+No guaranteed rankings or magic promises. You own your accounts.
+The process From first call to steady growth.
+Free audit We review your site, search presence and competitors.
+Strategy and quote We pick the right channels and give you a fixed price in writing.
+Launch Content, pages and campaigns go live.
+Measure and improve Monthly tracking and tuning to do more of what works.
+Questions Good to know.
+How much does it cost? It depends on the channels you need. After the free audit you get a fixed quote, so there are no surprise bills.
+Can you do the website and the marketing? Yes, and it works best that way. The site, chatbot, CRM and marketing are built to work together.
+Not sure where to start? Book the free call and we will recommend the simplest channel to begin with.
+Step one is free Ready to get found?
+Book a free strategy call
+
+
+---
+## 3D & Interactive Website Design | Markase
+URL: https://markase.in/websites/3d.html
+
+Stand out A site people remember and share.
+Scroll-driven animation, 3D product views and walkthroughs for brands that want to be talked about.
+Book a free strategy call See what is included
+3D and Interactive Websites Fixed price Free audit Mobile first US and India 3D and Interactive Websites Fixed price Free audit Mobile first US and India
+What you get Built around your customers.
+01 3D and motion
+Product views, tours and animation that respond as visitors scroll.
+02 Still fast
+Built carefully so heavy visuals do not slow the page or drain phones.
+03 Always a fallback
+If a device cannot run it, visitors still see a clean, readable page.
+04 Made to impress
+A strong first impression for pitches, launches and high-value offers.
+Best for Real estate Product launches Events and brands Portfolios
+How it works Four steps, no surprises.
+Free audit call We learn your business, goals and what is not working today.
+Plan and fixed quote A clear page list, timeline and price in writing before we start.
+Design and build You see progress early and give feedback while it is easy to change.
+Launch and support We launch, check everything and stay on hand after go-live.
+Questions Good to know.
+Will it work on phones? Yes. We design for mobile first and reduce effects on slower devices.
+Is this more expensive? Usually, because it takes more design time. You get a fixed quote after a free audit.
+More website options Keep exploring.
+See all options →
+Works while you sleep Website + AI Chatbot
+Your new site, plus an AI assistant trained on your business that handles questions and books appointments around the clock.
+Explore → Most popular Business Websites
+A fast, clean multi-page site that explains what you do, shows proof and makes it easy to call, message or book.
+Explore → Easy to manage WordPress Websites
+Custom-designed, not a heavy template. You get an editor your team can use, with speed and security set up properly.
+Explore → Not sure which fits? Let us tell you, honestly.
+A free 30-minute audit ends with a one-page plan you keep, whoever builds it.
+Get my free audit
+Step one is free Let us plan your 3d and interactive websites.
+Book a free strategy call
+
+
+---
+## Website with a Built-In AI Chatbot | Markase
+URL: https://markase.in/websites/ai-chatbot.html
+
+Works while you sleep A website that answers, qualifies and books calls.
+Your new site, plus an AI assistant trained on your business that handles questions and books appointments around the clock.
+Book a free strategy call See what is included
+Website + AI Chatbot Fixed price Free audit Mobile first US and India Website + AI Chatbot Fixed price Free audit Mobile first US and India
+What you get Built around your customers.
+01 Answers instantly
+Trained on your services, hours and policies, so replies are quick and accurate.
+02 Qualifies leads
+Asks a few smart questions and passes serious enquiries to you.
+03 Books for you
+Checks your calendar and confirms appointments without back and forth.
+04 Hands over to you
+Anything unusual is passed to you by WhatsApp or email.
+Best for Clinics and salons Real estate Coaching Local services
+How it works Four steps, no surprises.
+Free audit call We learn your business, goals and what is not working today.
+Plan and fixed quote A clear page list, timeline and price in writing before we start.
+Design and build You see progress early and give feedback while it is easy to change.
+Launch and support We launch, check everything and stay on hand after go-live.
+Questions Good to know.
+Will the chatbot say wrong things? It only answers from the information you approve, and it hands over to you when unsure.
+Which channels can it use? Your website first. WhatsApp and Instagram can be added.
+More website options Keep exploring.
+See all options →
+Most popular Business Websites
+A fast, clean multi-page site that explains what you do, shows proof and makes it easy to call, message or book.
+Explore → Easy to manage WordPress Websites
+Custom-designed, not a heavy template. You get an editor your team can use, with speed and security set up properly.
+Explore → Fast to launch Landing Pages
+A focused page for an ad, a launch or an offer, with a single clear action and nothing that distracts from it.
+Explore → Not sure which fits? Let us tell you, honestly.
+A free 30-minute audit ends with a one-page plan you keep, whoever builds it.
+Get my free audit
+Step one is free Let us plan your website + ai chatbot.
+Book a free strategy call
+
+
+---
+## Business Website Design for Small Companies | Markase
+URL: https://markase.in/websites/business.html
+
+Most popular A business website that earns trust in five seconds.
+A fast, clean multi-page site that explains what you do, shows proof and makes it easy to call, message or book.
+Book a free strategy call See what is included
+Business Websites Fixed price Free audit Mobile first US and India Business Websites Fixed price Free audit Mobile first US and India
+What you get Built around your customers.
+01 Clear structure
+Home, services, about, proof and contact, planned around how your customers decide.
+02 Built to be fast
+Light pages that load quickly on phones, where most of your visitors are.
+03 Found on Google
+Proper titles, headings, schema and a Google Business Profile link-up.
+04 Easy enquiries
+Call, WhatsApp, form and booking buttons placed where people actually click.
+Best for Clinics and salons Consultants Local shops Service companies
+How it works Four steps, no surprises.
+Free audit call We learn your business, goals and what is not working today.
+Plan and fixed quote A clear page list, timeline and price in writing before we start.
+Design and build You see progress early and give feedback while it is easy to change.
+Launch and support We launch, check everything and stay on hand after go-live.
+Questions Good to know.
+How many pages do I get? It depends on your business. Most sites need 5 to 8 pages, and we confirm the list in your fixed quote.
+Can I edit it myself later? Yes. We hand over a simple way to change text and photos, plus a short walkthrough.
+More website options Keep exploring.
+See all options →
+Easy to manage WordPress Websites
+Custom-designed, not a heavy template. You get an editor your team can use, with speed and security set up properly.
+Explore → Fast to launch Landing Pages
+A focused page for an ad, a launch or an offer, with a single clear action and nothing that distracts from it.
+Explore → Sell online WooCommerce Stores
+A WooCommerce shop with clean product pages, simple checkout and automatic replies to common customer questions.
+Explore → Not sure which fits? Let us tell you, honestly.
+A free 30-minute audit ends with a one-page plan you keep, whoever builds it.
+Get my free audit
+Step one is free Let us plan your business websites.
+Book a free strategy call
+
+
+---
+## Landing Page Design That Gets Enquiries | Markase
+URL: https://markase.in/websites/landing.html
+
+Fast to launch One page, one goal: more enquiries.
+A focused page for an ad, a launch or an offer, with a single clear action and nothing that distracts from it.
+Book a free strategy call See what is included
+Landing Pages Fixed price Free audit Mobile first US and India Landing Pages Fixed price Free audit Mobile first US and India
+What you get Built around your customers.
+01 Message first
+A headline and offer written around one customer problem and one action.
+02 Built for ads
+Quick load, mobile-first layout and clean tracking for your ad platforms.
+03 Lead capture
+Form, WhatsApp or booking button that sends enquiries straight to you.
+04 Easy to test
+Simple to duplicate and tweak so you can try new headlines and offers.
+Best for Google and Meta ads Product or event launches Lead generation Offers and webinars
+How it works Four steps, no surprises.
+Free audit call We learn your business, goals and what is not working today.
+Plan and fixed quote A clear page list, timeline and price in writing before we start.
+Design and build You see progress early and give feedback while it is easy to change.
+Launch and support We launch, check everything and stay on hand after go-live.
+Questions Good to know.
+How fast can a landing page go live? Often within days once copy and images are ready. We confirm the timeline in your quote.
+Do you run the ads too? We can set up and manage them. Ad spend is paid directly by you and is not part of our fee.
+More website options Keep exploring.
+See all options →
+Sell online WooCommerce Stores
+A WooCommerce shop with clean product pages, simple checkout and automatic replies to common customer questions.
+Explore → Stand out 3D and Interactive Websites
+Scroll-driven animation, 3D product views and walkthroughs for brands that want to be talked about.
+Explore → Works while you sleep Website + AI Chatbot
+Your new site, plus an AI assistant trained on your business that handles questions and books appointments around the clock.
+Explore → Not sure which fits? Let us tell you, honestly.
+A free 30-minute audit ends with a one-page plan you keep, whoever builds it.
+Get my free audit
+Step one is free Let us plan your landing pages.
+Book a free strategy call
+
+
+---
+## WooCommerce Store Development | Markase
+URL: https://markase.in/websites/woocommerce.html
+
+Sell online An online store that sells and supports for you.
+A WooCommerce shop with clean product pages, simple checkout and automatic replies to common customer questions.
+Book a free strategy call See what is included
+WooCommerce Stores Fixed price Free audit Mobile first US and India WooCommerce Stores Fixed price Free audit Mobile first US and India
+What you get Built around your customers.
+01 Product pages that sell
+Clear photos, details and trust signals that help people decide.
+02 Smooth checkout
+Fewer steps, local payment options and shipping rules set up for you.
+03 Customer support
+An assistant answers order and delivery questions and recovers abandoned carts.
+04 Easy to run
+Add products, change prices and see orders without a developer.
+Best for Fashion and retail Home-grown brands Local delivery shops Small catalogues
+How it works Four steps, no surprises.
+Free audit call We learn your business, goals and what is not working today.
+Plan and fixed quote A clear page list, timeline and price in writing before we start.
+Design and build You see progress early and give feedback while it is easy to change.
+Launch and support We launch, check everything and stay on hand after go-live.
+Questions Good to know.
+Do you set up payments and shipping? Yes, including the payment gateways and delivery rules that suit your market. Gateway fees are charged by the provider.
+Can you move my existing products? Yes. We import them so you do not have to re-enter everything.
+More website options Keep exploring.
+See all options →
+Stand out 3D and Interactive Websites
+Scroll-driven animation, 3D product views and walkthroughs for brands that want to be talked about.
+Explore → Works while you sleep Website + AI Chatbot
+Your new site, plus an AI assistant trained on your business that handles questions and books appointments around the clock.
+Explore → Most popular Business Websites
+A fast, clean multi-page site that explains what you do, shows proof and makes it easy to call, message or book.
+Explore → Not sure which fits? Let us tell you, honestly.
+A free 30-minute audit ends with a one-page plan you keep, whoever builds it.
+Get my free audit
+Step one is free Let us plan your woocommerce stores.
+Book a free strategy call
+
+
+---
+## WordPress Website Design & Development | Markase
+URL: https://markase.in/websites/wordpress.html
+
+Easy to manage A WordPress site you can run yourself.
+Custom-designed, not a heavy template. You get an editor your team can use, with speed and security set up properly.
+Book a free strategy call See what is included
+WordPress Websites Fixed price Free audit Mobile first US and India WordPress Websites Fixed price Free audit Mobile first US and India
+What you get Built around your customers.
+01 Custom design
+Designed for your brand, then built as a clean theme instead of a bloated template.
+02 Simple editing
+Pages are laid out in blocks, so your team can edit without breaking the design.
+03 Speed and security
+Caching, image optimisation, backups and basic hardening included.
+04 Plugins kept lean
+Only the plugins you need, chosen to keep the site fast and maintainable.
+Best for Teams that update often Blogs and publishers Agencies Membership sites
+How it works Four steps, no surprises.
+Free audit call We learn your business, goals and what is not working today.
+Plan and fixed quote A clear page list, timeline and price in writing before we start.
+Design and build You see progress early and give feedback while it is easy to change.
+Launch and support We launch, check everything and stay on hand after go-live.
+Questions Good to know.
+Why WordPress and not a custom build? If you update content often or want many people to edit, WordPress is usually the better fit. We will tell you honestly if another route suits you more.
+Do you maintain it after launch? We can, as a monthly retainer. It is optional.
+More website options Keep exploring.
+See all options →
+Fast to launch Landing Pages
+A focused page for an ad, a launch or an offer, with a single clear action and nothing that distracts from it.
+Explore → Sell online WooCommerce Stores
+A WooCommerce shop with clean product pages, simple checkout and automatic replies to common customer questions.
+Explore → Stand out 3D and Interactive Websites
+Scroll-driven animation, 3D product views and walkthroughs for brands that want to be talked about.
+Explore → Not sure which fits? Let us tell you, honestly.
+A free 30-minute audit ends with a one-page plan you keep, whoever builds it.
+Get my free audit
+Step one is free Let us plan your wordpress websites.
+Book a free strategy call
+
+
+---
+## Website Design and Development | Markase
+URL: https://markase.in/websites/
+
+Website design and development Websites that work as hard as you do.
+Pick the kind of website your business needs. Every one is fast, mobile-first, fixed price and built to turn visitors into enquiries.
+Book a free strategy call See what is included
+Business websites WordPress Landing pages WooCommerce 3D sites AI chatbots Business websites WordPress Landing pages WooCommerce 3D sites AI chatbots
+Choose your website Six ways we build for you.
+Most popular Business Websites
+A fast, clean multi-page site that explains what you do, shows proof and makes it easy to call, message or book.
+Explore → Easy to manage WordPress Websites
+Custom-designed, not a heavy template. You get an editor your team can use, with speed and security set up properly.
+Explore → Fast to launch Landing Pages
+A focused page for an ad, a launch or an offer, with a single clear action and nothing that distracts from it.
+Explore → Sell online WooCommerce Stores
+A WooCommerce shop with clean product pages, simple checkout and automatic replies to common customer questions.
+Explore → Stand out 3D and Interactive Websites
+Scroll-driven animation, 3D product views and walkthroughs for brands that want to be talked about.
+Explore → Works while you sleep Website + AI Chatbot
+Your new site, plus an AI assistant trained on your business that handles questions and books appointments around the clock.
+Explore →
+Why Markase Simple, honest and fast.
+Fixed price
+You get a written quote after your free audit. No surprise bills.
+Mobile first
+Designed for phones first, then scaled up for desktop.
+Built to convert
+Every page has one clear next step for your visitor.
+US and India
+We work in your time zone and in plain language.
+The process From first call to launch.
+Free audit call We learn your business, goals and what is not working today.
+Plan and fixed quote A clear page list, timeline and price in writing before we start.
+Design and build You see progress early and give feedback while it is easy to change.
+Launch and support We launch, check everything and stay on hand after go-live.
+Questions Good to know.
+How much does a website cost? It depends on pages and features. After a free 30-minute audit you get a fixed quote in writing.
+How long does it take? Most business sites take a few weeks once content is ready. We give you a clear timeline up front.
+Not sure which option fits? Book the free call and we will recommend the simplest one that meets your goal.
+Step one is free Ready for a website that sells?
+Book a free strategy call
